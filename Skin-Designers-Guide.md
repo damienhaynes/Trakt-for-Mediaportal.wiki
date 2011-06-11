@@ -718,3 +718,13 @@ Button|100|Love button|
 Button|101|Hate button|
 
 **Note**: Controls with ID 3 - 5 are currently unused.
+
+# External Access
+The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
+
+## Add to Watch List
+You can create a button in Online Videos iTunes/IMDB details view so users can add any interesting movies or shows they see to their personal watch list. The IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97258|Add To Watch List button (plugin detects if its a movie or show)
