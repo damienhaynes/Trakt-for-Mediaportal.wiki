@@ -728,3 +728,10 @@ You can create a button in Online Videos iTunes/IMDB details view so users can a
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|97258|Add To Watch List button (plugin detects if its a movie or show)
+
+## Rate Movie
+You can create a button in MediaPortal's Video Info Dialog/Window so users can rate movies as **Love** (Totally Ninja!) or **Hate** (Weak Sauce). The Video Info Dialog is typically invoked when viewing information for a movie from **My Videos** or **My TV** IMDB lookup. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97259|Rate Movie
