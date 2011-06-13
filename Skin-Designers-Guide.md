@@ -729,9 +729,37 @@ You can create a button in Online Videos iTunes/IMDB details view so users can a
 :-----------|:------------|:------------|
 Button|97258|Add To Watch List button (plugin detects if its a movie or show)
 
+**Example**
+
+    <control>
+      <description>Add to Trakt Movie/Show Watch List</description>
+      <type>button</type>
+      <id>97258</id>
+      <label>#Trakt.Translation.AddToWatchList.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,IMDB)|string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)]+plugin.isenabled(Trakt)</visible>
+    </control>
+
 ## Rate Movie
 You can create a button in MediaPortal's Video Info Dialog/Window so users can rate movies as **Love** (Totally Ninja!) or **Hate** (Weak Sauce). The Video Info Dialog is typically invoked when viewing information for a movie from **My Videos** or **My TV** IMDB lookup. Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|97259|Rate Movie
+
+**Example**
+
+    <control>
+      <description>Trakt Rate Movie</description>
+      <type>button</type>
+      <id>97259</id>
+      <label>#Trakt.Translation.Rate.Label</label>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
+    </control>
