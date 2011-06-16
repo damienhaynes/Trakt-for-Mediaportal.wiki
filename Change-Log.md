@@ -1,0 +1,39 @@
+## v1.0.0
+* Converted Trakt to a window's plugin, with full skinable interface and translations. Trakt for MediaPortal has the following features:
+  + View your personal TV Show Calendar.
+  + View TV Show premieres Calendar (useful to know when the next season of a show starts or checkout a new show).
+  + View what TVShows/Movies are currently Trending.
+  + View your personal TVShow/Movie recommendations.
+  + View your personal Movie/TV Show/Episode Watch List.
+  + Ability to Rate/Add to Library/Mark as Watched on various trakt screens.
+  + Ability to Rate or Add movie/show to watch list from OnlineVideos Trailers and My Videos/My TV Video Info dialog.
+  + Customize settings like Login/Signup...all from the GUI!
+  + Skinners have full flexiblity to create custom icons on posters in thumb views and an abundance of skin properties to choose from.
+  + Created a new MPEI Installer Package for both MediaPortal 1.1.x and MediaPortal 1.2 Beta.
+  + Support for MediaPortal default skins Blue3/Blue3Wide and Default/DefaultWide.
+* Added support for My Films v5.0, thanks Guzzi!
+* Added unseen (unwatched) synchronization to plugin handlers.
+* Added folder restrictions for movies.
+
+## v0.9.5
+* If multiple plugins of the same media type are enabled Clean Library is disabled.
+* Correctly stops when the version of a plugin is not correct.
+* Settings are saved on when pressing OK in configuration and not only when Media Portal configuration is closed correctly.
+* Changed logging levels to improve diagnosis.
+* Stopped overflowing Trakt calls when setting Moving Pictures watched flags.
+* Sync is now done on a set timer as well as at startup to improve syncing multiple computers.
+
+## v0.9.4
+* Corrected syncing to match the behaviour of Trakt
+
+## v0.9.3
+* Added My Videos Support!
+* Misc Bug Fixes.
+
+## v0.9.2
+* Logging done in a separate file.
+* MP-TVSeries: Trakt Library will be kept in sync as much as possible if opted for by user in settings.
+* Fixed a bug where if a TV Show was watched any following Movies watched wouldn't scrobble.
+
+## v0.9.1
+* Initial Release.
