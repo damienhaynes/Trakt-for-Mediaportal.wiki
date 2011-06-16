@@ -7,6 +7,7 @@
   + View your personal Movie/TV Show/Episode Watch List.
   + Ability to Rate/Add to Library/Mark as Watched on various trakt screens.
   + Ability to Rate or Add movie/show to watch list from OnlineVideos Trailers and My Videos/My TV Video Info dialog.
+  + Ability to do Trailer search from IMDb, iTunes or YouTube on any selected Movie (MediaPortal 1.2 Beta plus OnlineVideos must be installed).
   + Customize settings like Login/Signup...all from the GUI!
   + Skinners have full flexiblity to create custom icons on posters in thumb views and an abundance of skin properties to choose from.
   + Created a new MPEI Installer Package for both MediaPortal 1.1.x and MediaPortal 1.2 Beta.
