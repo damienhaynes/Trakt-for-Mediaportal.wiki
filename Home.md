@@ -4,6 +4,13 @@ Trakt actively keeps a record of what TV shows and movies you are watching. Base
 
 Trakt-for-MediaPortal will also synchronize your watched flags across multiple installations.
 
+It currently supports the following plugins:
+
+* My Video's
+* Moving Pictures
+* MP-TVSeries
+* My Films v5.0+
+
 ## Table of Contents
 * [[Change Log]]
 * [[Skin Designers Guide]]
