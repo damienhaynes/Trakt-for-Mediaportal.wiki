@@ -15,6 +15,7 @@
 * Added support for My Films v5.0, thanks Guzzi!
 * Added unseen (unwatched) synchronization to plugin handlers.
 * Added folder restrictions for movies.
+* Fixed episode counts for series/season did not update after synchronization of watched flags.
 
 ## v0.9.5
 * If multiple plugins of the same media type are enabled Clean Library is disabled.
