@@ -14,3 +14,4 @@ It currently supports the following plugins:
 ## Table of Contents
 * [[Change Log]]
 * [[Skin Designers Guide]]
+* [[Scrennshots]]
