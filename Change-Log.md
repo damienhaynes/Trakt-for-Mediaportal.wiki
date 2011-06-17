@@ -2,14 +2,15 @@
 * Converted Trakt to a window's plugin, with full skinable interface and translations. Trakt for MediaPortal has the following features:
   + View your personal TV Show Calendar.
   + View TV Show premieres Calendar (useful to know when the next season of a show starts or checkout a new show).
-  + View what TVShows/Movies are currently Trending.
+  + View what TV Shows/Movies are currently Trending.
   + View your personal TVShow/Movie recommendations.
   + View your personal Movie/TV Show/Episode Watch List.
+  + Open MovingPictures details and play selected movie from Watch List or Recommendations.
   + Ability to Rate/Add to Library/Mark as Watched on various trakt screens.
   + Ability to Rate or Add movie/show to watch list from OnlineVideos Trailers and My Videos/My TV Video Info dialog.
   + Ability to do Trailer search from IMDb, iTunes or YouTube on any selected Movie (MediaPortal 1.2 Beta plus OnlineVideos must be installed).
   + Customize settings like Login/Signup...all from the GUI!
-  + Skinners have full flexiblity to create custom icons on posters in thumb views and an abundance of skin properties to choose from.
+  + Skinners have full flexibility to create custom icons on posters in thumb views and an abundance of skin properties to choose from.
   + Created a new MPEI Installer Package for both MediaPortal 1.1.x and MediaPortal 1.2 Beta.
   + Support for MediaPortal default skins Blue3/Blue3Wide and Default/DefaultWide.
 * Added support for My Films v5.0, thanks Guzzi!
