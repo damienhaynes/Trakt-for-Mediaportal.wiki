@@ -12,8 +12,8 @@
   + Ability to do Trailer search from IMDb, iTunes or YouTube on any selected Movie (MediaPortal 1.2 Beta plus OnlineVideos must be installed).
   + Customize settings like Login/Signup...all from the GUI!
   + Skinners have full flexibility to create custom icons on posters in thumb views and an abundance of skin properties to choose from.
-  + Created a new MPEI Installer Package for both MediaPortal 1.1.x and MediaPortal 1.2 Beta.
-  + Support for MediaPortal default skins Blue3/Blue3Wide and Default/DefaultWide.
+* Support for MediaPortal default skins Blue3/Blue3Wide and Default/DefaultWide.
+* Created a new MPEI Installer Package for both MediaPortal 1.1.x and MediaPortal 1.2 Beta.
 * Added support for My Films v5.0, thanks Guzzi!
 * Added unseen (unwatched) synchronization to plugin handlers.
 * Added folder restrictions for movies.
