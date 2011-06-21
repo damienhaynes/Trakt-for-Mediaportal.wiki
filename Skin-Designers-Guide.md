@@ -221,7 +221,7 @@ Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on 
 General Settings|87274|Trakt.Settings.General.xml|Configure general plugin settings|
      
 ## Main
-The main window **Trakt.Main.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **<hyperlink>** to launch each window. Plugin translations can be used for button labels.
+The main window **Trakt.Main.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
 
 [[/Images/MainMenu.jpg]]
 
@@ -360,7 +360,7 @@ The following skin controls are available for the Friends window:
 Facade|50|Displays contents of calendar entries|
 
 ## Recommendations
-The Recommendations window is used as a launching pad to Movie and TV Show recommendations. Skins should host button controls making use of **<hyperlink>** properties to launch each window. Plugin translations can be used for button labels. 
+The Recommendations window is used as a launching pad to Movie and TV Show recommendations. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
 
 Skinners could also integrate these into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
 
@@ -437,7 +437,7 @@ Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmst
 Facade|50|Displays the list of show recommendations|
 
 ## Trending
-The Trending window is used as a launching pad to Movie and TV Shows currently Trending on trakt.tv. Skins should host button controls making use of **<hyperlink>** properties to launch each window. Plugin translations can be used for button labels. 
+The Trending window is used as a launching pad to Movie and TV Shows currently Trending on trakt.tv. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
 
 [[/Images/Trending.jpg]]
 
@@ -522,7 +522,7 @@ Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmst
 Facade|50|Displays the list of trending shows|
 
 ## Watch List
-The Watch List window is used as a launching pad to the users Movie, TV Show and Episode Watch Lists. Skins should host button controls making use of **<hyperlink>** properties to launch each window. Plugin translations can be used for button labels. 
+The Watch List window is used as a launching pad to the users Movie, TV Show and Episode Watch Lists. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
 
 Skinners could also integrate these into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
 
@@ -642,7 +642,7 @@ Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmst
 Facade|50|Displays the list of episodes in users watch list|
 
 ## Settings
-The Settings window is used as a launching pad to the Account, Plugin and General settings windows. Skins should host button controls making use of **<hyperlink>** properties to launch each window. Plugin translations can be used for button labels. 
+The Settings window is used as a launching pad to the Account, Plugin and General settings windows. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
 
 [[/Images/Settings.jpg]]
 
