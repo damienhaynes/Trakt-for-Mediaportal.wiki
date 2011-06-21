@@ -5,7 +5,7 @@
   + View what TV Shows/Movies are currently Trending.
   + View your personal TVShow/Movie recommendations.
   + View your personal Movie/TV Show/Episode Watch List.
-  + Open MovingPictures details and play selected movie from Watch List, Recommendations, Trending and Friends Watch History.
+  + Open MovingPictures details and play selected movie from Watch List, Recommendations, Trending and Friends Watch History. This feature is only supported on MediaPortal 1.2 Beta.
   + Open My Videos Video Info window and play selected movie from Watch List, Recommendations, Trending and Friends Watch History.
   + Ability to Rate/Add to Library/Mark as Watched on various trakt screens.
   + Ability to Rate or Add movie/show to watch list from OnlineVideos Trailers and My Videos/My TV Video Info dialog.
