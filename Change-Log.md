@@ -1,3 +1,6 @@
+## v1.0.1
+* Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
+
 ## v1.0.0
 * Converted Trakt to a window's plugin, with full skinable interface and translations. Trakt for MediaPortal has the following features:
   + View your personal TV Show Calendar.
