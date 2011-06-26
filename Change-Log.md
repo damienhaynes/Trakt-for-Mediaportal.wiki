@@ -1,3 +1,6 @@
+## v1.0.2 (TBA)
+* Series restriction are now respected if toggling watched or rating episodes from MP-TVSeries GUI. Will also not sync back watched flags when series is restricted.
+
 ## v1.0.1
 * Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
 * Last selected item is now remembered when you exit and enter a window, e.g. Open Trailer from Trending Movies and then return will now re-select last selected movie. Note: this is not yet implemented in the Friends window.
