@@ -1,4 +1,5 @@
 ## v1.0.2 (TBA)
+* Friends episode/movie watched history will now show the last 100 items.
 * Series restriction are now respected if toggling watched or rating episodes from MP-TVSeries GUI. Will also not sync back watched flags when series is restricted.
 
 ## v1.0.1
