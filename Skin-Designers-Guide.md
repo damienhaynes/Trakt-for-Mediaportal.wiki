@@ -696,7 +696,7 @@ General settings allows user to control general operating functions with-in trak
 :-----------|:------------|:------------|
 ToggleButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
 ToggleButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
-
+ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(NEW)**|
 # GUI Dialogs
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
 
