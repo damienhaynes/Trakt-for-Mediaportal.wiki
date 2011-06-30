@@ -21,6 +21,7 @@
   + DeleteFriendMessage
   + ApproveFriendMessage
   + ApprovedDate
+  + CalendarAllShows
 
 ## v1.0.1
 * Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
