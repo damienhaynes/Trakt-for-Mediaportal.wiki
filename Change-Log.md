@@ -1,4 +1,5 @@
 ## v1.0.2 (TBA)
+* Added a new view to the Calendar window, '**All Shows**' allows you to see all shows airing in the week.
 * Show Notify dialog on startup if there is any outstanding friend requests, this can be disabled from general settings.
 * Added menu item to friends window so you can '**Delete**' a friend.
 * Added Pending Friend Requests to friends window so you can easily '**Approve**' or '**Deny**' new friends.
