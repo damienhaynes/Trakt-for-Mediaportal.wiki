@@ -1,9 +1,25 @@
 ## v1.0.2 (TBA)
+* Show Notify dialog on startup if there is any outstanding friend requests, this can be disabled from general settings.
 * Added menu item to friends window so you can '**Delete**' a friend.
 * Added Pending Friend Requests to friends window so you can easily '**Approve**' or '**Deny**' new friends.
 * Improve '**Add to Watch List**' from Online Videos trailers, will now also send IMDb id for better match on trakt.
 * Friends episode/movie watched history will now show the last 100 items.
 * Series restriction are now respected if toggling watched or rating episodes from MP-TVSeries GUI. Will also not sync back watched flags when series is restricted.
+
+### Skin Changes
+* Added new skin property to Friends window: **#Trakt.User.ApprovedDate**. This is a Date/Time value of when you approved a friend in your list. This is also now used as item2 in facade object.
+* Added new ToggleButton to General Settings window, this controls whether or not we check for any outstanding Friend Requests on startup. See Skinnners Guide for information.
+
+### Translation Changes
+* The following new translation strings have been added:
+  + FriendRequestMessage
+  + FriendRequest
+  + GettingFriendRequests
+  + GetFriendRequestsOnStartup
+  + DeleteFriend
+  + DeleteFriendMessage
+  + ApproveFriendMessage
+  + ApprovedDate
 
 ## v1.0.1
 * Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
