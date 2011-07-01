@@ -263,6 +263,7 @@ The following skin controls are available for the Calendar window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|View button, controls user switching between My Shows, Premieres and All Shows|
+Button|3|Start Date button, allows you to set a different anchor date for the calendar **(NEW)**|
 Facade|50|Displays contents of calendar entries|
 
 **Note:** Label3 of facade is used to add Day Headers so you can distinguish between episodes and start of day. You may choose a different colour or make the font bold.
