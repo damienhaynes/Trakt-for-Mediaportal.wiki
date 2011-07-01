@@ -35,12 +35,12 @@ See [[Skin Designers Guide]] for more information.
   + DateTwoWeeksAgo
   + DateOneMonthAgo
 
-## v1.0.1
+## v1.0.1 (2011-06-23)
 * Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
 * Last selected item is now remembered when you exit and enter a window, e.g. Open Trailer from Trending Movies and then return will now re-select last selected movie. Note: this is not yet implemented in the Friends window.
 * Added German translations, thanks Manini.
 
-## v1.0.0
+## v1.0.0 (2011-06-21)
 * Converted Trakt to a window's plugin, with full skinable interface and translations. Trakt for MediaPortal has the following features:
   + View your personal TV Show Calendar.
   + View TV Show premieres Calendar (useful to know when the next season of a show starts or checkout a new show).
@@ -62,7 +62,7 @@ See [[Skin Designers Guide]] for more information.
 * Fixed episode counts for series/season did not update after synchronization of watched flags.
 * Improved Movie Syncing, will now also send theMovieDb.org ID when syncing movies with MovingPictures.
 
-## v0.9.5
+## v0.9.5 (2011-04-25)
 * If multiple plugins of the same media type are enabled Clean Library is disabled.
 * Correctly stops when the version of a plugin is not correct.
 * Settings are saved on when pressing OK in configuration and not only when Media Portal configuration is closed correctly.
@@ -70,17 +70,17 @@ See [[Skin Designers Guide]] for more information.
 * Stopped overflowing Trakt calls when setting Moving Pictures watched flags.
 * Sync is now done on a set timer as well as at startup to improve syncing multiple computers.
 
-## v0.9.4
+## v0.9.4 (2011-04-17)
 * Corrected syncing to match the behaviour of Trakt
 
-## v0.9.3
+## v0.9.3 (2011-04-03)
 * Added My Videos Support!
 * Misc Bug Fixes.
 
-## v0.9.2
+## v0.9.2 (2011-03-29)
 * Logging done in a separate file.
 * MP-TVSeries: Trakt Library will be kept in sync as much as possible if opted for by user in settings.
 * Fixed a bug where if a TV Show was watched any following Movies watched wouldn't scrobble.
 
-## v0.9.1
+## v0.9.1 (2011-03-27)
 * Initial Release.
