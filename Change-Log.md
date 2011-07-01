@@ -1,4 +1,5 @@
 ## v1.0.2 (TBA)
+* Added episode playback support from all episode windows such as: Calendar, Episode Watch List and Friends Episode Watch History.
 * Added a new button/menu option to Calendar which allows you to set a **Start Date**. Use can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago.
 * Added a new view to the Calendar window, '**All Shows**' allows you to see all shows airing in the week.
 * Added Trailer support from show and episode windows. Can now look for trailers on IMDb and YouTube.
