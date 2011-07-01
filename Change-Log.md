@@ -1,6 +1,7 @@
 ## v1.0.2 (TBA)
-* Added Trailer support from show and episode windows. Can now look for trailers on IMDb and YouTube.
+* Added a new button/menu option to Calendar which allows you to set a **Start Date**. Use can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago.
 * Added a new view to the Calendar window, '**All Shows**' allows you to see all shows airing in the week.
+* Added Trailer support from show and episode windows. Can now look for trailers on IMDb and YouTube.
 * Show Notify dialog on startup if there is any outstanding friend requests, this can be disabled from general settings.
 * Added menu item to friends window so you can '**Delete**' a friend.
 * Added Pending Friend Requests to friends window so you can easily '**Approve**' or '**Deny**' new friends.
@@ -10,7 +11,10 @@
 
 ### Skin Changes
 * Added new skin property to Friends window: **#Trakt.User.ApprovedDate**. This is a Date/Time value of when you approved a friend in your list. This is also now used as item2 in facade object.
-* Added new ToggleButton to General Settings window, this controls whether or not we check for any outstanding Friend Requests on startup. See Skinnners Guide for information.
+* Added new ToggleButton to General Settings window, this controls whether or not we check for any outstanding Friend Requests on startup.
+* Added new Button to Calendar window, this allows the user to set a different Start Date for the calendar view. If this is not implemented user can pick from context menu.
+
+See [[Skin Designers Guide]] for more information.
 
 ### Translation Changes
 * The following new translation strings have been added:
@@ -23,6 +27,12 @@
   + ApproveFriendMessage
   + ApprovedDate
   + CalendarAllShows
+  + StartDate
+  + DateToday
+  + DateYesterday
+  + DateOneWeekAgo
+  + DateTwoWeeksAgo
+  + DateOneMonthAgo
 
 ## v1.0.1
 * Fixed a delay in start of video playback when trakt was still syncing library in background. This typically occurred on start of MediaPortal.
