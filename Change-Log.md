@@ -16,6 +16,7 @@
 * Added new skin property to Friends window: **#Trakt.User.ApprovedDate**. This is a Date/Time value of when you approved a friend in your list. This is also now used as item2 in facade object.
 * Added new **ToggleButton** to General Settings window, this controls whether or not we check for any outstanding Friend Requests on startup.
 * Added new **Button** to Calendar window, this allows the user to set a different Start Date for the calendar view. If this is not implemented, the user can pick from context menu.
+* Added InCollection and Rating skin properties to Movie/Show Watch List windows.
 
 See [[Skin Designers Guide]] for more information.
 
