@@ -9,6 +9,7 @@
 * Added Pending Friend Requests to friends window so you can easily '**Approve**' or '**Deny**' new friends.
 * Improve '**Add to Watch List**' from Online Videos trailers, will now also send IMDb id for better match on trakt.
 * Friends episode/movie watched history will now show the last 100 items.
+* Remember last selected index when navigating Friends window.
 * Series restriction are now respected if toggling watched or rating episodes from MP-TVSeries GUI. Will also not sync back watched flags when series is restricted.
 
 ### Skin Changes
