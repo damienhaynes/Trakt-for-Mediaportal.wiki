@@ -1,4 +1,4 @@
-## v1.0.2 (TBA)
+## v1.0.2 (2011-07-02)
 * Added Library and Rating icons to posters in Movie/Show Watch List windows.
 * Added episode playback support from all episode windows such as: Calendar, Episode Watch List and Friends Episode Watch History.
 * Added a new button/menu option to Calendar which allows you to set a **Start Date**. User can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago.
