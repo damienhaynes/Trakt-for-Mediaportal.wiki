@@ -547,6 +547,8 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
