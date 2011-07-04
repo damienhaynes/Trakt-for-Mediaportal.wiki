@@ -1,4 +1,5 @@
 ## v1.0.3 (TBA)
+* Support for movie playback from MovingPictures when using MediaPortal 1.1. Movie will play directly rather than jump to MovingPictures details view first which is only possible in MediaPortal 1.2 Beta.
 * Improved image loading in Trending windows so that local artwork is displayed immediately followed by remote download queue.
 
 ## v1.0.2 (2011-07-02)
