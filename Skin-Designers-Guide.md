@@ -528,6 +528,12 @@ The Watch List window is used as a launching pad to the users Movie, TV Show and
 
 Skinners could also integrate these into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
 
+The Watch List windows share a common property to indicate the current user:
+
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.WatchList.CurrentUser|Damien|The Current User of the loaded Watch List e.g. you maybe viewing a friends watch list **(NEW)**|
+
 ## Movie Watch List
 The movie watch list window displays movies in the users watch list.
 
