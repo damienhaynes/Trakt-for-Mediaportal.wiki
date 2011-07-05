@@ -1,6 +1,18 @@
 ## v1.0.3 (TBA)
+* Added support to load a friends Movie/Show/Episode Watch List. When you select a friend from the Friends window and drill down to the next view, there are 3 additional items to choose from to load your friends watch lists.
 * Support for movie playback from MovingPictures when using MediaPortal 1.1. Movie will play directly rather than jump to MovingPictures details view first which is only possible in MediaPortal 1.2 Beta.
 * Improved image loading in Trending windows so that local artwork is displayed immediately followed by remote download queue.
+
+### Skin Changes
+* Added new skin property to Watch List windows: **#Trakt.WatchList.CurrentUser**. This indicates the current user (either yourself or a friend) of the loaded watch list.
+
+See [[Skin Designers Guide]] for more information.
+
+### Translation Changes
+* The following translation strings have been changed:
+  + NoShowWatchList
+  + NoMovieWatchList
+  + NoEpisodeWatchList
 
 ## v1.0.2 (2011-07-02)
 * Added Library and Rating icons to posters in Movie/Show Watch List windows.
