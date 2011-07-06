@@ -1,11 +1,12 @@
 ## v1.0.3 (TBA)
 * Fixed previous selected item not being remembered when using Filmstrip layout.
-* Added support to load a friends Movie/Show/Episode Watch List. When you select a friend from the Friends window and drill down to the next view, there are 3 additional items to choose from to load your friends watch lists.
+* Added support to load a friends Movie/Show/Episode Watch List. When you select a friend from the Friends window and drill down to the next view, there are 3 additional items to choose from to load your friends watch lists. When viewing a friends watch list, you can also add item to your personal watch list.
 * Support for movie playback from MovingPictures when using MediaPortal 1.1. Movie will play directly rather than jump to MovingPictures details view first which is only possible in MediaPortal 1.2 Beta.
 * Improved image loading in Trending windows so that local artwork is displayed immediately followed by remote download queue.
 
 ### Skin Changes
 * Added new skin property to Watch List windows: **#Trakt.WatchList.CurrentUser**. This indicates the current user (either yourself or a friend) of the loaded watch list.
+* Added new skin properties to Watch List windows: **#Trakt.Movie.InWatchList** and **#Trakt.Show.InWatchList**. You maybe viewing a friends watch list so these could come in handy although the plugin will show icons in poster if item is in watch list or not so these properties are most likely not needed.
 
 See [[Skin Designers Guide]] for more information.
 
