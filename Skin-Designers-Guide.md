@@ -552,6 +552,7 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(NEW)**|
 \#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
@@ -590,6 +591,7 @@ The show watch list window displays shows in the users Watch List.
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list, typically this is always true unless viewing a friends watch list **(NEW)**|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
