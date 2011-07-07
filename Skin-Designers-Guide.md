@@ -555,6 +555,8 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(NEW)**|
 \#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends elses watch list **(NEW)**|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(NEW)**|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
