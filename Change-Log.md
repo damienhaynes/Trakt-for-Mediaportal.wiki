@@ -1,4 +1,5 @@
 ## v1.0.3 (TBA)
+* Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
 * Added support to Play movie directly using 'Play' button on remote control. This will skip the 'Jump To' details view of corresponding plugin that has movie.
 * Fixed a bug where it was not possible to play movie from trakt windows when 'My Videos' was the only plugin handler enabled.
 * Fixed previous selected item not being remembered when using Filmstrip layout.
@@ -24,6 +25,14 @@ See [[Skin Designers Guide]] for more information.
   + NoShowWatchList
   + NoMovieWatchList
   + NoEpisodeWatchList
+
+* The following new translations have been added:
+  + AddFriend
+  + GettingSearchResults
+  + NoSearchResultsFound
+  + SearchForFriend
+  + SendFriendRequest
+  + Users
 
 ## v1.0.2 (2011-07-02)
 * Added Library and Rating icons to posters in Movie/Show Watch List windows.
