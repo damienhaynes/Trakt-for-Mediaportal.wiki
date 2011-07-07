@@ -8,7 +8,13 @@
 
 ### Skin Changes
 * Added new skin property to Watch List windows: **#Trakt.WatchList.CurrentUser**. This indicates the current user (either yourself or a friend) of the loaded watch list.
-* Added new skin properties to Watch List windows: **#Trakt.Movie.InWatchList** and **#Trakt.Show.InWatchList**. You maybe viewing a friends watch list so these could come in handy although the plugin will show icons in poster if item is in watch list or not so these properties are most likely not needed.
+* Also added some skin properties to Watch List windows which were previously unavailable: 
+  + #Trakt.Movie.InWatchList
+  + #Trakt.Show.InWatchList
+  + #Trakt.Movie.Plays
+  + #Trakt.Movie.Watched
+
+You maybe viewing a friends watch list so these could come in handy although the plugin will show icons in the poster for anything important to the user.
 
 See [[Skin Designers Guide]] for more information.
 
