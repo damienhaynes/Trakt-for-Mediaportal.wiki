@@ -3,6 +3,7 @@
 * Fixed a bug where it was not possible to play movie from trakt windows when 'My Videos' was the only plugin handler enabled.
 * Fixed previous selected item not being remembered when using Filmstrip layout.
 * Added support to load a friends Movie/Show/Episode Watch List. When you select a friend from the Friends window and drill down to the next view, there are 3 additional items to choose from to load your friends watch lists. When viewing a friends watch list, you can also add item to your personal watch list.
+* Added Rate/Library/Watched/WatchList menu items in Watch List window. Typically used when viewing a friends watch list.
 * Support for movie playback from MovingPictures when using MediaPortal 1.1. Movie will play directly rather than jump to MovingPictures details view first which is only possible in MediaPortal 1.2 Beta.
 * Improved image loading in Trending windows so that local artwork is displayed immediately followed by remote download queue.
 
