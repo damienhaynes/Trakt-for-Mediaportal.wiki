@@ -1,3 +1,6 @@
+## v1.0.4 (TBA)
+* Fix '(417) Expectation Failed' error that can occur for some users.
+
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
 * Added support to Play movie directly using 'Play' button on remote control. This will skip the 'Jump To' details view of corresponding plugin that has movie.
