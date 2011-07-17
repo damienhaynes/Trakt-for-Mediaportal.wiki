@@ -106,6 +106,8 @@ Here is an example of Fanart support for Trending Movies:
       <animation effect="fade" time="300" delay="300">hidden</animation>
     </control>
 
+**Note**: Trakt Shouts only supports a single fanart so Fading Fanart is not necessary.
+
 # Common Properties
 The following skin properties can be used throughout the trakt plugin windows:
 
@@ -219,6 +221,7 @@ Settings|87271|Trakt.Settings.xml|Used as a launch pad to Setting windows|
 Account Settings|87272|Trakt.Settings.Account.xml|Configuration of Account e.g. Signup/Login|
 Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on Sync/Scrobble|
 General Settings|87274|Trakt.Settings.General.xml|Configure general plugin settings|
+Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(NEW)**|
      
 ## Main
 The main window **Trakt.Main.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
@@ -269,16 +272,16 @@ Facade|50|Displays contents of calendar entries|
 **Note:** Label3 of facade is used to add Day Headers so you can distinguish between episodes and start of day. You may choose a different colour or make the font bold.
 
 ## Friends
-The Friends window allows users to browse their list of friends in a facade list control, when they select a friend they can drill down to see the users Watched Movies and Episode History. **Note:** currently only the previous 5 items are supported. 
+The Friends window allows users to browse their list of friends in a facade list control, when they select a friend they can drill down to see the users last 100 Watched Movies / Episodes or friends Personal Watch List.
 
-There are 3 different view levels in the Friends window, you can use the follwing skin properties to control the visibility of controls:
+There are 3 different view levels in the Friends window, you can use the following skin properties to control the visibility of controls:
 
 **Property** | **Possible Values** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.View.Level|Friends, WatchedTypes or WatchedHistory|Indicates one of three levels the user is currently navigating|
 \#Trakt.Selected.Type|Episodes or Movies|Indicates if user is in Movies or Episode Watched History, used in conjuction with **#Trakt.View.Level** property|
 
-See this example which demostrates showing the Selected Episode Thumbnail when in Episode Watched History:
+See this example which demonstrates showing the Selected Episode Thumbnail when in Episode Watched History:
 
     <control>
       <type>image</type>
@@ -359,7 +362,7 @@ The following skin controls are available for the Friends window:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
-Facade|50|Displays contents of calendar entries|
+Facade|50|Displays contents of friends, movie and episode watched history|
 
 ## Recommendations
 The Recommendations window is used as a launching pad to Movie and TV Show recommendations. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
@@ -710,6 +713,39 @@ General settings allows user to control general operating functions with-in trak
 ToggleButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
 ToggleButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
 ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(NEW)**|
+
+## Shouts
+The Shouts window allows users to view shouts for selected movies, shows or episodes. 
+
+### User Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.User.About|I love watching TV!|Description about yourself entered in trakt.tv user control panel|
+\#Trakt.User.Age|21|Age of user|
+\#Trakt.User.Avatar|http://vicmackey.trakt.tv/images/avatars/837.jpg|Url of users avatar|
+\#Trakt.User.AvatarFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Avatars\ltfearme.jpg|Local filename of stored avatar|
+\#Trakt.User.Username|ltfearme|Username of user|
+\#Trakt.User.FullName|Damien Haynes|Full name of user if entered online|
+\#Trakt.User.Gender|Male|Gender of user|
+\#Trakt.User.JoinDate|May 21st, 2011|Date signed up to trakt.tv|
+\#Trakt.User.Location|Sydney|Geographical Location of user|
+\#Trakt.User.Protected|False|Indicates if the user is marked as private|
+\#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
+
+### Shout Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Shout.Text|Best series finale ever!|The users shout for selected movie, show or episode|
+\#Trakt.Shout.Inserted|21/6/2011|Date/Time of when user created shout|
+\#Trakt.Shout.CurrentItem|Bones - 1x10|Title of movie, show or episode|
+\#Trakt.Shout.Fanart|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\MovingPictures\Backdrops\FullSize\{(500).Days.of.Summer} [-1433862524].jpg|Full path to movie, show fanart, this can be used in skin to display fanart|
+
+The following skin controls are available for the Shouts window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Facade|50|Displays list of users that have created shouts for the selected movie, show or episode|
+
 # GUI Dialogs
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
 
@@ -776,4 +812,25 @@ Button|97259|Rate Movie
       <posX>20</posX>
       <posY>642</posY>
       <visible>plugin.isenabled(Trakt)</visible>
+    </control>
+
+## Shouts
+You can create a button in MovingPictures, MP-TVSeries or My Videos Video Info windows to view shouts for the selected movie, show or episode. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97260|Shouts for selected item (plugin detects if its a movie, show or episode). Do **NOT** enter a Hyperlink property to window.
+
+**Example (TVSeries Hidden Menu in Series and Episode view)**
+
+    <control>
+      <description>Shouts</description>
+      <type>button</type>
+      <id>97260</id>
+      <label>#Trakt.Translation.Shouts.Label</label>
+      <onup>99994</onup>
+      <ondown>2</ondown>
+      <onright>50</onright>
+      <onleft>50</onleft>
+      <visible>plugin.isenabled(Trakt)+[control.isvisible(1239)|control.isvisible(1237)]</visible>
     </control>
