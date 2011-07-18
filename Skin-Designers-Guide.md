@@ -795,17 +795,17 @@ Button|97258|Add To Watch List button (plugin detects if its a movie or show)
       <visible>string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,IMDB)|string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)]+plugin.isenabled(Trakt)</visible>
     </control>
 
-## Rate Movie
-You can create a button in MediaPortal's Video Info Dialog/Window so users can rate movies as **Love** (Totally Ninja!) or **Hate** (Weak Sauce). The Video Info Dialog is typically invoked when viewing information for a movie from **My Videos** or **My TV** IMDB lookup. Add this button to skin to give users this functionality:
+## Rate
+You can create a button in MediaPortal's Video Info Dialog/Window, MovingPictures (details view) or TVSeries Hidden Menu so users can rate movies, shows and episodes as **Love** (Totally Ninja!) or **Hate** (Weak Sauce). The Video Info Dialog is typically invoked when viewing information for a movie from **My Videos** or **My TV** IMDB lookup (**F3** shortcut). Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
-Button|97259|Rate Movie
+Button|97259|Rate Movie, Show or Episode (Automatically Detected depending on window)
 
 **Example**
 
     <control>
-      <description>Trakt Rate Movie</description>
+      <description>Trakt Rate</description>
       <type>button</type>
       <id>97259</id>
       <label>#Trakt.Translation.Rate.Label</label>
@@ -832,5 +832,5 @@ Button|97260|Shouts for selected item (plugin detects if its a movie, show or ep
       <ondown>2</ondown>
       <onright>50</onright>
       <onleft>50</onleft>
-      <visible>plugin.isenabled(Trakt)+[control.isvisible(1239)|control.isvisible(1237)]</visible>
+      <visible>plugin.isenabled(Trakt)+[control.isvisible(1239)|control.isvisible(1237)]+![facadeview.smallicons|facadeview.largeicons]</visible>
     </control>
