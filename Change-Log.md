@@ -1,5 +1,22 @@
 ## v1.0.4 (TBA)
+* Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo.
+* Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
+* Added Skin support for Rate Movie, TV Show or Episode from MovingPictures and TV-Series.
 * Fix '(417) Expectation Failed' error that can occur for some users.
+
+### Skin Changes
+* New Shouts Window plus button for external access from 3rd party plugins.
+* Updated Plugin support for External Access of Rate Button.
+
+See [[Skin Designers Guide]] for more information.
+
+### Translation Changes
+The following new translation strings have been added:
+  + Age
+  + GettingShouts
+  + NoShoutsForItem
+  + Shout
+  + Shouts
 
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
@@ -24,12 +41,12 @@ You maybe viewing a friends watch list so these could come in handy although the
 See [[Skin Designers Guide]] for more information.
 
 ### Translation Changes
-* The following translation strings have been changed:
+The following translation strings have been changed:
   + NoShowWatchList
   + NoMovieWatchList
   + NoEpisodeWatchList
 
-* The following new translations have been added:
+The following new translations have been added:
   + AddFriend
   + GettingSearchResults
   + NoSearchResultsFound
