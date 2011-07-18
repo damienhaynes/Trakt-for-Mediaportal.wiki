@@ -2,7 +2,7 @@
 * Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo.
 * Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
 * Added Skin support for Rate Movie, TV Show or Episode from MovingPictures and TV-Series.
-* Fix '(417) Expectation Failed' error that can occur for some users.
+* Fix '**(417) Expectation Failed**' error that can occur for some users.
 
 ### Skin Changes
 * New Shouts Window plus button for external access from 3rd party plugins.
