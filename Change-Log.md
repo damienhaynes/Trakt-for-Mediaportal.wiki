@@ -12,11 +12,12 @@ See [[Skin Designers Guide]] for more information.
 
 ### Translation Changes
 The following new translation strings have been added:
-  + Age
-  + GettingShouts
-  + NoShoutsForItem
-  + Shout
-  + Shouts
+
+* Age
+* GettingShouts
+* NoShoutsForItem
+* Shout
+* Shouts
 
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
