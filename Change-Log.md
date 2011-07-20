@@ -1,4 +1,5 @@
 ## v1.0.4 (TBA)
+* Added option to My Shows Calendar menu to Hide TV Shows that are in your Watch List.
 * Added library/rating icons to Calendar episode images. Also updated Context Menu with new Library/Rate functions.
 * Updated My Films plugin handler to support full 2-way sync of watched flags, Watching/Scrobble to trakt.tv, Movie restrictions, Toggle Watched and Rating from My Films GUI.
 * Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo.
@@ -26,6 +27,8 @@ The following new translation strings have been added:
 * AddEpisodeToWatchList
 * RemoveShowFromWatchList
 * RemoveEpisodeFromWatchList
+* HideTVShowsInWatchlist
+* ShowTVShowsInWatchlist
 
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
