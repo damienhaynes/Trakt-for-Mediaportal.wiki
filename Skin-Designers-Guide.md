@@ -250,6 +250,13 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(NEW)**|
+\#Trakt.Show.Rating|love|User rating of the show, love or hate **(NEW)**|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW)**|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW)**|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(NEW)**|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved show **(NEW)**|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(NEW)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
@@ -258,6 +265,16 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
 \#Trakt.Episode.Runtime|60mins|Runtime of episode|
+\#Trakt.Episode.InWatchList|true|Indicates if episode is in your watch list **(NEW)**|
+\#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(NEW)**|
+\#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(NEW)**|
+\#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(NEW)**|
+\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(NEW)**|
+\#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW)**|
+\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW)**|
+\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(NEW)**|
+\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(NEW)**|
+\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(NEW)**|
 #Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
 
 ### Skin Controls
