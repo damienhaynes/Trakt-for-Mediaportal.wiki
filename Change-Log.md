@@ -1,4 +1,6 @@
 ## v1.0.4 (TBA)
+* Added library/rating icons to Calendar episode images. Also updated Context Menu with new Library/Rate functions.
+* Updated My Films plugin handler to support full 2-way sync of watched flags, Watching/Scrobble to trakt.tv, Movie restrictions, Toggle Watched and Rating from My Films GUI.
 * Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo.
 * Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
 * Added Skin support for Rate Movie, TV Show or Episode from MovingPictures and TV-Series.
@@ -7,6 +9,8 @@
 ### Skin Changes
 * New Shouts Window plus button for external access from 3rd party plugins.
 * Updated Plugin support for External Access of Rate Button.
+* User/Site Ratings and Library/WatchList skin properties added to Calendar window.
+* User/Site Ratings and Library/WatchList icons for episode images in Calendar window. SkinSettings can be changed for custom location, will default to top right and edge.
 
 See [[Skin Designers Guide]] for more information.
 
@@ -18,6 +22,10 @@ The following new translation strings have been added:
 * NoShoutsForItem
 * Shout
 * Shouts
+* AddShowToWatchList
+* AddEpisodeToWatchList
+* RemoveShowFromWatchList
+* RemoveEpisodeFromWatchList
 
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
