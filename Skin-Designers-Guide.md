@@ -463,16 +463,16 @@ The Trending window is used as a launching pad to Movie and TV Shows currently T
 
 [[/Images/Trending.jpg]]
 
-## Movies Trending
-The trending movies window displays movies activily been watched by trakt users now.
-
-[[/Images/TrendingMovies.jpg]]
-
-## Common Skin Properties
+### Common Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Trending.PeopleCount|107|Number of Total People watching tvshows/movies|
 \#Trakt.Trending.Description|107 people watching 80 tv shows right now!|Formatted message for Total People/Item count|
+
+## Movies Trending
+The trending movies window displays movies activily been watched by trakt users now.
+
+[[/Images/TrendingMovies.jpg]]
 
 ### Skin Properties
 **Property** | **Example** | **Description**
