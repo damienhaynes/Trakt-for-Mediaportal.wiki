@@ -10,6 +10,7 @@
 
 ### Skin Changes
 * New Shouts Window plus button for external access from 3rd party plugins.
+* Two new properties for the Trending windows: **#Trakt.Trending.PeopleCount** and **#Trakt.Trending.Description**.
 * Updated Plugin support for External Access of Rate Button.
 * User/Site Ratings and Library/WatchList skin properties added to Calendar window.
 * User/Site Ratings and Library/WatchList icons for episode images in Calendar window. SkinSettings can be changed for custom location, will default to top right and edge.
@@ -30,6 +31,8 @@ The following new translation strings have been added:
 * RemoveEpisodeFromWatchList
 * HideTVShowsInWatchlist
 * ShowTVShowsInWatchlist
+* TrendingMoviePeople
+* People
 
 ## v1.0.3 (2011-07-08)
 * Added ability to search for new friends and send friend requests to them. This can all be done from the Friends window.
