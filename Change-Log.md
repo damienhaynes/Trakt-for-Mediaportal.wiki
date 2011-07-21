@@ -1,5 +1,5 @@
 ## v1.0.4 (TBA)
-* Fixed previous user not being remembered in Watch List windows when loading a Trailer for selected item.
+* Fixed previous user not being remembered in Watch List windows when loading a Trailer or jump to Movie Details for selected item.
 * Added option to My Shows Calendar menu to Hide TV Shows that are in your Watch List.
 * Added library/rating icons to Calendar episode images. Also updated Context Menu with new Library/Rate functions.
 * Updated My Films plugin handler to support full 2-way sync of watched flags, Watching/Scrobble to trakt.tv, Movie restrictions, Toggle Watched and Rating from My Films GUI.
