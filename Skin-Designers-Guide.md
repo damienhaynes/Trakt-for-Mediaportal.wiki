@@ -468,6 +468,12 @@ The trending movies window displays movies activily been watched by trakt users 
 
 [[/Images/TrendingMovies.jpg]]
 
+## Common Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Trending.PeopleCount|107|Number of Total People watching tvshows/movies|
+\#Trakt.Trending.Description|107 people watching 80 tv shows right now!|Formatted message for Total People/Item count|
+
 ### Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
