@@ -32,6 +32,7 @@ The following new translation strings have been added:
 * HideTVShowsInWatchlist
 * ShowTVShowsInWatchlist
 * TrendingMoviePeople
+* TrendingTVShowPeople
 * People
 
 ## v1.0.3 (2011-07-08)
