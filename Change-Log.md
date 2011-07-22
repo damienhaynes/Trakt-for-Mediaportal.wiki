@@ -1,12 +1,12 @@
-## v1.0.4 (TBA)
-* Fixed previous user not being remembered in Watch List windows when loading a Trailer or jump to Movie Details for selected item.
+## v1.0.4 (2011-07-22)
+* Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo. Requires updated skin support.
+* Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
+* Added Skin support for Rate Movie, TV Show or Episode from MovingPictures and TV-Series.
 * Added option to My Shows Calendar menu to Hide TV Shows that are in your Watch List.
 * Added library/rating icons to Calendar episode images. Also updated Context Menu with new Library/Rate functions.
 * Updated My Films plugin handler to support full 2-way sync of watched flags, Watching/Scrobble to trakt.tv, Movie restrictions, Toggle Watched and Rating from My Films GUI.
-* Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo.
-* Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
-* Added Skin support for Rate Movie, TV Show or Episode from MovingPictures and TV-Series.
-* Fix '**(417) Expectation Failed**' error that can occur for some users.
+* Fixed previous user not being remembered in Watch List windows when loading a Trailer or jump to Movie Details for selected item.
+* Fixed '**(417) Expectation Failed**' error that can occur for some users.
 
 ### Skin Changes
 * New Shouts Window plus button for external access from 3rd party plugins.
