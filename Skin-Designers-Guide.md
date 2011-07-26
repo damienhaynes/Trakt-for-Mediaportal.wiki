@@ -7,10 +7,10 @@ You can make use any of the plugins string translations to create button menus, 
 
 **Property** | **English** |
 :-----------|:------------|
-\#Trakt.Translations.Friends.Label|Friends|
-\#Trakt.Translations.Recommendations.Label|Recommendations|
-\#Trakt.Translations.Trending.Label|Trending|
-\#Trakt.Translations.Settings.Label|Settings|
+\#Trakt.Translation.Friends.Label|Friends|
+\#Trakt.Translation.Recommendations.Label|Recommendations|
+\#Trakt.Translation.Trending.Label|Trending|
+\#Trakt.Translation.Settings.Label|Settings|
 
 There is a wide selection of translated strings to choose from, [here](https://github.com/Technicolour/Trakt-for-Mediaportal/blob/master/TraktPlugin/Resources/Languages/en-US.xml) is a complete list. Use the Field value in the skin property to get the translation you require.
 
@@ -204,7 +204,7 @@ The Trakt plugin is made up of several GUI windows, one for each area of interes
 
 **Name** | **Window ID** | **Skin File** | **Description** |
 :-----------|:------------|:-------------|:-------------|
-Main|87258|Trakt.Main.xml|Used as a launch pad to other trakt windows|
+Main|87258|Trakt.xml|Used as a launch pad to other trakt windows|
 Calendar|87259|Trakt.Calendar.xml|Displays users TV Show Calendar (Premieres & My Shows)|
 Friends|87260|Trakt.Friends.xml|Displays users Friends List and their TV Show\Movie Watch History|
 Recommendations|87261|Trakt.Recommendations.xml|Used as a launch pad to movie and tvshow recommendation windows|
@@ -224,7 +224,7 @@ General Settings|87274|Trakt.Settings.General.xml|Configure general plugin setti
 Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(NEW)**|
      
 ## Main
-The main window **Trakt.Main.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
+The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
 
 [[/Images/MainMenu.jpg]]
 
