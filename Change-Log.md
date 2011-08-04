@@ -1,3 +1,14 @@
+## v1.0.5 (TBA)
+* Added trakt integration into MovingPictures Categories and Filters menus. This is disabled by default, and can be enabled from configuration or from with-in GUI in General Settings. The trakt plugin will create a trakt root category with two sub-nodes, one for your **Recommendations** and one for your **Watch List**. Categories/Filters are updated on startup and every sync interval (by default every 24hrs).
+* Added support to jump to OnlineVideos IMDB trailers when a non-local movie is attempted to be played from trakt windows.
+* Fixed a bug in Calendar window where day header was shown with no underlying episodes if watch-list filter was enabled.
+* Faster startup of plugin, ensure that we test connection in background so we dont block initialization of MediaPortal.
+
+### Skin Changes
+* Two new Toggle Buttons added to General Settings window to enable/disable trakt **Watch List** and **Recommendations** categories in MovingPictures plugin.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.0.5)** to find latest changes. 
+
 ## v1.0.4 (2011-07-22)
 * Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo. Requires updated skin support.
 * Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
@@ -14,8 +25,6 @@
 * Updated Plugin support for External Access of Rate Button.
 * User/Site Ratings and Library/WatchList skin properties added to Calendar window.
 * User/Site Ratings and Library/WatchList icons for episode images in Calendar window. SkinSettings can be changed for custom location, will default to top right and edge.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.0.4)** to find latest changes. 
 
 ### Translation Changes
 The following new translation strings have been added:
