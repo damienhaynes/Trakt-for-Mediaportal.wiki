@@ -221,7 +221,7 @@ Settings|87271|Trakt.Settings.xml|Used as a launch pad to Setting windows|
 Account Settings|87272|Trakt.Settings.Account.xml|Configuration of Account e.g. Signup/Login|
 Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on Sync/Scrobble|
 General Settings|87274|Trakt.Settings.General.xml|Configure general plugin settings|
-Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(NEW)**|
+Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(NEW: v1.0.4)**|
      
 ## Main
 The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
@@ -250,13 +250,13 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
-\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(NEW)**|
-\#Trakt.Show.Rating|love|User rating of the show, love or hate **(NEW)**|
-\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW)**|
-\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW)**|
-\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(NEW)**|
-\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved show **(NEW)**|
-\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(NEW)**|
+\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(NEW: v1.0.4)**|
+\#Trakt.Show.Rating|love|User rating of the show, love or hate **(NEW: v1.0.4)**|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW: v1.0.4)**|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW: v1.0.4)**|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(NEW: v1.0.4)**|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved show **(NEW: v1.0.4)**|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(NEW: v1.0.4)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
@@ -265,16 +265,16 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
 \#Trakt.Episode.Runtime|60mins|Runtime of episode|
-\#Trakt.Episode.InWatchList|true|Indicates if episode is in your watch list **(NEW)**|
-\#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(NEW)**|
-\#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(NEW)**|
-\#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(NEW)**|
-\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(NEW)**|
-\#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW)**|
-\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW)**|
-\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(NEW)**|
-\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(NEW)**|
-\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(NEW)**|
+\#Trakt.Episode.InWatchList|true|Indicates if episode is in your watch list **(NEW: v1.0.4)**|
+\#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(NEW: v1.0.4)**|
+\#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(NEW: v1.0.4)**|
+\#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(NEW: v1.0.4)**|
+\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(NEW: v1.0.4)**|
+\#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(NEW: v1.0.4)**|
+\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(NEW: v1.0.4)**|
+\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(NEW: v1.0.4)**|
+\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(NEW: v1.0.4)**|
+\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(NEW: v1.0.4)**|
 #Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
 
 ### Skin Controls
@@ -283,7 +283,7 @@ The following skin controls are available for the Calendar window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|View button, controls user switching between My Shows, Premieres and All Shows|
-Button|3|Start Date button, allows you to set a different anchor date for the calendar **(NEW)**|
+Button|3|Start Date button, allows you to set a different anchor date for the calendar **(NEW: v1.0.2)**|
 Facade|50|Displays contents of calendar entries|
 
 **Note:** Label3 of facade is used to add Day Headers so you can distinguish between episodes and start of day. You may choose a different colour or make the font bold.
@@ -558,7 +558,7 @@ The Watch List windows share a common property to indicate the current user:
 
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\#Trakt.WatchList.CurrentUser|Damien|The Current User of the loaded Watch List e.g. you maybe viewing a friends watch list **(NEW)**|
+\#Trakt.WatchList.CurrentUser|Damien|The Current User of the loaded Watch List e.g. you maybe viewing a friends watch list **(NEW: v1.0.3)**|
 
 ## Movie Watch List
 The movie watch list window displays movies in the users watch list.
@@ -578,11 +578,11 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
-\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(NEW)**|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(NEW: v1.0.3)**|
 \#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
-\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends elses watch list **(NEW)**|
-\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(NEW)**|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends elses watch list **(NEW: v1.0.3)**|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(NEW: v1.0.3)**|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
@@ -619,7 +619,7 @@ The show watch list window displays shows in the users Watch List.
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
-\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list, typically this is always true unless viewing a friends watch list **(NEW)**|
+\#Trakt.Show.InWatchList|true|Indicates if show is in your watch list, typically this is always true unless viewing a friends watch list **(NEW: v1.0.3)**|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
@@ -735,7 +735,7 @@ General settings allows user to control general operating functions with-in trak
 :-----------|:------------|:------------|
 ToggleButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
 ToggleButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
-ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(NEW)**|
+ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(NEW: v1.0.2)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
