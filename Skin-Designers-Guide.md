@@ -176,8 +176,8 @@ Library and Rating icon positions are controlled by their corresponding Skin Set
 # Skin Settings
 Skin Settings is a special skin xml used by skinners to customize certain settings controlled by plugin e.g. adding icons on posters. 
 
-## Poster Icons
-Poster Icon positions are controlled by the following xml, for more information see Artwork section:
+## Poster and Episode Icons
+Poster/Episode Icon positions are controlled by the following xml, for more information see Artwork section:
 
 [[/Images/PosterIconsExample.jpg]]
 
@@ -186,15 +186,23 @@ Poster Icon positions are controlled by the following xml, for more information 
         <posx>178</posx>
         <posy>0</posy>
       </posters>
+      <episodethumbs>
+        <posx>278</posx>
+        <posy>0</posy>
+      </episodethumbs>
     </mainoverlayicons>
 
-In example above we display 122px wide icon in the top right hand corner ie (300px - 122px) = 178px origin.
+In example above we display 122px wide icon in the top right hand corner of poster ie (Poster: 300px - 122px) = 178px origin and (Episode Thumb: 400px - 122px) = 278px origin.
 
     <ratingoverlayicons>
       <posters>
         <posx>178</posx>
         <posy>0</posy>
        </posters>
+       <episodethumbs>
+         <posx>278</posx>
+         <posy>0</posy>
+       <episodethumbs>
     </ratingoverlayicons>
 
 Currently only posters are supported for icons.
