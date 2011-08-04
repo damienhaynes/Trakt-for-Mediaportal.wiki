@@ -5,7 +5,7 @@
 * Faster startup of plugin, ensure that we test connection in background so we dont block initialization of MediaPortal.
 
 ### Skin Changes
-* Two new Toggle Buttons added to General Settings window to enable/disable trakt **Watch List** and **Recommendations** categories in MovingPictures plugin.
+* Two new Toggle Buttons added to General Settings window to enable/disable trakt **Watch List** and **Recommendations** Categories/Filters in MovingPictures plugin.
 
 See [[Skin Designers Guide]] for more information. Search for **(v1.0.5)** to find latest changes. 
 
