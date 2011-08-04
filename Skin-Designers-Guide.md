@@ -334,7 +334,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.User.FullName|Damien Haynes|Full name of user if entered online|
 \#Trakt.User.Gender|Male|Gender of user|
 \#Trakt.User.JoinDate|May 21st, 2011|Date signed up to trakt.tv|
-\#Trakt.User.ApprovedDate|June 13th, 2011|Date friend was approved (**NEW**)|
+\#Trakt.User.ApprovedDate|June 13th, 2011|Date friend was approved **(v1.0.2)**|
 \#Trakt.User.Location|Sydney|Geographical Location of user|
 \#Trakt.User.Protected|False|Indicates if the user is marked as private|
 \#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
