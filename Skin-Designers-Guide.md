@@ -744,6 +744,8 @@ General settings allows user to control general operating functions with-in trak
 ToggleButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
 ToggleButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
 ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(v1.0.2)**|
+ToggleButton|5|MovingPictures Categories toggle button, enable to create Recommendations/Watch List categories **(v1.0.5)**|
+ToggleButton|6|MovingPictures Filters toggle button, enable to create Recommendations/Watch List filter menu items **(v1.0.5)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
