@@ -4,7 +4,8 @@
 * Added a prompt for user to Synchronize Libraries to trakt if new plugins are enabled in GUI Settings. No longer need to restart or wait for next Sync interval.
 * Fixed a bug in Calendar window where day header was shown with no underlying episodes if watch-list filter was enabled.
 * Fixed cached data not being cleared when signing in as a different user in GUI.
-* Faster startup of plugin, ensure that we test connection in background so we dont block initialization of MediaPortal.
+* Fixed current friend item not being remembered when re-entering friends list.
+* Improved startup speed of plugin, ensure that we test connection in background so we dont block initialization of MediaPortal.
 
 ### Skin Changes
 * Two new Toggle Buttons added to General Settings window to enable/disable trakt **Watch List** and **Recommendations** Categories/Filters in MovingPictures plugin.
