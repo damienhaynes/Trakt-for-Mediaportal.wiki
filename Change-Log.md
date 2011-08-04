@@ -1,6 +1,7 @@
 ## v1.0.5 (TBA)
 * Added trakt integration into MovingPictures Categories and Filters menus. This is disabled by default, and can be enabled from configuration or from with-in GUI in General Settings. The trakt plugin will create a trakt root category with two sub-nodes, one for your **Recommendations** and one for your **Watch List**. Categories/Filters are updated on startup and every sync interval (by default every 24hrs).
 * Added support to jump to OnlineVideos IMDB trailers when a non-local movie is attempted to be played from trakt windows.
+* Added a prompt for user to Synchronize Libraries to trakt if new plugins are enabled in GUI Settings. No longer need to restart or wait for next Sync interval.
 * Fixed a bug in Calendar window where day header was shown with no underlying episodes if watch-list filter was enabled.
 * Faster startup of plugin, ensure that we test connection in background so we dont block initialization of MediaPortal.
 
