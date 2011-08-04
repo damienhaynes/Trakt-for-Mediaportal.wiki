@@ -15,7 +15,7 @@
 * User/Site Ratings and Library/WatchList skin properties added to Calendar window.
 * User/Site Ratings and Library/WatchList icons for episode images in Calendar window. SkinSettings can be changed for custom location, will default to top right and edge.
 
-See [[Skin Designers Guide]] for more information. Search for **(NEW)** to find latest changes. 
+See [[Skin Designers Guide]] for more information. Search for **(v1.0.4)** to find latest changes. 
 
 ### Translation Changes
 The following new translation strings have been added:
