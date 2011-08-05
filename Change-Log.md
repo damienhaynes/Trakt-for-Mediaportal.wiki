@@ -12,6 +12,19 @@
 
 See [[Skin Designers Guide]] for more information. Search for **(v1.0.5)** to find latest changes. 
 
+### Translation Changes
+The following new translation strings have been added:
+
+* CreateMovingPicturesCategories
+* CreateMovingPicturesFilters
+* CreatingCategories
+* CreatingFilters
+* NoMovingPictures
+* UpdatingCategories
+* UpdatingFilters
+* Synchronize
+* SynchronizeNow
+
 ## v1.0.4 (2011-07-22)
 * Added new Trakt **Shouts** Window, can view any shouts made by users from any Trakt Window or Compatible External Plugins: MovingPictures, MP-TVSeries, My Videos VideoInfo. Requires updated skin support.
 * Added Skin support for Shouts button from external plugin windows: TV-Series, MovingPictures and My Videos Video Info.
