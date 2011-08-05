@@ -475,7 +475,7 @@ The Trending window is used as a launching pad to Movie and TV Shows currently T
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Trending.PeopleCount|107|Number of Total People watching tvshows/movies|
-\#Trakt.Trending.Description|107 people watching 80 tv shows right now!|Formatted message for Total People/Item count|
+\#Trakt.Trending.Description|107 people watching 80 tv shows right now! / 107 people watching 80 movies right now!|Formatted message for Total People/Item count|
 
 ## Movies Trending
 The trending movies window displays movies activily been watched by trakt users now.
