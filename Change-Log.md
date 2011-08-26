@@ -1,3 +1,29 @@
+## v1.1.0 (2011-08-27)
+* Added support for **My Anime** plugin, requires latest version v2.6.2. Support all major features like Library Syncing and Scrobbling.
+* Added support for **OnlineVideos** plugin, only supports scrobbling. Not all sites are supported, currently there is support for WatchSeries, WatchMovies and South Park sites.
+* Added **Play First Unwatched** support from trakt tv show windows e.g. Trending Shows. If you have the corresponding show locally then pressing Play will search for the first unwatched episode in your local collection, if no unwatched episodes exist it will play the most recent. If the show does not exist locally then a trailer lookup is done on IMDb trailers.
+* When a new movie is added or watched with-in MovingPictures the Recommendations/WatchList categories will be updated. 
+* Added Better error checking in plugin handlers.
+* Added warning message to Trakt Settings Plugin window, if skin is out of date warning will be given to user to select plugin handlers from configuration.
+* If some movies fails to sync, we now log these movies on startup and only attempt to sync them again after 7 days. These are usually because of invalid information in local library, not valid movies or movies do not exist on themoviedb.org.
+* We now use UTF-8 encoding for all web posts/responses, should also make logs clear to read debug posts.
+* Fixed a bug with Movie restrictions in My Videos. Did not work correctly for individual movies.
+* Fixed a bug with TVSeries Import Complete event not triggering a sync in some conditions.
+* Fixed Aspect Ratio of Toggle Buttons and skin navigation in DefaultWide skin.
+* Added better accessibility to trakt plugin API from external plugins.
+* Added skin support for **Add To Watchlist** from MovingPictures details view.
+* Update Danish translations, thanks 1stdead.
+
+### Skin Changes
+* Two new Toggle Buttons added to Plugin Settings window to enable/disable OnlineVideos and My Anime plugin handlers.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.1.0)** to find latest changes. 
+
+### Translation Changes
+The following new translation strings have been added:
+
+* SkinPluginsOutOfDate
+
 ## v1.0.5 (2011-08-05)
 * Added trakt integration into MovingPictures Categories and Filters menus. This is disabled by default, and can be enabled from configuration or from with-in GUI in General Settings. The trakt plugin will create a trakt root category with two sub-nodes, one for your **Recommendations** and one for your **Watch List**. Categories/Filters are updated on startup and every sync interval (by default every 24hrs).
 * Added support to jump to OnlineVideos IMDB trailers when a non-local movie is attempted to be played from trakt windows.
@@ -9,8 +35,6 @@
 
 ### Skin Changes
 * Two new Toggle Buttons added to General Settings window to enable/disable trakt **Watch List** and **Recommendations** Categories/Filters in MovingPictures plugin.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.0.5)** to find latest changes. 
 
 ### Translation Changes
 The following new translation strings have been added:
