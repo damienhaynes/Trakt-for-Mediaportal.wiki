@@ -16,6 +16,7 @@
 
 ### Skin Changes
 * Two new Toggle Buttons added to Plugin Settings window to enable/disable OnlineVideos and My Anime plugin handlers.
+* Support for **Add to WatchList** from MovingPictures details view.
 
 See [[Skin Designers Guide]] for more information. Search for **(v1.1.0)** to find latest changes. 
 
