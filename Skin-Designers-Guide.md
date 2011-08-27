@@ -735,6 +735,8 @@ ToggleButton|2|TVSeries toggle button|
 ToggleButton|3|Moving Pictures toggle button|
 ToggleButton|4|My Videos toggle button|
 ToggleButton|5|My Films toggle button|
+ToggleButton|6|OnlineVideos toggle button **(v1.1.0)**|
+ToggleButton|7|My Anime toggle button **(v1.1.0)**|
 
 ## General Settings
 General settings allows user to control general operating functions with-in trakt plugin. The following is a list of settings currently available to be set from GUI.
@@ -806,7 +808,7 @@ Button|101|Hate button|
 The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
 
 ## Add to Watch List
-You can create a button in Online Videos iTunes/IMDB details view so users can add any interesting movies or shows they see to their personal watch list. The IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
+You can create a button in Online Videos iTunes/IMDB details view or MovingPictures details view (**(v1.1.0)**) so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
