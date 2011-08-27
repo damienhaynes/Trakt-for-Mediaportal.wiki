@@ -2,6 +2,8 @@ The purpose of this document is to help you understand how Trakt interacts with 
 
 It's recommended that you use the **DefaultWide (16:9)** or **Default (4:3)** skin as a base which is installed with the release. It is written by the same people that write the plug-in, so if you are having trouble getting something to work right, refer to this skin.  
 
+If you want to see whats **NEW** in a particular version, search for the version throughout this page e.g. To see what has changed in v1.0.5, perform a search on term '**1.0.5**'.
+
 # Translations
 You can make use any of the plugins string translations to create button menus, headings, labels etc. Syntax for translations are just simple skin properties in the form #Trakt.Translation._$(string)_.Label e.g.
 
@@ -808,7 +810,7 @@ Button|101|Hate button|
 The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
 
 ## Add to Watch List
-You can create a button in Online Videos iTunes/IMDB details view or MovingPictures details view (**(v1.1.0)**) so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
+You can create a button in Online Videos iTunes/IMDB details view or MovingPictures details view **(v1.1.0)** so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
