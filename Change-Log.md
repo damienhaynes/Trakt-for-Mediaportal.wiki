@@ -12,6 +12,7 @@
 * Fixed Aspect Ratio of Toggle Buttons and skin navigation in DefaultWide skin.
 * Added better accessibility to trakt plugin API from external plugins.
 * Added skin support for **Add To Watchlist** from MovingPictures details view.
+* Made it optional to clear watched flags when clearing trakt library from configuration.
 * Update Danish translations, thanks 1stdead.
 
 ### Skin Changes
