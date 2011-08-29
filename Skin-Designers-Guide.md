@@ -207,7 +207,6 @@ In example above we display 122px wide icon in the top right hand corner of post
        </episodethumbs>
     </ratingoverlayicons>
 
-Currently only posters are supported for icons.
 
 # GUI Windows
 The Trakt plugin is made up of several GUI windows, one for each area of interest e.g. TV Calendar, Recommended Movies, Trending TV Shows etc. Here is a break down of the windows available:
