@@ -1,3 +1,10 @@
+## v1.1.1 (TBA)
+* Fixed **#Trakt.Items** property in Friends window having incorrect count.
+* Fixed **#selectedindex** property on calendar to only consider episodes.
+
+### Skin Changes
+* Added new property to Calendar window **#Trakt.Calendar.Selected.Date**, this displays the Long Date format of the Air Date for the selected episode.
+
 ## v1.1.0 (2011-08-27)
 * Added support for **My Anime** plugin, requires latest version v2.6.2. Support all major features like Library Syncing and Scrobbling.
 * Added support for **OnlineVideos** plugin, only supports scrobbling. Not all sites are supported, currently there is support for WatchSeries, WatchMovies and South Park sites.
