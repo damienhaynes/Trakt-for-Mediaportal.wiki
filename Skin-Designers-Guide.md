@@ -245,7 +245,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 ### Calendar Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\#Trakt.Calendar.Selected.Date|Sunday, 10th June 2011|The Long AirDate of the selected episode on calendar **(v1.1.1)**|
+\#Trakt.Calendar.Selected.Date|Sunday, 12 June 2011|The Long AirDate of the selected episode on calendar **(v1.1.1)**|
 \#selecteditem|2|The selected episode index in calendar, overrides the default MediaPortal skin property. This can be used together with #itemcount e.g. (#selectedindex / #itemcount) **(v1.1.1)**|
 
 **Property** | **Example** | **Description**
