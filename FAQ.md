@@ -7,7 +7,7 @@ files here:
 
 > Vista and Win7: C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\
 
-> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal?\MediaPortal?\thumbs\Trakt\
+> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal\MediaPortal\thumbs\Trakt\
 
 ### Location of Log File ###
 
@@ -15,7 +15,7 @@ The log for this plugin is named  - TraktPlugin.log - and can be found  in the f
 
 > Vista and Win7: C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\log\
 
-> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal?\MediaPortal?\log\
+> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal\MediaPortal\log\
 
 
 ### Supported Skins ###
