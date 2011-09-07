@@ -11,6 +11,7 @@ It currently supports the following plugins:
 * MP-TVSeries
 * My Films v5.0+
 * My Anime v2.42+
+* OnlineVideos 0.31+
 
 ## Table of Contents
 * [[Change Log]]
