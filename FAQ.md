@@ -36,3 +36,7 @@ Mustayaluca,
 PureVisionHD,
 PureVisionHD (Blue),
 StreamedMP.
+
+### Why does Trakt plugin work better on MP 1.2b+ than 1.1.x ###
+
+Even though the trakt plugin will work on MediaPortal 1.1 there is some features which are not available such as jump to moving pictures plugin for movies in your watch list/recommendations or jump to Online Videos to play trailers on selected movies. We also recommend MediaPortal 1.2 Beta due to issues with the Texture Manager which result in image issues when setting to list (facade). In MediaPortal 1.2 you can see the images as soon as they are downloaded rather than wait for groups of images to complete (are much better experience overall).
