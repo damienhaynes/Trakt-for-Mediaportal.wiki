@@ -14,6 +14,7 @@ It currently supports the following plugins:
 * OnlineVideos 0.31+
 
 ## Table of Contents
+* [[User Guide]]
 * [[Change Log]]
 * [[Skin Designers Guide]]
 * [[Screenshots]]
