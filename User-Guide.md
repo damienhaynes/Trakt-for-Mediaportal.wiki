@@ -39,18 +39,27 @@ Description of Available Settings:
 * Download Fanart - this will download fanart for movies and shows etc.
 * Download Original Sized Fanart - this will download the above Fanart in the best quality available, it will not be resized and reduced, so will be of a better quality image.
 * Get Friends Requests on Startup - if selected, you will be prompted to approve or deny a friend request made via the trakt.tv site
-* Create Moving Pictures Categories - 
-* Create Moving Pictures Filters - 
+* Create Moving Pictures Categories - The trakt plugin will create a trakt root category with two sub-nodes, one for your Recommendations and one for your Watch List. Categories/Filters are updated on startup and every sync interval (by default every 24hrs).
+* Create Moving Pictures Filters - See Above
 
 ## Using the Plugin ##
 
 * Calender
+
 button/menu option to Calendar which allows you to set a Start Date. User can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago
 'All Shows' allows you to see all shows airing in the week.
+
+
 * Friends
- menu item to friends window so you can 'Delete' a friend.
+
+menu item to friends window so you can 'Delete' a friend.
+ability to search for new friends and send friend requests to them.
+
+
 * Recommendations
+
 * Trending
+
 * Watch List
 
 
