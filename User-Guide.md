@@ -29,6 +29,24 @@ Next, you need to select which plugins you would like Trakt to communicate with
 * Select any or all of the plugins shown.
 * Go back to the main trakt screen
 
+Lasty, you can now modify the GENERAL SETTINGS for the plugin
+
+* Click SETTINGS
+* Click GENERAL
+
+Description of Available Settings:
+
+* Download Fanart - this will download fanart for movies and shows etc.
+* Download Original Sized Fanart - this will download the above Fanart in the best quality available, it will not be resized and reduced, so will be of a better quality image.
+* Get Friends Requests on Startup - if selected, you will be prompted to add or ignore a friend request made via the trakt.tv site
+* Create Moving Pictures Categories - 
+
+
+
+
+
+
+
 
 
 
