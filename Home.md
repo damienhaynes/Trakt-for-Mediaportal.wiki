@@ -10,6 +10,7 @@ It currently supports the following plugins:
 * Moving Pictures
 * MP-TVSeries
 * My Films v5.0+
+* My Anime v2.42+
 
 ## Table of Contents
 * [[Change Log]]
