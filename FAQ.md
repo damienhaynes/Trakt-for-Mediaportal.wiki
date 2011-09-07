@@ -1,13 +1,22 @@
 # Frequenty Asked Questions #
 
-### Locations of Artwork ###
+### Location of Artwork ###
 
 Should you need to backup / move artwork this plugin as already downloaded, you can find the location of these
 files here:
 
-> Vista and Win7: C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt
+> Vista and Win7: C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\
 
-> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal?\MediaPortal?\thumbs\Trakt
+> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal?\MediaPortal?\thumbs\Trakt\
+
+### Location of Log File ###
+
+The log for this plugin is named  - TraktPlugin.log - and can be found  in the following location
+
+> Vista and Win7: C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\log\
+
+> XP C:\Documents and Settings\All Users\Application Data\Team MediaPortal?\MediaPortal?\log\
+
 
 ### Supported Skins ###
 
