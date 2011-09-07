@@ -40,6 +40,15 @@ Description of Available Settings:
 * Download Original Sized Fanart - this will download the above Fanart in the best quality available, it will not be resized and reduced, so will be of a better quality image.
 * Get Friends Requests on Startup - if selected, you will be prompted to add or ignore a friend request made via the trakt.tv site
 * Create Moving Pictures Categories - 
+* Create Moving Pictures Filters - 
+
+## Using the Plugin ##
+
+* Calender
+* Friends
+* Recommendations
+* Trending
+* Watch List
 
 
 
