@@ -38,14 +38,17 @@ Description of Available Settings:
 
 * Download Fanart - this will download fanart for movies and shows etc.
 * Download Original Sized Fanart - this will download the above Fanart in the best quality available, it will not be resized and reduced, so will be of a better quality image.
-* Get Friends Requests on Startup - if selected, you will be prompted to add or ignore a friend request made via the trakt.tv site
+* Get Friends Requests on Startup - if selected, you will be prompted to approve or deny a friend request made via the trakt.tv site
 * Create Moving Pictures Categories - 
 * Create Moving Pictures Filters - 
 
 ## Using the Plugin ##
 
 * Calender
+button/menu option to Calendar which allows you to set a Start Date. User can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago
+'All Shows' allows you to see all shows airing in the week.
 * Friends
+ menu item to friends window so you can 'Delete' a friend.
 * Recommendations
 * Trending
 * Watch List
