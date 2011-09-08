@@ -130,13 +130,33 @@ If you have that movie or show, and you click on it, it will play that movie or 
 
 * Watch List
 
-In this menu, there are 3 Categories to view what you have added, or remove what you have previously added to
+In this menu, there are 3 Categories to view what you have added, or remove what you have previously added to watch lists
+via this plugin and or the trakt.tv website.
  
  * Movie Watch List
  * Show Watch List
  * Episode Watch List
 
+Special Note for Movies:
 
+If you have a movie locally and its in your watch list, you can see those items in Moving Pictures, TRAKT menu if you have enabled "Create Moving Pictures Categories" in settings.
+
+
+The following are the menu options available in the Watch List menu.
+
+Mark as Watched - Only for movies, you can mark that movie as already watched
+
+Remove from Watch List - delete this from your watch list
+
+Trailers - view a trailer online for the movie or show
+
+Rate Movie / Show - Add a rating
+
+Shouts - write a shout about the movie or show
+
+Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
+
+Watch List
 
 
 
