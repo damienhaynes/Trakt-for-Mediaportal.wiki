@@ -1,4 +1,4 @@
-## v1.1.1 (TBA)
+## v1.1.1 (2011-09-08)
 * Fixed **Back** navigation when browsing MovingPictures Categories.
 * Fixed friends watch history not updating because it was not being cleared from cache.
 * Fixed **#Trakt.Items** property in Friends window having incorrect count.
