@@ -89,9 +89,23 @@ using the Menu in Friends, the following is Available
  * Delete Friend - delete the selected friend from your friends list
 
 
-
-
 * Recommendations
+
+In this screen, you can see Movies and Shows which have been recommend to you, this list is generated
+from the trakt.tv recommendation engine.
+
+When viewing Recommended Movies or Shows, you have the following Menu Options
+
+ * Add / Remove from Watch List  - add or delete this from your watch list
+
+ * Trailers - view a trailer online for the movie or show
+
+ * Rate Movie / Show - Add a rating
+
+ * Shouts - write a shout about the movie or show
+
+ * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
+
 
 * Trending
 
