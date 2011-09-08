@@ -145,19 +145,17 @@ If you have a movie locally and its in your watch list, you can see those items 
 
 The following are the menu options available in the Watch List menu.
 
-Mark as Watched - Only for movies, you can mark that movie as already watched
+ * Mark as Watched - Only for movies, you can mark that movie as already watched
 
-Remove from Watch List - delete this from your watch list
+ * Remove from Watch List  - add or delete this from your watch list
 
-Trailers - view a trailer online for the movie or show
+ * Trailers - view a trailer online for the movie or show
 
-Rate Movie / Show - Add a rating
+ * Rate Movie / Show - Add a rating
 
-Shouts - write a shout about the movie or show
+ * Shouts - write a shout about the movie or show
 
-Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
-
-Watch List
+ * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
 
 
 
