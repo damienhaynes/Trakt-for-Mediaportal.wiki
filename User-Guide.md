@@ -1,14 +1,15 @@
 ## Installation ##
 
-Option 1
+**Option 1**
+
 Download and install the Trakt plugin for Mediaportal here.
 <http://www.team-mediaportal.com/extensions/trakt>
 
-Option 2
+**Option 2**
+
 This plugin can be installed via "MediaPortal's Extension Installer"
 Special Note
 If you are using MediaPortal's Extension Installer and using MediaPortal v1.1.x then don't click the Update button!. Instead click on Install button and select the latest **compatible** version
-
 MediaPortal 1.2 users can click on Update or click Install
 
 ## Configuration ##
@@ -47,7 +48,7 @@ Description of Available Settings:
 
 ## Using the Plugin ##
 
-* Calender
+### Calender ###
 
 The Calender has 3 views which can be accessed using the Menu
  * My Shows - Shows all episodes airing for series you have in your collection
@@ -67,7 +68,7 @@ You can also change the 'Start Date' for which the Calender will begin listing i
 
 
 
-* Friends
+### Friends ###
 
 For Friends you have added, you can view the following information
 
@@ -89,7 +90,7 @@ using the Menu in Friends, the following is Available
  * Delete Friend - delete the selected friend from your friends list
 
 
-* Recommendations
+### Recommendations ###
 
 In this screen, you can see Movies and Shows which have been recommend to you, this list is generated
 from the trakt.tv recommendation engine.
@@ -107,7 +108,7 @@ When viewing Recommended Movies or Shows, you have the following Menu Options
  * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
 
 
-* Trending
+### Trending ###
 
 Trending Movies and Trending Shows is essentially what people are watching right now, for each movie and series,
 you can see how many people are watching it, how many votes it has and what the rating is.
@@ -128,7 +129,7 @@ If you have that movie or show, and you click on it, it will play that movie or 
  * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
 
 
-* Watch List
+### Watch List ###
 
 In this menu, there are 3 Categories to view what you have added, or remove what you have previously added to watch lists
 via this plugin and or the trakt.tv website.
