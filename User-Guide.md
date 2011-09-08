@@ -109,6 +109,24 @@ When viewing Recommended Movies or Shows, you have the following Menu Options
 
 * Trending
 
+Trending Movies and Trending Shows is essentially what people are watching right now, for each movie and series,
+you can see how many people are watching it, how many votes it has and what the rating is.
+
+If you click on a movie or show you dont have, it will parse it to Online Videos and look for a trailer.
+If you have that movie or show, and you click on it, it will play that movie or show.
+
+ * Mark as Watched - Only for movies, you can mark that movie as already watched
+
+ * Add / Remove from Watch List  - add or delete this from your watch list
+
+ * Trailers - view a trailer online for the movie or show
+
+ * Rate Movie / Show - Add a rating
+
+ * Shouts - write a shout about the movie or show
+
+ * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
+
 * Watch List
 
 
