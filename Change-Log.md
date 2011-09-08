@@ -1,6 +1,11 @@
 ## v1.1.1 (TBA)
+* Fixed **Back** navigation when browsing MovingPictures Categories.
+* Fixed friends watch history not updating because was not cleared from cache.
 * Fixed **#Trakt.Items** property in Friends window having incorrect count.
 * Fixed **#selectedindex** property on calendar to only consider episodes.
+* Added new API methods for Adding Movie to Watchlist.
+* Updated **My Films** plugin handler to support new playback events. Requires My Films v5.0.3+.
+* Updated German translations, thanks Catavolt.
 
 ### Skin Changes
 * Added new property to Calendar window **#Trakt.Calendar.Selected.Date**, this displays the Long Date format of the Air Date for the selected episode.
