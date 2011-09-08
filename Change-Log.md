@@ -1,6 +1,6 @@
 ## v1.1.1 (TBA)
 * Fixed **Back** navigation when browsing MovingPictures Categories.
-* Fixed friends watch history not updating because was not cleared from cache.
+* Fixed friends watch history not updating because it was not being cleared from cache.
 * Fixed **#Trakt.Items** property in Friends window having incorrect count.
 * Fixed **#selectedindex** property on calendar to only consider episodes.
 * Added new API methods for Adding Movie to Watchlist.
