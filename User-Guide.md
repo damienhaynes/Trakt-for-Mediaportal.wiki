@@ -127,9 +127,14 @@ If you have that movie or show, and you click on it, it will play that movie or 
 
  * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
 
+
 * Watch List
 
-
+In this menu, there are 3 Categories to view what you have added, or remove what you have previously added to
+ 
+ * Movie Watch List
+ * Show Watch List
+ * Episode Watch List
 
 
 
