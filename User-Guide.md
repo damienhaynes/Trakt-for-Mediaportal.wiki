@@ -49,11 +49,26 @@ Description of Available Settings:
 
 * Calender
 
-button/menu option to Calendar which allows you to set a Start Date. User can pick from Today (Default), Yesterday, 1 Week Ago, 2 Weeks Ago or 1 Month Ago
-'All Shows' allows you to see all shows airing in the week.
+The Calender has 3 views which can be accessed using the Menu
+ * My Shows - Shows all episodes airing for series you have in your collection
+ * Premieres - Shows Episode 1 premiere date for all Seasons of all Shows airing.
+ * All Shows - Shows all the airing dates for all shows 
+
+You can also change the 'Start Date' for which the Calender will begin listing its shows
+ * Today (Default)
+ * Yesterday
+ * 1 Week Ago
+ * 2 Weeks Ago
+ * 1 Month Ago
 
 
 * Friends
+
+For Friends you have added, you can view the following information
+ * Watched Episodes  - Episodes they have finished watching
+ * Watched Movies - Movies they have finished watching
+ * Show Watch List - Series they have added to their watch list
+ * 
 
 menu item to friends window so you can 'Delete' a friend.
 ability to search for new friends and send friend requests to them.
