@@ -56,22 +56,39 @@ The Calender has 3 views which can be accessed using the Menu
 
 You can also change the 'Start Date' for which the Calender will begin listing its shows
  * Today (Default)
+
  * Yesterday
+
  * 1 Week Ago
+
  * 2 Weeks Ago
+
  * 1 Month Ago
+
 
 
 * Friends
 
 For Friends you have added, you can view the following information
- * Watched Episodes  - Episodes they have finished watching
- * Watched Movies - Movies they have finished watching
- * Show Watch List - Series they have added to their watch list
- * 
 
-menu item to friends window so you can 'Delete' a friend.
-ability to search for new friends and send friend requests to them.
+ * Watched Episodes  - Episodes they have finished watching
+
+ * Watched Movies - Movies they have finished watching
+
+ * Show Watch List - Series they have added to their watch list
+
+ * Movie Watch List - Movies they have added to their watch list
+
+ * Episode Watch List - Episodes theyhave added to their watch list
+
+There is now the ability to manage your Friends list from within this Plugin, by
+using the Menu in Friends, the following is Available
+
+ * Search for Friend - ability to search for new friends and send friend requests to them.
+
+ * Delete Friend - delete the selected friend from your friends list
+
+
 
 
 * Recommendations
