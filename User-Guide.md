@@ -22,6 +22,8 @@ Mediaportal GUI:
 Firstly, you need to create, or login to a previously created account you have already created at the trakt.tv
 website.
 
+[[/Screenshots/traktSettings.jpg]]
+
 * Click TRAKT from Basic Home / Standard Home
 * Click SETTINGS
 * Click ACCOUNT SETUP
