@@ -1,3 +1,5 @@
+[[/Screenshots/traktMain.jpg]]
+
 ## Installation ##
 
 **Option 1**
