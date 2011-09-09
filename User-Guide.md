@@ -54,6 +54,8 @@ Description of Available Settings:
 
 ### Calender ###
 
+[[/Screenshots/traktCalendar.jpg]]
+
 The Calender has 3 views which can be accessed using the Menu
  * My Shows - Shows all episodes airing for series you have in your collection
  * Premieres - Shows Episode 1 premiere date for all Seasons of all Shows airing.
@@ -75,6 +77,8 @@ You can also change the 'Start Date' for which the Calender will begin listing i
 ### Friends ###
 
 For Friends you have added, you can view the following information
+
+[[/Screenshots/traktFriends.jpg]]
 
  * Watched Episodes  - Episodes they have finished watching
 
@@ -98,6 +102,9 @@ using the Menu in Friends, the following is Available
 
 In this screen, you can see Movies and Shows which have been recommend to you, this list is generated
 from the trakt.tv recommendation engine.
+
+[[/Screenshots/traktRecommendedMovies.jpg]]
+[[/Screenshots/traktRecommendedShows.jpg]]
 
 When viewing Recommended Movies or Shows, you have the following Menu Options
 
