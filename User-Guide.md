@@ -27,6 +27,7 @@ website.
 * Click TRAKT from Basic Home / Standard Home
 * Click SETTINGS
 * Click ACCOUNT SETUP
+[[/Screenshots/traktSettingsAccount.jpg]]
 * Click CREATE NEW, or LOGIN TO EXISTING
 * Follow the prompts, after done, go back to the main trakt screen.
 
