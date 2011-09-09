@@ -147,10 +147,15 @@ If you have that movie or show, and you click on it, it will play that movie or 
 
 In this menu, there are 3 Categories to view what you have added, or remove what you have previously added to watch lists
 via this plugin and or the trakt.tv website.
- 
+
  * Movie Watch List
+[[/Screenshots/traktMovieWatchList.jpg]]
+
  * Show Watch List
+[[/Screenshots/traktWatchListShows.jpg]]
+
  * Episode Watch List
+[[/Screenshots/traktWatchListEpisodes.jpg]]
 
 Special Note for Movies:
 
