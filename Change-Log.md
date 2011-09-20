@@ -2,8 +2,7 @@
 * Added **Dismiss Recommendation** option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation. 
 * Added new event hook into My Films to detect when a new movie has been added/removed. This allows for more real time syncing rather than wait for next sync interval. This requires latest release of My Films v5.1.0.
 * Fixed TV Shows not being removed from online collection if removed from local collection.
-* Fixed currentmodule skin property not being set.
-* Added 'Dismiss Recommendation' option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation.
+* Fixed currentmodule skin property not being set (Only Main Window, oops, forgot the others).
 
 ### Translation Changes
 The following new translation strings have been added:
