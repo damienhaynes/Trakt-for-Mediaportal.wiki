@@ -1,3 +1,20 @@
+## v1.1.2 (2011-09-20)
+* Added **Dismiss Recommendation** option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation. 
+* Added new event hook into My Films to detect when a new movie has been added/removed. This allows for more real time syncing rather than wait for next sync interval. This requires latest release of My Films v5.1.0.
+* Fixed TV Shows not being removed from online collection if removed from local collection.
+* Fixed currentmodule skin property not being set.
+* Added 'Dismiss Recommendation' option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* DismissRecommendation
+
+### Skin Changes
+* No Changes.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.1.2)** to find latest changes. 
+
 ## v1.1.1 (2011-09-08)
 * Fixed **Back** navigation when browsing MovingPictures Categories.
 * Fixed friends watch history not updating because it was not being cleared from cache.
@@ -30,8 +47,6 @@
 ### Skin Changes
 * Two new Toggle Buttons added to Plugin Settings window to enable/disable OnlineVideos and My Anime plugin handlers.
 * Support for **Add to WatchList** from MovingPictures details view.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.1.0)** to find latest changes. 
 
 ### Translation Changes
 The following new translation strings have been added:
