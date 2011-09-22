@@ -1,3 +1,21 @@
+## v1.1.3 (2011-09-22)
+* Fixed skin buttons used for Add to Watchlist/Rate/Shouts not working on all Remote Controls.
+* Fix Movies not appearing immediately in MovingPictures trakt WatchList category if more than one was added in a short period.
+* Fixed avatar not being displayed always in Friends window.
+* Added Mark as Unwatched to context menu in relavent windows. This will only mark as unseen and will not remove watched history from online.
+* Added IMDb trailer lookup when attempting to play an episode and not found locally. This is only applicable in episode windows such as Calendar, Friends Watched History and Episode Watchlist.
+* Updated German translations, thanks catavolt.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* MarkAsUnWatched
+
+### Skin Changes
+* No Changes.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.1.3)** to find latest changes. 
+
 ## v1.1.2 (2011-09-20)
 * Added **Dismiss Recommendation** option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation. 
 * Added new event hook into My Films to detect when a new movie has been added/removed. This allows for more real time syncing rather than wait for next sync interval. This requires latest release of My Films v5.1.0.
@@ -11,8 +29,6 @@ The following new translation strings have been added:
 
 ### Skin Changes
 * No Changes.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.1.2)** to find latest changes. 
 
 ## v1.1.1 (2011-09-08)
 * Fixed **Back** navigation when browsing MovingPictures Categories.
