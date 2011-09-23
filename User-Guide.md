@@ -186,6 +186,7 @@ One feature of the Trakt Plugin is it integrates into moving pictures, which is 
 First, enable the below in Trakt plugins settings, either via Trakt Plugin Configuration or via the Trakt Mediaportal GUI
 
 “Create Moving Pictures Categories”
+
 “Create Moving Pictures Filters”
 
 ### Moving Picture Categories ###
