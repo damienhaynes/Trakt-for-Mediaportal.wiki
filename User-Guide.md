@@ -179,7 +179,52 @@ The following are the menu options available in the Watch List menu.
 
  * Change Layout - Switch between LIST, ICONS, BIG ICONS or FILMSTRIP views.
 
+## Moving Pictures Additional Integration ##
 
+One feature of the Trakt Plugin is it integrates into moving pictures, which is detailed below
+
+First, enable the below in Trakt plugins settings, either via Trakt Plugin Configuration or via the Trakt Mediaportal GUI
+
+“Create Moving Pictures Categories”
+“Create Moving Pictures Filters”
+
+[SIZE="3"][B][U]Moving Picture Categories[/U][/B][/SIZE]
+
+Bascially, this will add the Trakt watch list and Trakt Movie Recommendations into Moving Pictures,
+as a category, and will show you movies from your recommended or watch list, that are available to play in moving pictures right now.
+
+[[/Images/MovPicsTrakt.jpg]]
+
+[[/Images/MovPicsRecommend.jpg]]
+
+[[/Images/MovPicsWatchList.jpg]]
+
+
+[SIZE="3"][B][U]Moving Pictures Filters:[/U][/B][/SIZE]
+
+This will add, under Filters a “TRAKT’ option which gives you  the ability to filter any category such as All Movies, by either your trakt recommendation or watch list 
+
+[[/Images/MovPicsFilter.jpg]]
+
+Add to Watch List, Rate and Shouts
+
+This requires skin support, and will allow you to access, via the hidden menu,  for any movie, in the moving-pictures movie details screen,  “Rate”, “Shouts” and “Add to Watch List”. The following is the hidden menu from streamedmp
+
+[[/Images/MovPicsHiddenMenu.jpg]]
+
+[[/Images/MovPicRate.jpg]]
+
+[[/Images/MovPicShouts.jpg]]
+
+[[/Images/MovPicsWatchList.jpg]]
+
+
+
+Forum 
+
+You can ask questions, suggestions and get support at the following a Trakt forum,
+hosted at mediaportal forums
+http://forum.team-mediaportal.com/trakt-548
 
 
 
