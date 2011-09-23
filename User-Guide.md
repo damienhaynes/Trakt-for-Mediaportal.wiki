@@ -188,7 +188,7 @@ First, enable the below in Trakt plugins settings, either via Trakt Plugin Confi
 “Create Moving Pictures Categories”
 “Create Moving Pictures Filters”
 
-[SIZE="3"][B][U]Moving Picture Categories[/U][/B][/SIZE]
+### Moving Picture Categories ###
 
 Bascially, this will add the Trakt watch list and Trakt Movie Recommendations into Moving Pictures,
 as a category, and will show you movies from your recommended or watch list, that are available to play in moving pictures right now.
@@ -200,7 +200,7 @@ as a category, and will show you movies from your recommended or watch list, tha
 [[/Images/MovPicsWatchList.jpg]]
 
 
-[SIZE="3"][B][U]Moving Pictures Filters:[/U][/B][/SIZE]
+### Moving Pictures Filters ###
 
 This will add, under Filters a “TRAKT’ option which gives you  the ability to filter any category such as All Movies, by either your trakt recommendation or watch list 
 
@@ -220,7 +220,7 @@ This requires skin support, and will allow you to access, via the hidden menu,  
 
 
 
-Forum 
+## Forum ##
 
 You can ask questions, suggestions and get support at the following a Trakt forum,
 hosted at mediaportal forums
