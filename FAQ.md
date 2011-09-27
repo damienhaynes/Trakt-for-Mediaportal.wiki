@@ -22,6 +22,7 @@ The log for this plugin is named  - TraktPlugin.log - and can be found  in the f
 
 Below is a list of skins currently supporting this plugin
 
+aMPed,
 Avalon,
 Black Glass,
 Black Glass HD,
