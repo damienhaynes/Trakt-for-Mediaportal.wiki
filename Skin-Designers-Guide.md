@@ -946,6 +946,21 @@ Button|101|Hate button|
 
 **Note**: Controls with ID 3 - 5 are currently unused.
 
+## Multi-Select Dialog
+The Multi-Select dialog allows you to select multiple items in a list menu. The Multi-Select dialog is a shared dialog currently used in the SubCentral and GlobalSearch plugins. It is currently used in the Trakt Lists window.
+
+**Skin File** | **Window ID** |
+:-----------|:------------|
+DialogMultiSelect.xml|2100|
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+listcontrol|3|Menu of list items|
+Label|4|Heading for Multi-Select dialog|
+Label|5|Main Menu Heading|
+Button|10|OK Button|
+Button|11|Cancel Button|
+
 # External Access
 The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
 
