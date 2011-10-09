@@ -894,6 +894,8 @@ ToggleButton|6|MovingPictures Filters toggle button, enable to create Recommenda
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
 
+[[/Images/MovPicShouts.jpg]]
+
 ### User Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
@@ -929,6 +931,8 @@ Some windows can invoke custom plugin dialogs, the following is a list of dialog
 ## Rate Dialog
 The Rate dialog allows users to rate movies and shows as love or hate. 
 
+[[/Images/RateDialog.jpg]]
+
 **Skin File** | **Window ID** |
 :-----------|:------------|
 Trakt.RateDialog.xml|87300|
@@ -946,8 +950,10 @@ Button|101|Hate button|
 
 **Note**: Controls with ID 3 - 5 are currently unused.
 
-## Multi-Select Dialog
+## Multi-Select Dialog **(v1.2.0)**
 The Multi-Select dialog allows you to select multiple items in a list menu. The Multi-Select dialog is a shared dialog currently used in the SubCentral and GlobalSearch plugins. It is currently used in the Trakt Lists window.
+
+[[/Images/MultiSelectDialog.jpg]]
 
 **Skin File** | **Window ID** |
 :-----------|:------------|
@@ -963,6 +969,31 @@ Button|11|Cancel Button|
 
 # External Access
 The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
+
+[[/Images/MovPicsHiddenMenu.jpg]]
+
+## Add to List **(v1.2.0)**
+You can create a button in Online Videos iTunes/IMDB details view, MovingPictures details view or My Videos Info Dialog so users can add any interesting movies or shows they see to their custom lists. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97261|Add To List button|
+
+**Example**
+
+    <control>
+      <description>Add Movie to Trakt Custom List</description>
+      <type>button</type>
+      <id>97261</id>
+      <label>#Trakt.Translation.AddToList.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
+    </control>
 
 ## Add to Watch List
 You can create a button in Online Videos iTunes/IMDB details view or MovingPictures details view **(v1.1.0)** so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
