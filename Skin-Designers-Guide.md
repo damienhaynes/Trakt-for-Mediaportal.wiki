@@ -233,7 +233,7 @@ Show Watch List|87268|Trakt.WatchList.Shows.xml|Displays users TV Shows in Watch
 Episode Watch List|87269|Trakt.WatchList.Episodes.xml|Displays users Episodes in Watch List|
 Movie Watch List|87270|Trakt.WatchList.Movies.xml|Displays users Movies in Watch List|
 Lists|87275|Trakt.Lists.xml|Displays users custom lists **(v1.2.0)**|
-Lists|87276|Trakt.List.Items.xml|Displays the contents of a users custom list **(v1.2.0)**|
+List Items|87276|Trakt.List.Items.xml|Displays the contents of a users custom list **(v1.2.0)**|
 Settings|87271|Trakt.Settings.xml|Used as a launch pad to Setting windows|
 Account Settings|87272|Trakt.Settings.Account.xml|Configuration of Account e.g. Signup/Login|
 Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on Sync/Scrobble|
