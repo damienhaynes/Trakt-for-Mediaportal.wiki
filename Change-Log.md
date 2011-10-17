@@ -1,8 +1,68 @@
+## v1.2.0 (2011-10-17)
+* Added support for trakt **lists**. The following features are available from the GUI:
+  o Create a new list.
+  o Delete or Edit a list.
+  o Add a movie, show, season or episode to a list or multiple lists.
+  o Delete an item from a list.
+  o View your friends lists from the friends window.
+  o Copy a friends lists.
+  o Skin support that can allow items to be added to lists from various plugin windows like MovingPictures.
+  o Easy to use API for lists from external plugins.
+  o trakt windows updated to support **Add to List** from context menu.
+  o Updated Default skins, can view lists from main trakt menu.
+* Added Spanish translations, thanks z3us.
+* Fixed an invalid translation reference. Added missing translations in primary language file (en-US.xml).
+* Updated Danish translations, thanks 1stdead.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* AddToList
+* AddShowToList
+* AddEpisodeToList
+* GettingLists
+* Lists
+* NoListsFound
+* SelectLists
+* List
+* NoUserLists
+* CreatingList
+* CreateList
+* ConfirmDeleteList
+* ConfirmDeleteListItem
+* DeleteList
+* DeletingList
+* DeleteListItem
+* EditList
+* EditingList
+* ListNameAlreadyExists
+* Public
+* Private
+* Privacy
+* PrivacyPublic
+* PrivacyFriends
+* PrivacyPrivate
+* CopyList
+* GettingListItems
+* Item
+* Items
+* NoListItemsFound
+* RemoveFromList
+* MultiSelectDialog
+* SkinOutOfDate
+
+### Skin Changes
+* Added two new windows for trakt list support, **Trakt.Lists.xml** and **Trakt.List.Items.xml**.
+* Added Skin button to support '**Add to List**' from external plugins.
+* Added Multi-Select Dialog, shared dialog from GlobalSearch and SubCentral plugins.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.2.0)** to find latest changes. 
+
 ## v1.1.3 (2011-09-22)
 * Fixed skin buttons used for Add to Watchlist/Rate/Shouts not working on all Remote Controls.
 * Fix Movies not appearing immediately in MovingPictures trakt WatchList category if more than one was added in a short period.
 * Fixed avatar not being displayed always in Friends window.
-* Added Mark as Unwatched to context menu in relavent windows. This will only mark as unseen and will not remove watched history from online.
+* Added Mark as Unwatched to context menu in relevant windows. This will only mark as unseen and will not remove watched history from online.
 * Added IMDb trailer lookup when attempting to play an episode and not found locally. This is only applicable in episode windows such as Calendar, Friends Watched History and Episode Watchlist.
 * Updated German translations, thanks catavolt.
 
@@ -13,8 +73,6 @@ The following new translation strings have been added:
 
 ### Skin Changes
 * No Changes.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.1.3)** to find latest changes. 
 
 ## v1.1.2 (2011-09-20)
 * Added **Dismiss Recommendation** option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation. 
