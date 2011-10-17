@@ -1,15 +1,15 @@
 ## v1.2.0 (2011-10-17)
 * Added support for trakt **lists**. The following features are available from the GUI:
-  o Create a new list.
-  o Delete or Edit a list.
-  o Add a movie, show, season or episode to a list or multiple lists.
-  o Delete an item from a list.
-  o View your friends lists from the friends window.
-  o Copy a friends lists.
-  o Skin support that can allow items to be added to lists from various plugin windows like MovingPictures.
-  o Easy to use API for lists from external plugins.
-  o trakt windows updated to support **Add to List** from context menu.
-  o Updated Default skins, can view lists from main trakt menu.
+  * Create a new list.
+  * Delete or Edit a list.
+  * Add a movie, show, season or episode to a list or multiple lists.
+  * Delete an item from a list.
+  * View your friends lists from the friends window.
+  * Copy a friends lists.
+  * Skin support that can allow items to be added to lists from various plugin windows like MovingPictures.
+  * Easy to use API for lists from external plugins.
+  * trakt windows updated to support **Add to List** from context menu.
+  * Updated Default skins, can view lists from main trakt menu.
 * Added Spanish translations, thanks z3us.
 * Fixed an invalid translation reference. Added missing translations in primary language file (en-US.xml).
 * Updated Danish translations, thanks 1stdead.
