@@ -1,3 +1,12 @@
+## v1.2.1 (2011-10-24)
+* Fixed issue where some users reported both a '**seen**' and a '**scrobble**' on trakt after watching a movie in MovingPictures plugin.
+* Fixed issue where the same movies were synced to trakt every sync interval even though they were already in your trakt library collection. This was due to movies using alternative titles but had no IMDb reference so they failed local matching.
+* Fixed dispose of OnlineVideos event handlers when disabling plugin handler.
+* Added thread names to logger where there were none.
+* Added thread safety to logger, will not have problems writing to log any more.
+* Improved layout of Multi-Select dialog in Default skins.
+* Updated German translations, thanks catavolt.
+
 ## v1.2.0 (2011-10-17)
 * Added support for trakt **lists**. The following features are available from the GUI:
   * Create a new list.
