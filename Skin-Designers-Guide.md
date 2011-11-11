@@ -81,6 +81,24 @@ Each window uses different skin properties in the **texture** properties of the 
 \#Trakt.WatchListEpisodes.Fanart.1|Fanart Background #1
 \#Trakt.WatchListEpisodes.Fanart.2|Fanart Background #2
 
+### List Items **(v1.2.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.List.Fanart.1|Fanart Background #1
+\#Trakt.List.Fanart.2|Fanart Background #2
+
+### Related Movies **(v1.3.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RelatedMovies.Fanart.1|Fanart Background #1
+\#Trakt.RelatedMovies.Fanart.2|Fanart Background #2
+
+### Related Shows **(v1.3.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RelatedShows.Fanart.1|Fanart Background #1
+\#Trakt.RelatedShows.Fanart.2|Fanart Background #2
+
 Here is an example of Fanart support for Trending Movies:
 
     <control>
@@ -226,6 +244,10 @@ Watch List|87267|Trakt.WatchList.xml|Used as a launch pad to movie, tvshow and e
 Show Watch List|87268|Trakt.WatchList.Shows.xml|Displays users TV Shows in Watch List|
 Episode Watch List|87269|Trakt.WatchList.Episodes.xml|Displays users Episodes in Watch List|
 Movie Watch List|87270|Trakt.WatchList.Movies.xml|Displays users Movies in Watch List|
+Lists|87275|Trakt.Lists.xml|Displays users custom lists **(v1.2.0)**|
+List Items|87276|Trakt.List.Items.xml|Displays the contents of a users custom list **(v1.2.0)**|
+Related Movies|87277|Trakt.Related.Movies.xml|Displays related/similar movies of selected movie **(v1.3.0)**|
+Related Shows|87278|Trakt.Related.Shows.xml|Displays related/similar shows of selected show **(v1.3.0)**|
 Settings|87271|Trakt.Settings.xml|Used as a launch pad to Setting windows|
 Account Settings|87272|Trakt.Settings.Account.xml|Configuration of Account e.g. Signup/Login|
 Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on Sync/Scrobble|
@@ -250,8 +272,8 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
-\#Trakt.Show.Tvdb|121361|TVDB id of show|
+\#Trakt.Show.Imdb|tt0944947|IMDb id of show|
+\#Trakt.Show.Tvdb|121361|TVDb id of show|
 \#Trakt.Show.TvRage|77121|TVRage id of show|
 \#Trakt.Show.Title|Game of Thrones|Title of Series|
 \#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
@@ -382,7 +404,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Movie.Runtime|162mins|Runtime of movie|
 \#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
 \#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDB id of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
@@ -413,7 +435,7 @@ The movie recommendations window displays personal movie recommendations for the
 \#Trakt.Movie.Runtime|162mins|Runtime of movie|
 \#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
 \#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDB id of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
@@ -484,7 +506,7 @@ The Trending window is used as a launching pad to Movie and TV Shows currently T
 \#Trakt.Trending.Description|107 people watching 80 tv shows right now! **or** 107 people watching 80 movies right now!|Formatted message for Total People/Item count|
 
 ## Movies Trending
-The trending movies window displays movies activily been watched by trakt users now.
+The trending movies window displays movies actively been watched by trakt users now.
 
 [[/Images/TrendingMovies.jpg]]
 
@@ -498,7 +520,7 @@ The trending movies window displays movies activily been watched by trakt users 
 \#Trakt.Movie.Runtime|162mins|Runtime of movie|
 \#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
 \#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDB id of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
@@ -587,7 +609,7 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.Runtime|162mins|Runtime of movie|
 \#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
 \#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDB id of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
@@ -595,7 +617,7 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(v1.0.3)**|
 \#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
-\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends elses watch list **(v1.0.3)**|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list **(v1.0.3)**|
 \#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(v1.0.3)**|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
@@ -695,13 +717,227 @@ The following skin controls are available for the Episode Watch List window:
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Facade|50|Displays the list of episodes in users watch list|
 
+## Lists **(v1.2.0)**
+The Lists window is used as a launching pad to a users Custom Lists collection. The plugin will populate a list facade with each item representing a users list. Skins can even use the unique id (**slug** property) to display a picture by allowing their users to drop an image in a specific folder (similar to movingpictures categories).
+
+Skinners could also integrate this into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
+
+[[/Images/Lists.jpg]]
+
+### Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Lists.CurrentUser|ltfearme|Username of whom the lists belong to.|
+\#Trakt.List.Name|Top 10|Name of the selected list|
+\#Trakt.List.Description|My Top 10 movies of all time.|Description of the selected list.|
+\#Trakt.List.Privacy|friends|Privacy level of the selected list, e.g. friends, private, public|
+\#Trakt.List.Slug|top-10|A unique id for the selected list|
+\#Trakt.List.Url|http://trakt.tv/user/ltfearme/lists/top-10|trakt.tv url of selected list contents.|
+
+### Skin Controls
+The following skin controls are available for the Lists window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Facade|50|Displays the custom lists in a users collection of lists.|
+
+## List Items **(v1.2.0)**
+The List Items window is used to display the contents of a selected list. A custom list can contain movies, shows, seasons and episodes. Skinners can react to the **type** property to display relevant information. The artwork loaded in the facade is only of type '**Poster**', meaning episodes will be using series posters, seasons will use season poster if it exists and will fallback to series poster if not.
+
+[[/Images/ListItems.jpg]]
+
+### Standard Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Lists.CurrentUser|ltfearme|Username of whom the lists belong to.|
+\#Trakt.List.Name|Top 10|Name of the selected list|
+\#Trakt.List.Description|My Top 10 movies of all time.|Description of the selected list.|
+\#Trakt.List.Privacy|friends|Privacy level of the selected list, e.g. friends, private, public|
+\#Trakt.List.Slug|top-10|A unique id for the selected list|
+\#Trakt.List.ItemType|movie|Indicates if a movie, show, season or episode item is selected, skinners can use this property to display the relevant information on skin.|
+
+### Movie Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
+\#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
+\#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
+\#Trakt.Movie.Released|December 18, 2009|Release date of movie|
+\#Trakt.Movie.Runtime|162mins|Runtime of movie|
+\#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
+\#Trakt.Movie.Title|Avatar|Title of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
+\#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
+\#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
+\#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
+\#Trakt.Movie.WatchList.Inserted|December 10, 2009|Date user added movie to watch list|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted|
+
+### Show Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
+\#Trakt.Show.Tvdb|121361|TVDB id of show|
+\#Trakt.Show.TvRage|77121|TVRage id of show|
+\#Trakt.Show.Title|Game of Thrones|Title of Series|
+\#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
+\#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
+\#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
+\#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
+\#Trakt.Show.Country|USA|Country of Shows Network|
+\#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
+\#Trakt.Show.Network|HBO|Shows Broadcast Network|
+\#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
+\#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
+\#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
+\#Trakt.Show.Rating|love|User rating of the show, love or hate|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted|
+
+### Season Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Season.Number|1|Season number of season|
+
+### Episode Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Episode.Number|1|Episode Index|
+\#Trakt.Episode.Season|1|Season Index|
+\#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
+\#Trakt.Episode.Title|Winter Is Coming|Title of episode|
+\#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
+\#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
+\#Trakt.Episode.Runtime|60mins|Runtime of episode|
+\#Trakt.Episode.Watched|true|Indicates if the episode is watched|
+\#Trakt.Episode.Plays|true|Indicates show many times the episode has been watched|
+\#Trakt.Episode.InWatchList|true|Indicates if the episode is in the users Watch List|
+\#Trakt.Episode.InCollection|true|Indicates if the episode is in the users Collection|
+\#Trakt.Episode.Rating|love|User rating of the episode, love or hate|
+\#Trakt.Episode.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode|
+\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted|
+
+**Note**: You can also use Show properties for season items and Show/Season properties for episode items.
+
+### Skin Controls
+The following skin controls are available for the List Items window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the items in a users list.|
+
+## Related Movies **(v1.3.0)**
+The related movies window displays 10 related/similar movies of the selected movie e.g. user may select 'Related Movies' from the trending movies screen or from MovingPictures details view.
+
+### Standard Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Related.Movie|Avatar|Title of movie in context|
+
+### Movie Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
+\#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
+\#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
+\#Trakt.Movie.Released|December 18, 2009|Release date of movie|
+\#Trakt.Movie.Runtime|162mins|Runtime of movie|
+\#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
+\#Trakt.Movie.Title|Avatar|Title of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
+\#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
+\#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
+\#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted|
+
+### Skin Controls
+The following skin controls are available for the Related Movies window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Checkmark|3|Hide Watched Checkmark, Hides watched from view|
+Facade|50|Displays the list of related/similar movies|
+
+## Related Shows **(v1.3.0)**
+The related shows window displays 10 related/similar shows of the selected show e.g. user may select 'Related Shows' from the trending shows screen or from MP-TVSeries context menu.
+
+### Standard Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Related.Show|Dexter|Title of show in context|
+
+### Show Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
+\#Trakt.Show.Tvdb|121361|TVDB id of show|
+\#Trakt.Show.TvRage|77121|TVRage id of show|
+\#Trakt.Show.Title|Game of Thrones|Title of show|
+\#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
+\#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
+\#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
+\#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
+\#Trakt.Show.Country|USA|Country of Shows Network|
+\#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
+\#Trakt.Show.Network|HBO|Shows Broadcast Network|
+\#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
+\#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
+\#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
+\#Trakt.Show.Rating|love|User rating of the show, love or hate|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted|
+
+### Skin Controls
+The following skin controls are available for the Show Watch List window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Checkmark|3|Hide Watched Checkmark, Hides watched from view|
+Facade|50|Displays the list of shows in users watch list|
+
 ## Settings
 The Settings window is used as a launching pad to the Account, Plugin and General settings windows. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
 
 [[/Images/Settings.jpg]]
 
 ## Account Settings
-Account settings allows the user to Create a new account, login to an existing account or disconnect (Signout) from the current one.
+Account settings allows the user to Create a new account, login to an existing account or disconnect (Sign-out) from the current one.
 
 ### Skin Controls
 The following skin controls are available for the Account Settings window:
@@ -710,7 +946,7 @@ The following skin controls are available for the Account Settings window:
 :-----------|:------------|:------------|
 Button|2|Create button used to create an account|
 Button|3|Login button used to login to an existing account|
-Button|4|Disconnect button to logout of current account|
+Button|4|Disconnect button to log-out of current account|
 
 [[/Images/SettingsAccountCreateUser.jpg]]
 
@@ -758,6 +994,8 @@ ToggleButton|6|MovingPictures Filters toggle button, enable to create Recommenda
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
 
+[[/Images/MovPicShouts.jpg]]
+
 ### User Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
@@ -793,6 +1031,8 @@ Some windows can invoke custom plugin dialogs, the following is a list of dialog
 ## Rate Dialog
 The Rate dialog allows users to rate movies and shows as love or hate. 
 
+[[/Images/RateDialog.jpg]]
+
 **Skin File** | **Window ID** |
 :-----------|:------------|
 Trakt.RateDialog.xml|87300|
@@ -810,8 +1050,50 @@ Button|101|Hate button|
 
 **Note**: Controls with ID 3 - 5 are currently unused.
 
+## Multi-Select Dialog **(v1.2.0)**
+The Multi-Select dialog allows you to select multiple items in a list menu. The Multi-Select dialog is a shared dialog currently used in the SubCentral and GlobalSearch plugins. It is currently used in the Trakt Lists window.
+
+[[/Images/MultiSelectDialog.jpg]]
+
+**Skin File** | **Window ID** |
+:-----------|:------------|
+DialogMultiSelect.xml|2100|
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+listcontrol|3|Menu of list items|
+Label|4|Heading for Multi-Select dialog|
+Label|5|Main Menu Heading|
+Button|10|OK Button|
+Button|11|Cancel Button|
+
 # External Access
 The trakt plugin allows you to interact with it from 3rd Party plugins, currently we support the following functions:
+
+[[/Images/MovPicsHiddenMenu.jpg]]
+
+## Add to List **(v1.2.0)**
+You can create a button in Online Videos iTunes/IMDB details view, MovingPictures details view or My Videos Info Dialog so users can add any interesting movies or shows they see to their custom lists. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97261|Add To List button|
+
+**Example**
+
+    <control>
+      <description>Add Movie to Trakt Custom List</description>
+      <type>button</type>
+      <id>97261</id>
+      <label>#Trakt.Translation.AddToList.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
+    </control>
 
 ## Add to Watch List
 You can create a button in Online Videos iTunes/IMDB details view or MovingPictures details view **(v1.1.0)** so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDB site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
@@ -874,4 +1156,27 @@ Button|97260|Shouts for selected item (plugin detects if its a movie, show or ep
       <onright>50</onright>
       <onleft>50</onleft>
       <visible>plugin.isenabled(Trakt)+[control.isvisible(1239)|control.isvisible(1237)]+![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+## Related Items **(v1.3.0)**
+You can create a button in MovingPictures details view, My Videos Info Dialog or TVSeries so users can view related movies/shows. Add this button to skin to give users this functionality:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97262|Related Movies/Shows|
+
+**Example**
+
+    <control>
+      <description>Related Movies</description>
+      <type>button</type>
+      <id>97262</id>
+      <label>#Trakt.Translation.RelatedMovies.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
     </control>

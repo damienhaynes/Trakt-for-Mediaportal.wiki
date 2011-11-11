@@ -22,6 +22,7 @@ The log for this plugin is named  - TraktPlugin.log - and can be found  in the f
 
 Below is a list of skins currently supporting this plugin
 
+aMPed,
 Avalon,
 Black Glass,
 Black Glass HD,
@@ -50,4 +51,4 @@ No personally identitying information such as the filename, folder structure, di
 
 There is currently a thread on the Mediaportal forums which you can visit and participate in 
 
-<http://forum.team-mediaportal.com/mediaportal-plugins-47/1-1-0-trakt-mediaportal-97807/>
+<http://forum.team-mediaportal.com/trakt-548/>

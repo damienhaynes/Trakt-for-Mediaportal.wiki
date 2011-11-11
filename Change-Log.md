@@ -1,3 +1,102 @@
+## v1.2.1 (2011-10-24)
+* Fixed issue where some users reported both a '**seen**' and a '**scrobble**' on trakt after watching a movie in MovingPictures plugin.
+* Fixed issue where the same movies were synced to trakt every sync interval even though they were already in your trakt library collection. This was due to movies using alternative titles but had no IMDb reference so they failed local matching.
+* Fixed dispose of OnlineVideos event handlers when disabling plugin handler.
+* Added thread names to logger where there were none.
+* Added thread safety to logger, will not have problems writing to log any more.
+* Improved layout of Multi-Select dialog in Default skins.
+* Updated German translations, thanks catavolt.
+
+## v1.2.0 (2011-10-17)
+* Added support for trakt **lists**. The following features are available from the GUI:
+  * Create a new list.
+  * Delete or Edit a list.
+  * Add a movie, show, season or episode to a list or multiple lists.
+  * Delete an item from a list.
+  * View your friends lists from the friends window.
+  * Copy a friends lists.
+  * Skin support that can allow items to be added to lists from various plugin windows like MovingPictures.
+  * Easy to use API for lists from external plugins.
+  * trakt windows updated to support **Add to List** from context menu.
+  * Updated Default skins, can view lists from main trakt menu.
+* Added Spanish translations, thanks z3us.
+* Fixed an invalid translation reference. Added missing translations in primary language file (en-US.xml).
+* Updated Danish translations, thanks 1stdead.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* AddToList
+* AddShowToList
+* AddEpisodeToList
+* GettingLists
+* Lists
+* NoListsFound
+* SelectLists
+* List
+* NoUserLists
+* CreatingList
+* CreateList
+* ConfirmDeleteList
+* ConfirmDeleteListItem
+* DeleteList
+* DeletingList
+* DeleteListItem
+* EditList
+* EditingList
+* ListNameAlreadyExists
+* Public
+* Private
+* Privacy
+* PrivacyPublic
+* PrivacyFriends
+* PrivacyPrivate
+* CopyList
+* GettingListItems
+* Item
+* Items
+* NoListItemsFound
+* RemoveFromList
+* MultiSelectDialog
+* SkinOutOfDate
+
+### Skin Changes
+* Added two new windows for trakt list support, **Trakt.Lists.xml** and **Trakt.List.Items.xml**.
+* Added Skin button to support '**Add to List**' from external plugins.
+* Added Multi-Select Dialog, shared dialog from GlobalSearch and SubCentral plugins.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.2.0)** to find latest changes. 
+
+## v1.1.3 (2011-09-22)
+* Fixed skin buttons used for Add to Watchlist/Rate/Shouts not working on all Remote Controls.
+* Fix Movies not appearing immediately in MovingPictures trakt WatchList category if more than one was added in a short period.
+* Fixed avatar not being displayed always in Friends window.
+* Added Mark as Unwatched to context menu in relevant windows. This will only mark as unseen and will not remove watched history from online.
+* Added IMDb trailer lookup when attempting to play an episode and not found locally. This is only applicable in episode windows such as Calendar, Friends Watched History and Episode Watchlist.
+* Updated German translations, thanks catavolt.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* MarkAsUnWatched
+
+### Skin Changes
+* No Changes.
+
+## v1.1.2 (2011-09-20)
+* Added **Dismiss Recommendation** option to context menu of recommendation windows. No longer need to go to website to dismiss recommendation. 
+* Added new event hook into My Films to detect when a new movie has been added/removed. This allows for more real time syncing rather than wait for next sync interval. This requires latest release of My Films v5.1.0.
+* Fixed TV Shows not being removed from online collection if removed from local collection.
+* Fixed currentmodule skin property not being set (Only Main Window, oops, forgot the others).
+
+### Translation Changes
+The following new translation strings have been added:
+
+* DismissRecommendation
+
+### Skin Changes
+* No Changes.
+
 ## v1.1.1 (2011-09-08)
 * Fixed **Back** navigation when browsing MovingPictures Categories.
 * Fixed friends watch history not updating because it was not being cleared from cache.
@@ -30,8 +129,6 @@
 ### Skin Changes
 * Two new Toggle Buttons added to Plugin Settings window to enable/disable OnlineVideos and My Anime plugin handlers.
 * Support for **Add to WatchList** from MovingPictures details view.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.1.0)** to find latest changes. 
 
 ### Translation Changes
 The following new translation strings have been added:
