@@ -1,4 +1,4 @@
-## v1.3.0 (TBA)
+## v1.3.0 (2011-11-11)
 * Added ability to view **Related** Movies/Shows on any selected item. You can view the top 10 related items and even filter out ones you have watched.
 * Added ability to Search for NZBs from **mpNZB** plugin, you can access this feature from the Trakt context menus. Thanks goes to **Shukuyen** for providing patch.
 * Added Helpers for Shouts API, makes it a little easier for external plugins to view shouts.
