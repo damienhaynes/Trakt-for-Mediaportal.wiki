@@ -1,3 +1,30 @@
+## v1.3.0 (TBA)
+* Added ability to view **Related** Movies/Shows on any selected item. You can view the top 10 related items and even filter out ones you have watched.
+* Added ability to Search for NZBs from **mpNZB** plugin, you can access this feature from the Trakt context menus. Thanks goes to **Shukuyen** for providing patch.
+* Added Helpers for Shouts API, makes it a little easier for external plugins to view shouts.
+* Improved API and External Access to prompt warning if user is not Logged In when accessing area which requires authentication.
+* Fixed a bug where properties were not being cleared in Shouts window if user was not Logged In.
+* Fixed Scrobble/Watching errors when playing an episode from My Anime that is not yet available in the AnimeDB.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* GettingRelatedMovies
+* GettingRelatedShows
+* HideWatched
+* NoRelatedMovies
+* NoRelatedShows
+* RelatedMovies
+* RelatedShows
+* ShowWatched
+* SearchWithMpNZB
+
+### Skin Changes
+* Added two new windows for trakt related support, **Trakt.Related.Movies.xml** and **Trakt.Related.Shows.xml**.
+* Added Skin button to support '**Related Items**' from external plugins.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.3.0)** to find latest changes.
+
 ## v1.2.1 (2011-10-24)
 * Fixed issue where some users reported both a '**seen**' and a '**scrobble**' on trakt after watching a movie in MovingPictures plugin.
 * Fixed issue where the same movies were synced to trakt every sync interval even though they were already in your trakt library collection. This was due to movies using alternative titles but had no IMDb reference so they failed local matching.
