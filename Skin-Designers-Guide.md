@@ -1191,7 +1191,7 @@ You can create a button in the Trakt Settings window which launches the trakt MP
     <control>
       <description>MPEICONFIGURE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
       <type>button</type>
-      <id>97262</id>
+      <id>9999</id>
       <label>#Trakt.Translation.AdvancedSettings.Label</label>
       <ondown>2</ondown>
       <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.isinstalled, true)</visible>
