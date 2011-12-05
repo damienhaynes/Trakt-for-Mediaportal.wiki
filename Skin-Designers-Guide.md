@@ -1180,3 +1180,20 @@ Button|97262|Related Movies/Shows|
       <posY>642</posY>
       <visible>plugin.isenabled(Trakt)</visible>
     </control>
+
+## MPEI Settings **(v1.3.1)**
+You can create a button in the Trakt Settings window which launches the trakt MPEI (extensions) settings, this is used for advanced plugin settings and requires the **Extensions** plugin to be installed.
+
+[[/Images/ExtensionSettings.jpg]]
+
+**Example**
+
+    <control>
+      <description>MPEICONFIGURE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+      <type>button</type>
+      <id>97262</id>
+      <label>#Trakt.Translation.AdvancedSettings.Label</label>
+      <ondown>2</ondown>
+      <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.isinstalled, true)</visible>
+    </control>
+
