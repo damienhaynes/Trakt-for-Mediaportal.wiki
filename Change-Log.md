@@ -12,7 +12,7 @@
 * Fixed issue where under certain conditions Library Sync would not run on startup.
 * Fixed issue where sometimes more than one friend request/connection check was done on startup.
 * Fixed Related Items not working from Friends Watched History.
-* Fixed detection of movies when scrobbling a DVD ISO in MovingPictures.
+* Fixed detection of movies when scrobbling a DVD **ISOs** in MovingPictures.
 * Improved detection of **runtime** when scrobbling.
 * Improved error responses in log from if there was a Web Exception from server.
 * Changed the notification period for **friend requests** and **invalid login** to the standard 3 seconds, rather than previous 20secs.
