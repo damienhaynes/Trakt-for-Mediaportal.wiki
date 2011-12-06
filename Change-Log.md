@@ -1,3 +1,53 @@
+## v1.3.1 (TBA)
+* Added toggle button in Shouts window to **Hide Spoilers** in shouts.
+* Added setting to store list of user logins, this is used in the Settings GUI to make it easier to select a previously logged in user. List is also accessible via API.
+* Added an **Advanced Settings** GUI, this is accessible from the **Extensions** plugin. Skinners can create a shortcut to this window from Trakt Settings GUI. Settings include:
+  + Plugin enabled
+  + Plugin visible on Home screen
+  + Plugin visible on My Plugins screen
+  + Library Synchronization Period
+  + Library Synchronization Start Delay
+  + Web Request Cache
+  + Web Request Timeout
+* Fixed issue where under certain conditions Library Sync would not run on startup.
+* Fixed issue where sometimes more than one friend request/connection check was done on startup.
+* Fixed Related Items not working from Friends Watched History.
+* Fixed detection of movies when scrobbling a DVD ISO in MovingPictures.
+* Improved detection of **runtime** when scrobbling.
+* Improved error responses in log from if there was a Web Exception from server.
+* Changed the notification period for **friend requests** and **invalid login** to the standard 3 seconds, rather than previous 20secs.
+* Removed the **Cancel Watching** event we send to trakt after watching a movie in MovingPictures if the movie will be considered watched. Scrobbling will cancel watching at the same time, so we only send one post instead of two.
+
+### Translation Changes
+The following new translation strings have been added:
+
+* HideWatched
+* HiddenToPreventSpoilers
+* SettingPluginEnabledName
+* SettingPluginEnabledDescription
+* SettingListedHomeName
+* SettingListedHomeDescription
+* SettingListedPluginsName
+* SettingListedPluginsDescription
+* SettingSyncTimerName
+* SettingSyncTimerDescription
+* SettingSyncStartDelayName
+* SettingSyncStartDelayDescription
+* SettingWebRequestCacheName
+* SettingWebRequestCacheDescription
+* SettingWebRequestTimeoutName
+* SettingWebRequestTimeoutDescription
+* AdvancedSettings
+* SelectUser
+* Yes
+* No
+
+### Skin Changes
+* Added **Check Button** to Shouts window so you can toggle '**Hide Spoilers**'.
+* Skinners can create a shortcut button to **Extension** settings. This is used for Trakt advanced settings.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.3.1)** to find latest changes.
+
 ## v1.3.0 (2011-11-11)
 * Added ability to view **Related** Movies/Shows on any selected item. You can view the top 10 related items and even filter out ones you have watched.
 * Added ability to Search for NZBs from **mpNZB** plugin, you can access this feature from the Trakt context menus. Thanks goes to **Shukuyen** for providing patch.
@@ -22,8 +72,6 @@ The following new translation strings have been added:
 ### Skin Changes
 * Added two new windows for trakt related support, **Trakt.Related.Movies.xml** and **Trakt.Related.Shows.xml**.
 * Added Skin button to support '**Related Items**' from external plugins.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.3.0)** to find latest changes.
 
 ## v1.2.1 (2011-10-24)
 * Fixed issue where some users reported both a '**seen**' and a '**scrobble**' on trakt after watching a movie in MovingPictures plugin.
