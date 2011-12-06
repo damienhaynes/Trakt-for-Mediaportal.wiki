@@ -1018,12 +1018,14 @@ The Shouts window allows users to view shouts for selected movies, shows or epis
 \#Trakt.Shout.Inserted|21/6/2011|Date/Time of when user created shout|
 \#Trakt.Shout.CurrentItem|Bones - 1x10|Title of movie, show or episode|
 \#Trakt.Shout.Fanart|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\MovingPictures\Backdrops\FullSize\{(500).Days.of.Summer} [-1433862524].jpg|Full path to movie, show fanart, this can be used in skin to display fanart|
+\#Trakt.Shout.Spoiler|true|Indicates if the shout contains a spoiler **(v1.3.1)**|
 
 The following skin controls are available for the Shouts window:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Facade|50|Displays list of users that have created shouts for the selected movie, show or episode|
+CheckButton|3|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
 
 # GUI Dialogs
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
