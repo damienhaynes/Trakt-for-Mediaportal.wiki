@@ -46,6 +46,8 @@ The following new translation strings have been added:
 * Added **Check Button** to Shouts window so you can toggle '**Hide Spoilers**'.
 * Skinners can create a shortcut button to **Extension** settings. This is used for Trakt advanced settings.
 
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 See [[Skin Designers Guide]] for more information. Search for **(v1.3.1)** to find latest changes.
 
 ## v1.3.0 (2011-11-11)
