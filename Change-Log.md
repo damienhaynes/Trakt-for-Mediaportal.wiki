@@ -1,4 +1,4 @@
-## v1.3.1 (TBA)
+## v1.3.1 (2011-12-06)
 * Added check button in Shouts window to toggle **Hide Spoilers** in shouts.
 * Added setting to store list of user logins, this is used in the Settings GUI to make it easier to select a previously logged in user. List is also accessible via API.
 * Added an **Advanced Settings** GUI, this is accessible from the **Extensions** plugin. Skinners can create a shortcut to this window from Trakt Settings GUI. Settings include:
