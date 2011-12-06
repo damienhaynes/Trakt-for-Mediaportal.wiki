@@ -9,13 +9,16 @@
   + Library Synchronization Start Delay
   + Web Request Cache
   + Web Request Timeout
+* Fixed issue where Shouts were re-loading on MediaPortal startup if MediaPortal closed on that window and Remember last window was enabled in MediaPortal configuration.
 * Fixed issue where under certain conditions Library Sync would not run on startup.
 * Fixed issue where sometimes more than one friend request/connection check was done on startup.
 * Fixed Related Items not working from Friends Watched History.
 * Fixed detection of movies when scrobbling a DVD **ISOs** in MovingPictures.
+* Fixed wrong translation used when retrieving related shows.
 * Improved detection of **runtime** when scrobbling.
 * Improved error responses in log from if there was a Web Exception from server.
 * Changed the notification period for **friend requests** and **invalid login** to the standard 3 seconds, rather than previous 20secs.
+* Updated Danish translations, thanks 1stdead.
 * Removed the **Cancel Watching** event we send to trakt after watching a movie in MovingPictures if the movie will be considered watched. Scrobbling will cancel watching at the same time, so we only send one post instead of two.
 
 ### Translation Changes
