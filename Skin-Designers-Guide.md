@@ -1025,7 +1025,7 @@ The following skin controls are available for the Shouts window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Facade|50|Displays list of users that have created shouts for the selected movie, show or episode|
-CheckButton|3|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
+CheckButton|2|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
 
 # GUI Dialogs
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
