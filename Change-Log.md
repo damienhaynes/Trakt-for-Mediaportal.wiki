@@ -1,3 +1,12 @@
+## v1.3.2 (2011-12-13)
+* Fixed **Hide Spoiler** setting in shouts window not persisting.
+* Fixed Avatars (in friends and shouts window) not refreshing to latest ones if changed by user.
+* Fixed **WindowOpen** animations not being processed.
+* Fixed potential issue where an invalid IMDb Id can be inserted into users local database during Library Sync.
+* Fixed errors in German translations (duplicate keys).
+* Added support to search for torrents using **MyTorrents** plugin, thanka edalex.
+* Added toggle Hide/Show Spoilers to Shouts context menu. This is can be used if skin does not support button.
+
 ## v1.3.1 (2011-12-06)
 * Added check button in Shouts window to toggle **Hide Spoilers** in shouts.
 * Added setting to store list of user logins, this is used in the Settings GUI to make it easier to select a previously logged in user. List is also accessible via API.
