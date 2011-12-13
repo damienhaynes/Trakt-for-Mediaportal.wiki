@@ -2,10 +2,10 @@
 * Fixed **Hide Spoiler** setting in shouts window not persisting.
 * Fixed Avatars (in friends and shouts window) not refreshing to latest ones if changed by user.
 * Fixed **WindowOpen** animations not being processed.
-* Fixed potential issue where an invalid IMDb Id can be inserted into users local database during Library Sync.
+* Fixed issue where an invalid IMDb Id could e inserted into users local database during Library Sync.
 * Fixed errors in German translations (duplicate keys).
-* Added support to search for torrents using **MyTorrents** plugin, thanka edalex.
-* Added toggle Hide/Show Spoilers to Shouts context menu. This is can be used if skin does not support button.
+* Added support to search for torrents using **MyTorrents** plugin, thanks edalex.
+* Added toggle **Hide/Show Spoilers** to Shouts context menu. This can be used if skin does not support button.
 
 ### Translation Changes
 The following new translation strings have been added:
