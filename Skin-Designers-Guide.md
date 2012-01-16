@@ -286,6 +286,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(v1.0.4)**|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate **(v1.0.4)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.0.4)**|
@@ -384,6 +385,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
@@ -407,6 +409,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 
@@ -438,6 +441,7 @@ The movie recommendations window displays personal movie recommendations for the
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
@@ -477,6 +481,7 @@ The show recommendations window displays personal tv show recommendations for th
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
@@ -523,6 +528,7 @@ The trending movies window displays movies actively been watched by trakt users 
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
@@ -566,6 +572,7 @@ The trending shows window displays the shows currently watched by trakt users.
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
 \#Trakt.Show.Watchers|6|Number of users currently watching show|
@@ -612,6 +619,7 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(v1.0.3)**|
@@ -654,6 +662,7 @@ The show watch list window displays shows in the users Watch List.
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if show is in your watch list, typically this is always true unless viewing a friends watch list **(v1.0.3)**|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
@@ -692,6 +701,7 @@ The episode watch list window displays episodes in the users Watch List.
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
@@ -769,6 +779,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie **(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
@@ -800,6 +811,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate|
@@ -866,6 +878,7 @@ The related movies window displays 10 related/similar movies of the selected mov
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie **(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
@@ -913,6 +926,7 @@ The related shows window displays 10 related/similar shows of the selected show 
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate|
