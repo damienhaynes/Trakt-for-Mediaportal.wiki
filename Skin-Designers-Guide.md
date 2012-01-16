@@ -387,6 +387,13 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
 \#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List **(v1.3.3)**|
+\#Trakt.Show.Rating|love|User rating of the movie, love or hate **(v1.3.3)**|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie **(v1.3.3)**|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
 \#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
@@ -395,6 +402,16 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
 \#Trakt.Episode.Runtime|60mins|Runtime of episode|
 #Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
+\#Trakt.Episode.InWatchList|true|Indicates if episode is in your watch list **(v1.3.3)**|
+\#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(v1.3.3)**|
+\#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(v1.3.3)**|
+\#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(v1.3.3)**|
+\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(v1.3.3)**|
+\#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
+\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
+\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
+\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(v1.3.3)**|
+\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
 
 ### Movies Watched History Properties
 **Property** | **Example** | **Description**
@@ -412,6 +429,16 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(v1.3.3)**|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection **(v1.3.3)**|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list **(v1.3.3)**|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(v1.3.3)**|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false **(v1.3.3)**|
+\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
+\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
+\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
+\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie **(v1.3.3)**|
+\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
 
 ### Skin Controls
 The following skin controls are available for the Friends window:
