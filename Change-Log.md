@@ -1,3 +1,18 @@
+## v1.3.3 (TBA)
+* Fixed some possible errors when trakt server is unavailable during library sync.
+* Added some minor logging enhancements for when we get unexpected API responses.
+* Added **Genres** property to all Show, Episode and Movie windows.
+* Updated minimum requirements for MovingPictures to v1.2.3. With this allows us to better listen to events coming from MovingPictures GUI such as toggle watched.
+* Updated **Watched History** list in the Friends window, now can show site Ratings and user specific properties such as InCollection, InWatchlist etc. Use Context Menu to set properties.
+
+### Skin Changes
+* Added **Trakt.Movie.Genres** and **Trakt.Show.Genres** property to all relevant windows.
+* Adding more skin properties to **Watch History** in friends window.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.3.3)** to find latest changes.
+
 ## v1.3.2 (2011-12-13)
 * Fixed **Hide Spoiler** setting in shouts window not persisting.
 * Fixed Avatars (in friends and shouts window) not refreshing to latest ones if changed by user.
@@ -62,10 +77,6 @@ The following new translation strings have been added:
 ### Skin Changes
 * Added **Check Button** to Shouts window so you can toggle '**Hide Spoilers**'.
 * Skinners can create a shortcut button to **Extension** settings. This is used for Trakt advanced settings.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.3.1)** to find latest changes.
 
 ## v1.3.0 (2011-11-11)
 * Added ability to view **Related** Movies/Shows on any selected item. You can view the top 10 related items and even filter out ones you have watched.
