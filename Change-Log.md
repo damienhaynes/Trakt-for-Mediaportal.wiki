@@ -1,4 +1,4 @@
-## v1.3.3 (TBA)
+## v1.3.3 (2012-01-19)
 * Fixed some possible errors when trakt server is unavailable during library sync.
 * Added some minor logging enhancements for when we get unexpected API responses.
 * Added **Genres** property to all Show, Episode and Movie windows.
