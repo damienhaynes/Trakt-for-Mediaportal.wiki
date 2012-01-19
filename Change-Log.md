@@ -4,6 +4,7 @@
 * Added **Genres** property to all Show, Episode and Movie windows.
 * Updated minimum requirements for MovingPictures to v1.2.3. With this allows us to better listen to events coming from MovingPictures GUI such as toggle watched.
 * Updated **Watched History** list in the Friends window, now can show site Ratings and user specific properties such as InCollection, InWatchlist etc. Use Context Menu to set properties.
+* Updated Danish translations, thanks 1stDead.
 
 ### Skin Changes
 * Added **Trakt.Movie.Genres** and **Trakt.Show.Genres** property to all relevant windows.
