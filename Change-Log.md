@@ -1,5 +1,6 @@
 ## v1.4.0 (2012-01-30)
 * Added Watching and Scrobble support for TV Recordings using the built in MediaPortal plugin and 4TR plugin.
+* Added Swedish translations, thanks emphatic.
 
 **Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
