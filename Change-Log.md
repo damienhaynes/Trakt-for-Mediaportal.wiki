@@ -1,3 +1,10 @@
+## v1.4.0 (2012-01-30)
+* Added Watching and Scrobble support for TV Recordings using the built in MediaPortal plugin and 4TR plugin.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.4.0)** to find latest changes.
+
 ## v1.3.3 (2012-01-19)
 * Fixed some possible errors when trakt server is unavailable during library sync.
 * Added some minor logging enhancements for when we get unexpected API responses.
@@ -9,10 +16,6 @@
 ### Skin Changes
 * Added **Trakt.Movie.Genres** and **Trakt.Show.Genres** property to all relevant windows.
 * Adding more skin properties to **Watch History** in friends window.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.3.3)** to find latest changes.
 
 ## v1.3.2 (2011-12-13)
 * Fixed **Hide Spoiler** setting in shouts window not persisting.
