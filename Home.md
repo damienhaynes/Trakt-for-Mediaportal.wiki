@@ -9,9 +9,11 @@ It currently supports the following plugins:
 * My Video's
 * Moving Pictures
 * MP-TVSeries
-* My Films v5.0+
-* My Anime v2.42+
-* OnlineVideos 0.31+
+* My Films
+* My Anime
+* OnlineVideos
+* My TV Recordings
+* 4TR TV Recordings
 
 ## Table of Contents
 * [[User Guide]]
