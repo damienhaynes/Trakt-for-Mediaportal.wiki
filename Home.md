@@ -12,8 +12,8 @@ It currently supports the following plugins:
 * My Films
 * My Anime
 * OnlineVideos
-* My TV Recordings
-* 4TR TV Recordings
+* My TV Live/Recordings
+* 4TR TV Live/Recordings
 
 ## Table of Contents
 * [[User Guide]]
