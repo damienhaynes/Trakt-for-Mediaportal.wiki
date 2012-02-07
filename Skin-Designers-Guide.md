@@ -1022,6 +1022,8 @@ ToggleButton|6|OnlineVideos toggle button **(v1.1.0)**|
 ToggleButton|7|My Anime toggle button **(v1.1.0)**|
 ToggleButton|8|My TV Recordings toggle button **(v1.4.0)**|
 ToggleButton|9|4TR TV Recordings toggle button **(v1.4.0)**|
+ToggleButton|10|My TV Live toggle button **(v1.5.0)**|
+ToggleButton|11|4TR TV Live toggle button **(v1.5.0)**|
 
 ## General Settings
 General settings allows user to control general operating functions with-in trakt plugin. The following is a list of settings currently available to be set from GUI.
