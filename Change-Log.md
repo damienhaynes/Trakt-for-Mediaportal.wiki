@@ -1,10 +1,14 @@
-## v1.4.0 (2012-01-30)
-* Added Watching and Scrobble support for TV Recordings using the built in MediaPortal plugin and 4TR plugin.
-* Added Swedish translations, thanks emphatic.
+## v1.5.0 (2012-02-07)
+* Added Watching and Scrobble support for Live TV using the built in MediaPortal plugin and 4TR plugin. Users of 4TR must use 4TR v1.6 or above.
+* Added Dutch translations, thanks powermarcel10.
 
 **Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
-See [[Skin Designers Guide]] for more information. Search for **(v1.4.0)** to find latest changes.
+See [[Skin Designers Guide]] for more information. Search for **(v1.5.0)** to find latest changes.
+
+## v1.4.0 (2012-01-30)
+* Added Watching and Scrobble support for TV Recordings using the built in MediaPortal plugin and 4TR plugin.
+* Added Swedish translations, thanks emphatic.
 
 ## v1.3.3 (2012-01-19)
 * Fixed some possible errors when trakt server is unavailable during library sync.
