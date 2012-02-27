@@ -5,6 +5,7 @@
 * Fixed MovingPictures '**Recommendations**' and '**WatchList**' category settings being reset each time a Library sync occurs.
 * Fixed MovingPictures Categories and BlackList/WhiteList filters not being cleaned up each Library Sync.
 * Improved Reliability of MovingPictures Category creation.
+* Faster Library Sync for each of the plugin handlers and less verbose debug logging .
 
 ## v1.5.0 (2012-02-07)
 * Added Watching and Scrobble support for Live TV using the built in MediaPortal plugin and 4TR plugin. Users of 4TR must use 4TR v1.6 or above.
