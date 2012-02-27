@@ -1,3 +1,11 @@
+## v1.5.1 (2012-02-27)
+* Added customizable rating values for plugin rate dialogs, these can be changed in Advanced Settings. The default value for 'Weak Sauce' has been changed so please review these settings before rating.
+* Fixed wrong '**Duration**' field sent to trakt one **My Videos** scrobble.
+* Changed scrobble handling for Live TV to continue scrobbling when a server error occurs.
+* Fixed MovingPictures '**Recommendations**' and '**WatchList**' category settings being reset each time a Library sync occurs.
+* Fixed MovingPictures Categories and BlackList/WhiteList filters not being cleaned up each Library Sync.
+* Improved Reliability of MovingPictures Category creation.
+
 ## v1.5.0 (2012-02-07)
 * Added Watching and Scrobble support for Live TV using the built in MediaPortal plugin and 4TR plugin. Users of 4TR must use 4TR v1.6 or above.
 * Added Dutch translations, thanks powermarcel10.
