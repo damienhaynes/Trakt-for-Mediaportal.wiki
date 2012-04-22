@@ -1,3 +1,24 @@
+## v1.6.0 (TBA)
+* Support for trakt Advanced Ratings (10-Heart scale):
+ + Account setting for advanced ratings is synced from trakt so plugin can show simple/advanced ratings.
+ + New rating image overlays for posters if using advanced ratings.
+ + Updated rating dialog to show 10 Hearts if advanced ratings is enabled.
+ + Added support to unrate item from rate dialog.
+ + All external plugins will automatically send ratings in 10 point scale when rating an item.
+ + New skin property for advanced rating.
+* Fix friend's watched history not loading entirely if activity api returns a null movie or episode.
+* Added check in plugin handlers to exit early if video type is not supported.
+* Updated Danish translations, thanks 1stdead.
+
+### Skin Changes
+* Added **RatingAdvanced** property to all relevant windows.
+* Added new controls to rate dialog to support Advanced ratings
+* Added new images for rating overlays on posters.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.6.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v1.5.1 (2012-02-27)
 * Added customizable rating values for plugin rate dialogs, these can be changed in Advanced Settings. The default value for 'Weak Sauce' has been changed so please review these settings before rating.
 * Fixed wrong '**Duration**' field sent to trakt one **My Videos** scrobble.
@@ -10,10 +31,6 @@
 ## v1.5.0 (2012-02-07)
 * Added Watching and Scrobble support for Live TV using the built in MediaPortal plugin and 4TR plugin. Users of 4TR must use 4TR v1.6 or above.
 * Added Dutch translations, thanks powermarcel10.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.5.0)** to find latest changes.
 
 ## v1.4.0 (2012-01-30)
 * Added Watching and Scrobble support for TV Recordings using the built in MediaPortal plugin and 4TR plugin.
