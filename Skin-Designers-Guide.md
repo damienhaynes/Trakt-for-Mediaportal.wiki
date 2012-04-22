@@ -1122,8 +1122,8 @@ Fade Label|2|Dialog Line 1 text|
 Label|3|Dialog Line 2 text|
 Label|4|Dialog Line 3 text|
 Label|5|Dialog Line 4 text|
-Label|10|Vote description e.g. Totally Ninja!|
-Label|11|Vote description e.g. Good 7/10 **(1.6.0)**|
+Label|10|Simple vote description e.g. Totally Ninja!|
+Label|11|Advanced vote description e.g. Good 7/10 **(1.6.0)**|
 Button|99|Unrate button **(1.6.0)**|
 Button|100|Love button|
 Button|101|Hate button|
