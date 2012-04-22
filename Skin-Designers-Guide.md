@@ -182,12 +182,22 @@ traktWatchListLibrary.png|Is added to poster if item is in users watch list and 
 **Note**: All images above should be the same size.
 
 ## Rating Icons
-The plugin can also add rating icons to posters which indicates if the user loved or hated a movie. The table below describes what icons can be added to posters:
+The plugin can also add rating icons to posters which indicates if the user loved or hated a movie (simple ratings) or score out of 10 (advanced ratings **(1.6.0)**) . The table below describes what icons can be added to posters:
 
 **Filename** | **Description**
 :-----------|:------------|
-traktLove.png|Love icon is added to poster if user rated movie as 'love'|
-traktHate.png|Hate icon is added to poster if user rated movie as 'hate'|
+traktLove.png|Love icon is added to poster if user rated item as 'love'|
+traktHate.png|Hate icon is added to poster if user rated item as 'hate'|
+traktHeart1.png|Heart-1 icon is added to poster if user rated item as '1/10' **(1.6.0)**|
+traktHeart2.png|Heart-2 icon is added to poster if user rated item as '2/10' **(1.6.0)**|
+traktHeart3.png|Heart-3 icon is added to poster if user rated item as '3/10' **(1.6.0)**|
+traktHeart4.png|Heart-4 icon is added to poster if user rated item as '4/10' **(1.6.0)**|
+traktHeart5.png|Heart-5 icon is added to poster if user rated item as '5/10' **(1.6.0)**|
+traktHeart6.png|Heart-6 icon is added to poster if user rated item as '6/10' **(1.6.0)**|
+traktHeart7.png|Heart-7 icon is added to poster if user rated item as '7/10' **(1.6.0)**|
+traktHeart8.png|Heart-8 icon is added to poster if user rated item as '8/10' **(1.6.0)**|
+traktHeart9.png|Heart-9 icon is added to poster if user rated item as '9/10' **(1.6.0)**|
+traktHeart10.png|Heart-10 icon is added to poster if user rated item as '10/10' **(1.6.0)**|
 
 **Note**: All images above should be the same size.
 
