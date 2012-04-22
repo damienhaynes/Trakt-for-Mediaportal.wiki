@@ -289,6 +289,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(v1.0.4)**|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate **(v1.0.4)**|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.0.4)**|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.0.4)**|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(v1.0.4)**|
@@ -307,6 +308,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(v1.0.4)**|
 \#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(v1.0.4)**|
 \#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(v1.0.4)**|
+\#Trakt.Episode.RatingAdvanced|8|User rating of the episode, 1-10 **(v1.6.0)**|
 \#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.0.4)**|
 \#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.0.4)**|
 \#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(v1.0.4)**|
@@ -389,6 +391,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List **(v1.3.3)**|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate **(v1.3.3)**|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
@@ -407,6 +410,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(v1.3.3)**|
 \#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(v1.3.3)**|
 \#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(v1.3.3)**|
+\#Trakt.Episode.RatingAdvanced|8|User rating of the episode, 1-10 **(v1.6.0)**|
 \#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
 \#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
 \#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
@@ -434,6 +438,7 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list **(v1.3.3)**|
 \#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(v1.3.3)**|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false **(v1.3.3)**|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
@@ -474,6 +479,7 @@ The movie recommendations window displays personal movie recommendations for the
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
 \#Trakt.Movie.InWatchList|true|Indicates if the movie is in the users Watch List|
 \#Trakt.Movie.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -512,6 +518,7 @@ The show recommendations window displays personal tv show recommendations for th
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -565,6 +572,7 @@ The trending movies window displays movies actively been watched by trakt users 
 \#Trakt.Movie.Watchers.Extra|6 People|A formatted number of users currently watching movie|
 \#Trakt.Movie.Watched|True|True or False indicating if user has watched movie, ie Plays > 0|
 \#Trakt.Movie.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -605,6 +613,7 @@ The trending shows window displays the shows currently watched by trakt users.
 \#Trakt.Show.Watchers|6|Number of users currently watching show|
 \#Trakt.Show.Watchers.Extra|6 People|A formatted number of users currently watching show|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -655,6 +664,7 @@ The movie watch list window displays movies in the users watch list.
 \#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list **(v1.0.3)**|
 \#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(v1.0.3)**|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -694,6 +704,7 @@ The show watch list window displays shows in the users Watch List.
 \#Trakt.Show.InWatchList|true|Indicates if show is in your watch list, typically this is always true unless viewing a friends watch list **(v1.0.3)**|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -731,6 +742,7 @@ The episode watch list window displays episodes in the users Watch List.
 \#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -815,6 +827,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
 \#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -842,6 +855,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -868,6 +882,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.Episode.InWatchList|true|Indicates if the episode is in the users Watch List|
 \#Trakt.Episode.InCollection|true|Indicates if the episode is in the users Collection|
 \#Trakt.Episode.Rating|love|User rating of the episode, love or hate|
+\#Trakt.Episode.RatingAdvanced|8|User rating of the episode, 1-10 **(v1.6.0)**|
 \#Trakt.Episode.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -913,6 +928,7 @@ The related movies window displays 10 related/similar movies of the selected mov
 \#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
 \#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
 \#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -957,6 +973,7 @@ The related shows window displays 10 related/similar shows of the selected show 
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
 \#Trakt.Show.WatchList.Inserted|December 10, 2009|Date user added show to watch list|
 \#Trakt.Show.Rating|love|User rating of the show, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
 \#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
 \#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
@@ -1076,9 +1093,13 @@ CheckButton|2|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
 
 ## Rate Dialog
-The Rate dialog allows users to rate movies and shows as love or hate. 
+The Rate dialog allows users to rate movies,shows and episodes as **love** or **hate** (simple) or **1-10** (Advanced **(1.6.0)**). The user can change preference from the settings control panel on http://trakt.tv website, the plugin will attempt to show the advanced ratings if setting is enabled and skin supports it. The Simple dialog will be fallen back to if skin is not yet supported.
 
+**Simple Rating Dialog**
 [[/Images/RateDialog.jpg]]
+
+**Advanced Rating Dialog**
+[[/Images/RateDialogAdvanced.jpg]]
 
 **Skin File** | **Window ID** |
 :-----------|:------------|
@@ -1092,10 +1113,22 @@ Label|3|Dialog Line 2 text|
 Label|4|Dialog Line 3 text|
 Label|5|Dialog Line 4 text|
 Label|10|Vote description e.g. Totally Ninja!|
+Label|11|Vote description e.g. Good 7/10 **(1.6.0)**|
+Button|99|Unrate button **(1.6.0)**|
 Button|100|Love button|
 Button|101|Hate button|
+Button|1001|1-Heart button **(1.6.0)**|
+Button|1002|2-Heart button **(1.6.0)**|
+Button|1003|3-Heart button **(1.6.0)**|
+Button|1004|4-Heart button **(1.6.0)**|
+Button|1005|5-Heart button **(1.6.0)**|
+Button|1006|6-Heart button **(1.6.0)**|
+Button|1007|7-Heart button **(1.6.0)**|
+Button|1008|8-Heart button **(1.6.0)**|
+Button|1009|9-Heart button **(1.6.0)**|
+Button|1010|10-Heart button **(1.6.0)**|
 
-**Note**: Controls with ID 3 - 5 are currently unused.
+**Note**: Controls with ID 3 - 5 are currently unused. Skinners should be careful with control navigation e.g onup, the plugin will conditionally hide/show the needed controls. The Unrate button is common between both dialog types and would typically be hidden by skinner.
 
 ## Multi-Select Dialog **(v1.2.0)**
 The Multi-Select dialog allows you to select multiple items in a list menu. The Multi-Select dialog is a shared dialog currently used in the SubCentral and GlobalSearch plugins. It is currently used in the Trakt Lists window.
