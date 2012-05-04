@@ -1,4 +1,4 @@
-## v1.6.0 (TBA)
+## v1.6.0 (2012-05-05)
 * Support for trakt Advanced Ratings (10-Heart scale):
  + Account setting for advanced ratings is synced from trakt so plugin can show simple/advanced ratings.
  + New rating image overlays for posters if using advanced ratings.
