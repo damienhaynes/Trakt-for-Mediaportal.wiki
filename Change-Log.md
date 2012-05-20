@@ -1,3 +1,9 @@
+## v1.7.0 (2012-05-20)
+* Added 2-way synchronization of ratings, this can be enabled in advanced settings.
+* Added support to show the trakt rate dialog after playback of video is considered watched, this can be enabled in advanced settings.
+* Fixed ratings not being sent when rating from MyFilms rate dialog.
+* Fixed window id's in Default skins for List Items.
+
 ## v1.6.0 (2012-05-05)
 * Support for trakt Advanced Ratings (10-Heart scale):
  + Account setting for advanced ratings is synced from trakt so plugin can show simple/advanced ratings.
