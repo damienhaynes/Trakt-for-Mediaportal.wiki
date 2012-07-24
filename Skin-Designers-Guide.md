@@ -235,6 +235,48 @@ In example above we display 122px wide icon in the top right hand corner of post
        </episodethumbs>
     </ratingoverlayicons>
 
+## Dashboard (v1.8.0)
+The skinner can customize what is displayed on the dashboard such as user activity, trending shows and movies and user statistics. Using the skin settings you can control what the plugin should request online and how much of it should be pushed to the skin. 
+
+See the DefaultWide skin settings file for comments explaining each part of the dashboard.
+
+    <dashboard>
+	<!--
+	Note: As a skinner you can choose to show a facade or properties or both
+	for trending and activities. Choose what fits best for each window you implement
+	the dashboard, there is no limitation where the facade/properties are placed as
+	long as there is a window id defined.
+	-->
+	<activities>
+		<!-- Control what GUI windows the dashboard should be displayed on -->
+		<!-- Seperate multiple window id's with pipe '|' seperator -->
+		<!-- e.g. <windows>35|87258</windows> for BasicHome.xml and Trakt.xml -->
+		<windows>87258</windows>
+		<!-- Facade Type e.g. Filmstrip, LargeIcons, SmallIcons, List -->
+		<!-- set facade to None if not using a facade -->
+		<facadetype>List</facadetype>
+		<!-- Set the Max number of items to show in facade -->
+		<!-- If you dont expect the user to scroll then set to the viewable amount -->
+		<facademaxitems>50</facademaxitems>
+		<!-- Number of properties to push to skin for Activity Stream -->
+		<!-- Use this to set skin properties independant of the facade or selected item -->
+		<!-- if not using properties, then set to 0 -->
+		<propertiesmaxitems>0</propertiesmaxitems>
+	</activities>
+	<trending>
+		<facadetype>Filmstrip</facadetype>
+		<facademaxitems>7</facademaxitems>
+		<propertiesmaxitems>0</propertiesmaxitems>
+		<shows>
+			<windows>87258</windows>
+		</shows>
+		<movies>
+			<windows>87258</windows>
+		</movies>
+	</trending>
+	<!-- User Statistics e.g. No of Episodes collected/watched -->
+	<statistics>false</statistics>
+    </dashboard>
 
 # GUI Windows
 The Trakt plugin is made up of several GUI windows, one for each area of interest e.g. TV Calendar, Recommended Movies, Trending TV Shows etc. Here is a break down of the windows available:
