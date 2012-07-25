@@ -1163,7 +1163,7 @@ The dashboard can show user activity (friends and community), trending shows and
 The following skin controls can be used on the dashboard:
 
 **Control Type** | **Control ID** | **Required** | **Description**
-:-----------|:------------|:------------|
+:-----------|:------------|:------------|:------------|
 CheckButton|98298|no|Toggle button to hide or show trending movies/shows|
 Animation|98299|no|Animation used when activity stream is updating|
 Facade|98300|no|Activity Stream of trakt community/friends|
@@ -1247,9 +1247,9 @@ There are two types of skin properties on the dashboard (dependent on skin setti
 ### Activity Facade Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\"#Trakt.Activity.Count|50|The number of activities in facade|
-\"#Trakt.Activity.Items|50 Activities|The number of activities in facade|
-\"#Trakt.Activity.Description|See what your friends are up to...|The description of the content in the activity facade e.g. Community or Friends|
+\#Trakt.Activity.Count|50|The number of activities in facade|
+\#Trakt.Activity.Items|50 Activities|The number of activities in facade|
+\#Trakt.Activity.Description|See what your friends are up to...|The description of the content in the activity facade e.g. Community or Friends|
 
 Plus all User Profile properties are available for selected activity facade items.
 
