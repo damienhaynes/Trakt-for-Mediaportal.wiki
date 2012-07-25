@@ -203,6 +203,19 @@ traktHeart10.png|Heart-10 icon is added to poster if user rated item as '10/10' 
 
 Library and Rating icon positions are controlled by their corresponding Skin Settings. Skinners should take into consideration the size of the icon and the poster which is 300px wide when deciding on x,y co-ordinates. A position of (0,0) indicates the top left and position of (0,-300) indicates top right. It should be noted that poster heights can vary.
 
+## Dashboard Activity Icons
+The dashboard activity facade displays images that represent each activity, these are added to the **PinIcon** property.
+
+**Filename** | **Description**
+:-----------|:------------|
+traktActivityCollected.png|User collected an item|
+traktActivityHate.png|User hated an item|
+traktActivityLove.png|User loved an item|
+traktActivityShout.png|User shouted on an item|
+traktActivityWatched.png|User watched/scrobbled an item|
+traktActivityWatching.png|User is watching an item|
+traktActivityWatchlist.png|User added an item to their watchlist|
+
 # Skin Settings
 Skin Settings is a special skin xml used by skinners to customize certain settings controlled by plugin e.g. adding icons on posters. 
 
@@ -1140,6 +1153,108 @@ The following skin controls are available for the Shouts window:
 :-----------|:------------|:------------|
 Facade|50|Displays list of users that have created shouts for the selected movie, show or episode|
 CheckButton|2|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
+
+# Dashboard (v1.8.0)
+The dashboard can show user activity (friends and community), trending shows and movies and user statistics. The dashboard can display information in facade objects, skin properties or both. The Dashboard can be displayed anywhere in MediaPortal such as the BasicHome screen or Trakt screen. A Typical use case would be to show just the trending movies when you hover over a movie plugin on the BasicHome screen.
+
+[[/Images/Dashboard.jpg]]
+
+## Skin Controls
+The following skin controls can be used on the dashboard:
+
+**Control Type** | **Control ID** | **Required** | **Description**
+:-----------|:------------|:------------|
+CheckButton|98298|no|Toggle button to hide or show trending movies/shows|
+Animation|98299|no|Animation used when activity stream is updating|
+Facade|98300|no|Activity Stream of trakt community/friends|
+Facade|98301|no|Trending Shows|
+Facade|98302|no|Trending Movies|
+
+Note: The Activity facade displays User Avatars in the Thumbnail icon and Activity Image in the PinIcon.
+
+## Skin Properties
+There are two types of skin properties on the dashboard (dependent on skin settings). The first type is the typical selection properties i.e the properties that are pushed to skin when selecting a facade item. The second type are index properties that represent each trending/activity item (these are independent of the facades), skin settings decide how many of the items should be pushed to skin e.g. the 1st 3 trending movie and show properties.
+
+### Misc Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Dashboard.TrendingType.Active|shows or movies|This property is used in conjunction with the CheckButton to toggle trending shows and movies. This allows a bit more flexibility with your designs.|
+
+### Statistics Friends Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Friends|10|Number of friends you have|
+
+### Statistics Shows Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Shows.Library|50|Number of tv shows in your library|
+\#Trakt.Statistics.Shows.Watched|50|Number of tv shows that you have watched|
+\#Trakt.Statistics.Shows.Collection|33|Number of tv shows in your collection|
+\#Trakt.Statistics.Shows.Shouts|3|Number of tv shows you have shouted on|
+\#Trakt.Statistics.Shows.Loved|40|Number of tv shows you love|
+\#Trakt.Statistics.Shows.Hated|5|Number of tv shows you hate|
+
+### Statistics Episodes Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Episodes.Checkins|2|Number of tv episode check-ins|
+\#Trakt.Statistics.Episodes.CheckinsUnique|1|Number of unique tv episode check-ins|
+\#Trakt.Statistics.Episodes.Collection|1982|Number of tv episodes in your collection|
+\#Trakt.Statistics.Episodes.Hated|85|Number of tv episodes you hate|
+\#Trakt.Statistics.Episodes.Loved|1000|Number of tv episodes you love|
+\#Trakt.Statistics.Episodes.Scrobbles|851|Number of tv episodes you have scrobbled|
+\#Trakt.Statistics.Episodes.ScrobblesUnique|851|Number of unique tv episodes you have scrobbled|
+\#Trakt.Statistics.Episodes.Seen|500|Number of tv episodes you have seen|
+\#Trakt.Statistics.Episodes.Shouts|50|Number of tv episodes you have shouted on|
+\#Trakt.Statistics.Episodes.UnWatched|22|Number of tv episodes you have marked as unwatched|
+\#Trakt.Statistics.Episodes.Watched|400|Number of tv episodes you have watched|
+\#Trakt.Statistics.Episodes.WatchedElseWhere|566|Number of tv episodes you have watched outside of trakt|
+\#Trakt.Statistics.Episodes.WatchedTrakt|754|Number of tv episodes you have watched on trakt|
+\#Trakt.Statistics.Episodes.WatchedTraktUnique|566|Number of unique tv episodes you have watched on trakt|
+\#Trakt.Statistics.Episodes.WatchedUnique|545|Number of unique tv episodes you have watched|
+
+### Statistics Movies Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Movies.Checkins|2|Number of tv movie check-ins|
+\#Trakt.Statistics.Movies.CheckinsUnique|1|Number of unique movie check-ins|
+\#Trakt.Statistics.Movies.Collection|1982|Number of movie in your collection|
+\#Trakt.Statistics.Movies.Hated|85|Number of movie you hate|
+\#Trakt.Statistics.Movies.Loved|1000|Number of movie you love|
+\#Trakt.Statistics.Movies.Scrobbles|851|Number of movie you have scrobbled|
+\#Trakt.Statistics.Movies.ScrobblesUnique|851|Number of unique movie you have scrobbled|
+\#Trakt.Statistics.Movies.Seen|500|Number of movie you have seen|
+\#Trakt.Statistics.Movies.Shouts|50|Number of movie you have shouted on|
+\#Trakt.Statistics.Movies.UnWatched|22|Number of movie you have marked as unwatched|
+\#Trakt.Statistics.Movies.Watched|400|Number of movie you have watched|
+\#Trakt.Statistics.Movies.WatchedElseWhere|566|Number of movie you have watched outside of trakt|
+\#Trakt.Statistics.Movies.WatchedTrakt|754|Number of movie you have watched on trakt|
+\#Trakt.Statistics.Movies.WatchedTraktUnique|566|Number of unique movie you have watched on trakt|
+\#Trakt.Statistics.Movies.WatchedUnique|545|Number of unique movie you have watched|
+
+### Activity Index Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Activity.{0}.Action|scrobble|The action of the activity e.g. scrobble, checkin, rating|
+\#Trakt.Activity.{0}.Type|movie|The type of item in activity e.g. as episode or movie|
+\#Trakt.Activity.{0}.ActivityPinIcon|traktActivityWatching.png|The icon used in activity facade for activity|
+\#Trakt.Activity.{0}.ActivityPinIconNoExt|traktActivityWatching|The icon used in activity facade for activity|
+\#Trakt.Activity.{0}.Title|Dexter - 3x01 |The title of the item in activity|
+\#Trakt.Activity.{0}.Day|Wed|The day of the activity|
+\#Trakt.Activity.{0}.Shout|This episode was epic!|If action is shout then the text of the shout|
+
+### Activity Facade Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\"#Trakt.Activity.Count|50|The number of activities in facade|
+\"#Trakt.Activity.Items|50 Activities|The number of activities in facade|
+\"#Trakt.Activity.Description|See what your friends are up to...|The description of the content in the activity facade e.g. Community or Friends|
+
+Plus all User Profile properties are available for selected activity facade items.
+
+### Trending Movies and Shows Properties
+All trending properties are available for selected facade items as well as indexed properties. See Trending properties for details.
 
 # GUI Dialogs
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
