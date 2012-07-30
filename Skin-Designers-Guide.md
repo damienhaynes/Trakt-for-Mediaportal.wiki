@@ -1444,3 +1444,9 @@ You can create a button in the Trakt Settings window which launches the trakt MP
       <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.isinstalled, true)</visible>
     </control>
 
+## Trakt Context Menu **(v1.8.0)**
+You can create a button in any external plugin window e.g. MyVideos VideoInfo, MovingPictures details view or TVSeries Series/Episode view which will display a context menu for the selected item. The menu shows all relevant actions you can do e.g. Rate Item, View Shouts, View Related Items, Add To Watchlist, Add To Custom List. This is very useful to skinners with limited space and can't afford to add a button for each action.
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97270|Trakt Context Menu|
