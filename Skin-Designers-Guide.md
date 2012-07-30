@@ -1450,3 +1450,19 @@ You can create a button in any external plugin window e.g. MyVideos VideoInfo, M
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|97270|Trakt Context Menu|
+
+**Example**
+
+    <control>
+      <description>Trakt Context Menu</description>
+      <type>button</type>
+      <id>97270</id>
+      <label>Trakt...</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>642</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
+    </control>
