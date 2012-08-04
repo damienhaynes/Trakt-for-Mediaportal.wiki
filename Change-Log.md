@@ -1,4 +1,4 @@
-## v1.8.0 (TBA)
+## v1.8.0 (2012-08-04)
 * Added ability for skinners to create a Trakt **Dashboard** which can display activities of your friends and the community, statistics and trending shows / movies.
 * Added a new button for skinners to show a Trakt Context menu for relevant actions on selected Item. This frees up space as opposed to implementing a button for each action. Skinners can still use individual buttons if they wish.
 * Added ability to stream trailers directly using OnlineVideos rather than trailer search. This is available when trakt has the trailer url otherwise it will initiate a search.
