@@ -1,3 +1,20 @@
+## v1.8.0 (TBA)
+* Added ability for skinners to create a Trakt **Dashboard** which can display activities of your friends and the community, statistics and trending shows / movies.
+* Added a new button for skinners to show a Trakt Context menu for relevant actions on selected Item. This frees up space as opposed to implementing a button for each action. Skinners can still use individual buttons if they wish.
+* Added ability to stream trailers directly using OnlineVideos rather than trailer search. This is available when trakt has the trailer url otherwise it will initiate a search.
+* Fixed a reported crash when removing movies from MovingPictures filters.
+* Fixed shouts window not showing Fanart when invoked from MyVideos Details view in MediaPortal 1.3.
+* Better detection for Online Videos, was not being detected as installed on one users machine.
+* Added **JumpTo** feature for TV-Shows, when clicking Enter or OK on remote it will attempt to jump directly to the series in MP-TVSeries. Play button will play first unwatched episode directly (similar to movies).
+
+### Skin Changes
+* Added **Dashboard** feature which can be displayed on any window, check DefaultWide skin files for example usage.
+* Added new button for Trakt Context Menu.
+
+See [[Skin Designers Guide]] for more information. Search for **(v1.8.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v1.7.0 (2012-05-20)
 * Added 2-way synchronization of ratings, this can be enabled in advanced settings.
 * Added support to show the trakt rate dialog after playback of video is considered watched, this can be enabled in advanced settings.
@@ -20,10 +37,6 @@
 * Added **RatingAdvanced** property to all relevant windows.
 * Added new controls to rate dialog to support Advanced ratings
 * Added new images for rating overlays on posters.
-
-See [[Skin Designers Guide]] for more information. Search for **(v1.6.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v1.5.1 (2012-02-27)
 * Added customizable rating values for plugin rate dialogs, these can be changed in Advanced Settings. The default value for 'Weak Sauce' has been changed so please review these settings before rating.
