@@ -522,6 +522,15 @@ The Recommendations window is used as a launching pad to Movie and TV Show recom
 
 Skinners could also integrate these into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
 
+### Skin Properties (**v1.9.0**)
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Recommendations.Genre|Animation|Genre filter used in Recommendation lookup|
+\#Trakt.Recommendations.HideCollected|false|filter collected items from recommendations lookup|
+\#Trakt.Recommendations.HideWatchlisted|false|filter watchlist items from recommendations lookup|
+\#Trakt.Recommendations.StartYear|2000|Start Year of items used in recommendations lookup|
+\#Trakt.Recommendations.EndYear|2012|End Year of items used in recommendations lookup|
+
 ## Movie Recommendations
 The movie recommendations window displays personal movie recommendations for the user.
 
@@ -557,6 +566,11 @@ The following skin controls are available for the Movie Recommendations window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Button|3|Genre button, filters movies by genre (**1.9.0**)|
+CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
+CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
+Button|6|Start Year button, filters movies by year (**1.9.0**)|
+Button|7|End Year button, filters movies by year (**1.9.0**)|
 Facade|50|Displays the list of movie recommendations|
 
 ## Show Recommendations
@@ -596,6 +610,11 @@ The following skin controls are available for the Show Recommendations window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Button|3|Genre button, filters movies by genre (**1.9.0**)|
+CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
+CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
+Button|6|Start Year button, filters movies by year (**1.9.0**)|
+Button|7|End Year button, filters movies by year (**1.9.0**)|
 Facade|50|Displays the list of show recommendations|
 
 ## Trending
