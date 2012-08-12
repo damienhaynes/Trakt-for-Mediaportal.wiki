@@ -1,6 +1,8 @@
 ## v1.9.0 (2012-08-12)
 *  Added Filtering support in Recommendation windows, can re-generate list of recommendations based on Genre, Hide Collected, Hide Watchlisted, Start Year & End Year.
 * Fixed MediaPortal not working properly if skin settings file is not found.
+* Added overloaded method for Trakt Context menu to also show non-context related items e.g. Recommended Movies, Trending Movies etc. My Films will use this in the built-in context menu.
+* Changed the return type of the context menus in API from void to bool. This allows for clients to re-act differently if menu is canceled.
 
 ### Skin Changes
 * Added new controls in Recommendation windows to allow filtering.
