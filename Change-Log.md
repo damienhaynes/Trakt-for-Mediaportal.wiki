@@ -1,5 +1,6 @@
-## v1.9.0 (TBA)
+## v1.9.0 (2012-08-12)
 *  Added Filtering support in Recommendation windows, can re-generate list of recommendations based on Genre, Hide Collected, Hide Watchlisted, Start Year & End Year.
+* Fixed MediaPortal not working properly if skin settings file is not found.
 
 ### Skin Changes
 * Added new controls in Recommendation windows to allow filtering.
