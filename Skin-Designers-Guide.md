@@ -571,6 +571,7 @@ CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
 CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
 Button|6|Start Year button, filters movies by year (**1.9.0**)|
 Button|7|End Year button, filters movies by year (**1.9.0**)|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of movie recommendations|
 
 ## Show Recommendations
@@ -615,6 +616,7 @@ CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
 CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
 Button|6|Start Year button, filters movies by year (**1.9.0**)|
 Button|7|End Year button, filters movies by year (**1.9.0**)|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of show recommendations|
 
 ## Trending
@@ -669,6 +671,7 @@ The following skin controls are available for the Trending Movies window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of trending movies|
 
 ## Shows Trending
@@ -710,6 +713,7 @@ The following skin controls are available for the Trending Shows window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of trending shows|
 
 ## Watch List
@@ -761,6 +765,7 @@ The following skin controls are available for the Movie Watch List window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of movies in users watch list|
 
 ## Show Watch List
@@ -801,6 +806,7 @@ The following skin controls are available for the Show Watch List window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of shows in users watch list|
 
 ## Episode Watch List
@@ -848,6 +854,7 @@ The following skin controls are available for the Episode Watch List window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of episodes in users watch list|
 
 ## Lists **(v1.2.0)**
