@@ -1,3 +1,14 @@
+## v2.0.0 (TBA)
+* Added **Sort By** functionality to Trending, Recommendation and Watchlist windows.
+* Fixed inconsistency of button labels for **Layout**/**Sort By** between MediaPortal 1.2 and MediaPortal 1.3.
+
+### Skin Changes
+* Added new control for Sort by functionality.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.0.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v1.9.0 (2012-08-12)
 *  Added Filtering support in Recommendation windows, can re-generate list of recommendations based on Genre, Hide Collected, Hide Watchlisted, Start Year & End Year.
 * Fixed MediaPortal not working properly if skin settings file is not found.
@@ -8,9 +19,6 @@
 * Added new controls in Recommendation windows to allow filtering.
 * Added new skin properties that reflect recommendation filtering settings.
 
-See [[Skin Designers Guide]] for more information. Search for **(v1.9.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 ## v1.8.0 (2012-08-04)
 * Added ability for skinners to create a Trakt **Dashboard** which can display activities of your friends and the community, statistics and trending shows / movies.
 * Added a new button for skinners to show a Trakt Context menu for relevant actions on selected Item. This frees up space as opposed to implementing a button for each action. Skinners can still use individual buttons if they wish.
