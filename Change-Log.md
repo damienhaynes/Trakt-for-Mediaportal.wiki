@@ -1,4 +1,4 @@
-## v2.0.0 (TBA)
+## v2.0.0 (2012-09-13)
 * Added **Sort By** functionality to Trending, Recommendation and Watchlist windows.
 * Fixed inconsistency of button labels for **Layout**/**Sort By** between MediaPortal 1.2 and MediaPortal 1.3.
 
