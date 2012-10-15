@@ -1143,8 +1143,8 @@ ToggleButton|3|Download Full Size Fanart toggle button, will download original s
 ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(v1.0.2)**|
 ToggleButton|5|MovingPictures Categories toggle button, enable to create Recommendations/Watch List categories **(v1.0.5)**|
 ToggleButton|6|MovingPictures Filters toggle button, enable to create Recommendations/Watch List filter menu items **(v1.0.5)**|
-ToggleButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(2.1.0)**|
-ToggleButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(2.1.0)**|
+ToggleButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(v2.1.0)**|
+ToggleButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
