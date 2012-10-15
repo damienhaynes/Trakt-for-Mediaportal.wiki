@@ -1,16 +1,23 @@
+## v2.1.0 (2012-10-15)
+* Added '**Show Rate Dialog on Watched**' setting to GUI Settings->General window.
+* Added '**Synchronize Ratings**' setting to GUI Settings->General window.
+* Disable other plugin Rate Dialogs if Trakt Rate dialog is enabled.
+* Fixed a possible null reference exception when creating moving-pictures categories/filters.
+* Fixed a small grammatical error in advanced settings.
+
+### Skin Changes
+* Added two new controls to Settings->General, **Synchronize Ratings** and **Show Rate Dialog on Watched**. Previously these settings could only be changed from Advanced Settings which requires the Extensions plugin to be installed.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.1.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v2.0.1 (2012-09-18)
 * Fixed a potential crash on startup if trakt server is offline or unresponsive.
 
 ## v2.0.0 (2012-09-13)
 * Added **Sort By** functionality to Trending, Recommendation and Watchlist windows.
 * Fixed inconsistency of button labels for **Layout**/**Sort By** between MediaPortal 1.2 and MediaPortal 1.3.
-
-### Skin Changes
-* Added new control for Sort by functionality.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.0.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v1.9.0 (2012-08-12)
 *  Added Filtering support in Recommendation windows, can re-generate list of recommendations based on Genre, Hide Collected, Hide Watchlisted, Start Year & End Year.
