@@ -1,3 +1,18 @@
+## v2.2.0 (2012-11-06)
+* Added new **Seasons** and **Episode** views for trakt Shows.
+* Added new advanced setting to control behaviour when clicking on Show ie disable JumpTo functionality.
+* Added option to mark all episodes as watched from the Show Level, this is also available at the Season level from the Season GUI. Also added similar setting for Add To Library.
+* Added support for Custom Lists, Recommendations, WatchList to sync to MyFilms plugin categories. Requires v6.0. New setting in GUI and Config to enable/disable this functionality during Sync.
+* Open Shouts window when clicking on a shout item in the Dashboard Activity list.
+* Updated German translations, thanks catavolt.
+
+### Skin Changes
+* Added new control to Settings->General, **My Films Categories** allows syncing of trakt custom lists, watchlist and recommendations to My Films categories.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.2.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v2.1.0 (2012-10-15)
 * Added '**Show Rate Dialog on Watched**' setting to GUI Settings->General window.
 * Added '**Synchronize Ratings**' setting to GUI Settings->General window.
@@ -7,10 +22,6 @@
 
 ### Skin Changes
 * Added two new controls to Settings->General, **Synchronize Ratings** and **Show Rate Dialog on Watched**. Previously these settings could only be changed from Advanced Settings which requires the Extensions plugin to be installed.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.1.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.0.1 (2012-09-18)
 * Fixed a potential crash on startup if trakt server is offline or unresponsive.
