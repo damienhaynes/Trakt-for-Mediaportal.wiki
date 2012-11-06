@@ -318,6 +318,8 @@ Account Settings|87272|Trakt.Settings.Account.xml|Configuration of Account e.g. 
 Plugin Settings|87273|Trakt.Settings.Plugins.xml|Configure plugins to enable on Sync/Scrobble|
 General Settings|87274|Trakt.Settings.General.xml|Configure general plugin settings|
 Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(v1.0.4)**|
+Show Seasons|87281|Trakt.Show.Seasons.xml|Displays a list of seasons for a TV Show **(v2.2.0)**|
+Season Episodes|87282|Trakt.Season.Episodes.xml|Displays a list of episodes for a TV Show Season **(v2.2.0)**|
      
 ## Main
 The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
