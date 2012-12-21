@@ -1,6 +1,6 @@
 ## v2.3.0 (2012-12-22)
 * Added support for MediaPortal 1.3 Default skins. Installer will install correct ones based on installed version of MediaPortal.
-* Added '**Season Information**' context menu item to Calendar GUI.
+* Added **Season Information** context menu item to Calendar GUI.
 * Open Users personal lists when clicking on a list/watchlist activity from the dashboard.
 * Updated Italian translations, thanks Marduk65.
 
