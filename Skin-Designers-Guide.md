@@ -1134,8 +1134,8 @@ ToggleButton|8|My TV Recordings toggle button **(v1.4.0)**|
 ToggleButton|9|4TR TV Recordings toggle button **(v1.4.0)**|
 ToggleButton|10|My TV Live toggle button **(v1.5.0)**|
 ToggleButton|11|4TR TV Live toggle button **(v1.5.0)**|
-ToggleButton|12|Argus TV Recordings toggle button **(v2.4.0)**|
-ToggleButton|13|Argus TV Live toggle button **(v2.4.0)**|
+ToggleButton|12|Argus TV Recordings toggle button **(v2.5.0)**|
+ToggleButton|13|Argus TV Live toggle button **(v2.5.0)**|
 
 ## General Settings
 General settings allows user to control general operating functions with-in trakt plugin. The following is a list of settings currently available to be set from GUI.
@@ -1353,7 +1353,7 @@ The trakt plugin allows you to interact with it from 3rd Party plugins, currentl
 [[/Images/MovPicsHiddenMenu.jpg]]
 
 ## Add to List **(v1.2.0)**
-You can create a button in Online Videos iTunes/IMDb details view, MovingPictures details view, Showtimes details view **(v2.4.0)** or My Videos Info Dialog so users can add any interesting movies or shows they see to their custom lists. Add this button to skin to give users this functionality:
+You can create a button in Online Videos iTunes/IMDb details view, MovingPictures details view, Showtimes details view **(v2.5.0)** or My Videos Info Dialog so users can add any interesting movies or shows they see to their custom lists. Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
@@ -1376,7 +1376,7 @@ Button|97261|Add To List button|
     </control>
 
 ## Add to Watch List
-You can create a button in Online Videos iTunes/IMDb details view, MovingPictures details view **(v1.1.0)** or Showtimes details view **(v2.4.0)** so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDb site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
+You can create a button in Online Videos iTunes/IMDb details view, MovingPictures details view **(v1.1.0)** or Showtimes details view **(v2.5.0)** so users can add any interesting movies or shows they see to their personal watch list. OnlineVideos IMDb site has support for movies and shows and the iTunes site supports only movies. Add this button to skin to give users this functionality:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
