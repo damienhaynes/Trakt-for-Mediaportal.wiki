@@ -1,4 +1,4 @@
-## v2.4.0 (2013-01-20)
+## v2.5.0 (2013-01-20)
 * Added support for scrobbling from **Argus TV** plugin (Live and Recorded TV).
 * Added support for 'Add to Watchlist' from Showtimes Details view. Skins can add this button similar to OnlineVideos Trailers.
 * Added fanart download for Shouts and TVShow Season/Episode GUI, previously relied on the fanart being already available.
@@ -10,6 +10,14 @@
 * Improved movie matching in My Films library sync, will now also use TMDb Id if available.
 * Removed HTML Tags and Entities from Shouts, these are advanced formatting tags which can be possibly used by people when entering shouts online.
 * Replaced **some** common Unicode characters which cause skin issues before publishing to skin, this will help avoid issues seen with text not set with-in the bounds of the textbox height defined by the skin.
+
+### Skin Changes
+* Added two new controls to Settings->Plugins for Argus Live TV and Recordings.
+* Added 'Add to Watchlist' support for Showtimes Details GUI.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.5.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.3.0 (2012-12-22)
 * Added support for MediaPortal 1.3 Default skins. Installer will install correct ones based on installed version of MediaPortal.
@@ -27,10 +35,6 @@
 
 ### Skin Changes
 * Added new control to Settings->General, **My Films Categories** allows syncing of trakt custom lists, watchlist and recommendations to My Films categories.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.2.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.1.0 (2012-10-15)
 * Added '**Show Rate Dialog on Watched**' setting to GUI Settings->General window.
