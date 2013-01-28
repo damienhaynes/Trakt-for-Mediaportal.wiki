@@ -1186,6 +1186,8 @@ The following skin controls are available for the Shouts window:
 :-----------|:------------|:------------|
 Facade|50|Displays list of users that have created shouts for the selected movie, show or episode|
 CheckButton|2|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
+Button|3|Press to show shouts for the Next Episode, only available in Episode Shouts **(v2.6.0)**|
+Button|4|Press to show shouts for the Previous Episode, only available in Episode Shouts **(v2.6.0)**|
 
 # Dashboard (v1.8.0)
 The dashboard can show user activity (friends and community), trending shows and movies and user statistics. The dashboard can display information in facade objects, skin properties or both. The Dashboard can be displayed anywhere in MediaPortal such as the BasicHome screen or Trakt screen. A Typical use case would be to show just the trending movies when you hover over a movie plugin on the BasicHome screen.
