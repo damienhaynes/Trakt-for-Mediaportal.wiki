@@ -1,3 +1,11 @@
+## v2.6.0 (2013-02-24)
+* Added Next/Previous episode support from Shouts window. Users can use the context menu for unsupported skins.
+* Improved usage of TMDb Id's in MyFilms Library Sync and Scrobble. Thanks Guzzi.
+* Return to Home screen if resuming MediaPortal into Related Movie/Shows window. 
+
+### Skin Changes
+* Added two new controls to Shouts window, next and previous buttons. These are disabled on Show and Movie shouts.
+
 ## v2.5.0 (2013-01-20)
 * Added support for scrobbling from **Argus TV** plugin (Live and Recorded TV).
 * Added support for 'Add to Watchlist' from Showtimes Details view. Skins can add this button similar to OnlineVideos Trailers.
