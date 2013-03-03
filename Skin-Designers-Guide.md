@@ -1179,6 +1179,11 @@ The Shouts window allows users to view shouts for selected movies, shows or epis
 \#Trakt.Shout.CurrentItem|Bones - 1x10|Title of movie, show or episode|
 \#Trakt.Shout.Fanart|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\MovingPictures\Backdrops\FullSize\{(500).Days.of.Summer} [-1433862524].jpg|Full path to movie, show fanart, this can be used in skin to display fanart|
 \#Trakt.Shout.Spoiler|true|Indicates if the shout contains a spoiler **(v1.3.1)**|
+\#Trakt.Shout.Id|true|Id of the shout, will be used for replies or navigate to URL **(v2.7.0)**|
+\#Trakt.Shout.Likes|true|The number of users that have liked a shout **(v2.7.0)**|
+\#Trakt.Shout.Replies|true|The number of replied shouts **(v2.7.0)**|
+\#Trakt.Shout.UserRating|true|The rating a user has given the item being shouted **(v2.7.0)**|
+\#Trakt.Shout.UserAdvancedRating|true|The advanced rating a user has given the item being shouted **(v2.7.0)**|
 
 The following skin controls are available for the Shouts window:
 
