@@ -1,3 +1,15 @@
+## v2.7.0 (2013-03-03)
+* Added support for [Transifex](https://www.transifex.com/projects/p/MP1_CommunityPlugins/resource/trakt/) Translations, thanks chefkoch.
+* Updated Shouts GUI and API to use new Comments system i.e. supports both shouts and reviews. User Rating overlay is also added to avatars as well as several new skin properties, see skin designers guide for more details.
+
+### Skin Changes
+* Added new skin properties to Shouts window.
+* User Rating overlay can be adjusted via SkinSettings XML.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.7.0)** to find latest changes.
+
+**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v2.6.0 (2013-02-24)
 * Added Next/Previous episode support from Shouts window. Users can use the context menu for unsupported skins.
 * Improved usage of TMDb Id's in MyFilms Library Sync and Scrobble. Thanks Guzzi.
@@ -22,10 +34,6 @@
 ### Skin Changes
 * Added two new controls to Settings->Plugins for Argus Live TV and Recordings.
 * Added 'Add to Watchlist' support for Showtimes Details GUI.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.5.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.3.0 (2012-12-22)
 * Added support for MediaPortal 1.3 Default skins. Installer will install correct ones based on installed version of MediaPortal.
