@@ -346,6 +346,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
 \#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
 \#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
+\#Trakt.Show.AirTimeLocalized|2:30AM|Time show airs on live tv in your local time-zone (this is only available in MyShows calendar view) **(v2.8.0)**|
 \#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
 \#Trakt.Show.Country|USA|Country of Shows Network|
 \#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
@@ -366,6 +367,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
 \#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
+\#Trakt.Episode.FirstAiredLocalizedDayOfWeek|Monday|Air Day of episode in local time-zone (only available in MyShows calendar) **(2.8.0)**|
 \#Trakt.Episode.Title|Winter Is Coming|Title of episode|
 \#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
@@ -390,6 +392,7 @@ The following skin controls are available for the Calendar window:
 :-----------|:------------|:------------|
 Button|2|View button, controls user switching between My Shows, Premieres and All Shows|
 Button|3|Start Date button, allows you to set a different anchor date for the calendar **(v1.0.2)**|
+CheckButton|4|Hide Watchlisted toggle button, allows you to hide shows in watchlist from calendar **(v2.8.0)**|
 Facade|50|Displays contents of calendar entries|
 
 **Note:** Label3 of facade is used to add Day Headers so you can distinguish between episodes and start of day. You may choose a different colour or make the font bold.
