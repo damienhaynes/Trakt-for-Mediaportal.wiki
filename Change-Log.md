@@ -1,3 +1,23 @@
+## v2.8.0 (2013-04-21)
+* Added extra context menu items to Activity Dashboard.
+* Added new context menu to Trending items on Dashboard.
+* Added an advanced setting to enable/disable 'Remember previously selected Activity' in Dashboard.
+* Added an advanced setting to enable/disable 'Trakt Rate Dialog' from playlist views.
+* Added 'Today', 'Tomorrow', 'Yesterday' strings in date headers to 'My Shows' Calendar, it's now easier to identify something of interest without known the current date.
+* Added 'Hide Watchlisted' toggle button to Calendar GUI. This exposes existing functionality already available in context menu.
+* Added 'Day of Week' and 'Time' skin properties to 'My Shows' Calendar for when episode airs in local time-zone. Default Skins updated.
+* Fixed setting that allows exclusion of yourself from Friends Activities in Dashboard.
+* Fixed pin icon missing for 'Review' actions in Activity Dashboard.
+* Updated translations from Transifex.
+
+### Skin Changes
+* Added new skin properties to Calendar GUI for localized Air Time and Air Day (skins must check if empty and fall back to original properties e.g. Premiere's and All Shows view.
+* Added 'Hide Watchlisted' button to Calendar GUI.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.8.0)** to find latest changes.
+
+**Note**: There are no breaking changes for skins, checks are in place so will be backwards compatible.
+
 ## v2.7.0 (2013-03-03)
 * Added support for [Transifex](https://www.transifex.com/projects/p/MP1_CommunityPlugins/resource/trakt/) Translations, thanks chefkoch.
 * Updated Shouts GUI and API to use new Comments system i.e. supports both shouts and reviews. User Rating overlay is also added to avatars as well as several new skin properties, see skin designers guide for more details.
@@ -5,10 +25,6 @@
 ### Skin Changes
 * Added new skin properties to Shouts window.
 * User Rating overlay can be adjusted via SkinSettings XML.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.7.0)** to find latest changes.
-
-**Note**: There is no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.6.0 (2013-02-24)
 * Added Next/Previous episode support from Shouts window. Users can use the context menu for unsupported skins.
