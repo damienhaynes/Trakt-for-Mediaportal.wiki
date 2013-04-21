@@ -3,11 +3,13 @@
 * Added new context menu to Trending items on Dashboard.
 * Added an advanced setting to enable/disable 'Remember previously selected Activity' in Dashboard.
 * Added an advanced setting to enable/disable 'Trakt Rate Dialog' from playlist views.
+* Added an advanced setting to configure the default movie / tvshow trailer site used for trailer searches. This will be used when attempting to play an item that can't be found locally.
 * Added 'Today', 'Tomorrow', 'Yesterday' strings in date headers to 'My Shows' Calendar, it's now easier to identify something of interest without known the current date.
 * Added 'Hide Watchlisted' toggle button to Calendar GUI. This exposes existing functionality already available in context menu.
 * Added 'Day of Week' and 'Time' skin properties to 'My Shows' Calendar for when episode airs in local time-zone. Default Skins updated.
 * Fixed setting that allows exclusion of yourself from Friends Activities in Dashboard.
 * Fixed pin icon missing for 'Review' actions in Activity Dashboard.
+* Improved 'YouTube' searches for tv episode trailers, will now also include season and episode numbers.
 * Updated translations from Transifex.
 
 ### Skin Changes
