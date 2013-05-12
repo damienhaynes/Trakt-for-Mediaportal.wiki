@@ -677,6 +677,10 @@ The following skin controls are available for the Trending Movies window:
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
+Hide Watched Button|9|Check button, filters watched movies from list **(v2.9.0)**|
+Hide Watchlisted Button|10|Check button, filters watchlist movies from list **(v2.9.0)**|
+Hide Collected Button|11|Check button, filters collected movies from list **(v2.9.0)**|
+Hide Rated Button|12|Check button, filters rated movies from list **(v2.9.0)**|
 Facade|50|Displays the list of trending movies|
 
 ## Shows Trending
@@ -719,6 +723,10 @@ The following skin controls are available for the Trending Shows window:
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
+Hide Watched Button|9|Check button, filters watched shows from list **(v2.9.0)**|
+Hide Watchlisted Button|10|Check button, filters watchlist shows from list **(v2.9.0)**|
+Hide Collected Button|11|Check button, filters collected shows from list **(v2.9.0)**|
+Hide Rated Button|12|Check button, filters rated shows from list **(v2.9.0)**|
 Facade|50|Displays the list of trending shows|
 
 ## Watch List
@@ -1125,34 +1133,38 @@ Label|17|Label which gets displayed to user when clicking OK and data is being s
 ## Plugin Settings
 Plugin settings allows the user to enable or disable different plugins with-in MediaPortal that support Sync and Scrobble to and from trakt.tv.
 
+All ToggleButtons have been replaced with CheckButtons in **(v2.9.0)**. 
+
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
-ToggleButton|2|TVSeries toggle button|
-ToggleButton|3|Moving Pictures toggle button|
-ToggleButton|4|My Videos toggle button|
-ToggleButton|5|My Films toggle button|
-ToggleButton|6|OnlineVideos toggle button **(v1.1.0)**|
-ToggleButton|7|My Anime toggle button **(v1.1.0)**|
-ToggleButton|8|My TV Recordings toggle button **(v1.4.0)**|
-ToggleButton|9|4TR TV Recordings toggle button **(v1.4.0)**|
-ToggleButton|10|My TV Live toggle button **(v1.5.0)**|
-ToggleButton|11|4TR TV Live toggle button **(v1.5.0)**|
-ToggleButton|12|Argus TV Recordings toggle button **(v2.5.0)**|
-ToggleButton|13|Argus TV Live toggle button **(v2.5.0)**|
+CheckButton|2|TVSeries toggle button|
+CheckButton|3|Moving Pictures toggle button|
+CheckButton|4|My Videos toggle button|
+CheckButton|5|My Films toggle button|
+CheckButton|6|OnlineVideos toggle button **(v1.1.0)**|
+CheckButton|7|My Anime toggle button **(v1.1.0)**|
+CheckButton|8|My TV Recordings toggle button **(v1.4.0)**|
+CheckButton|9|4TR TV Recordings toggle button **(v1.4.0)**|
+CheckButton|10|My TV Live toggle button **(v1.5.0)**|
+CheckButton|11|4TR TV Live toggle button **(v1.5.0)**|
+CheckButton|12|Argus TV Recordings toggle button **(v2.5.0)**|
+CheckButton|13|Argus TV Live toggle button **(v2.5.0)**|
 
 ## General Settings
 General settings allows user to control general operating functions with-in trakt plugin. The following is a list of settings currently available to be set from GUI.
 
+All ToggleButtons have been replaced with CheckButtons in **(v2.9.0)**. 
+
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
-ToggleButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
-ToggleButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
-ToggleButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(v1.0.2)**|
-ToggleButton|5|MovingPictures Categories toggle button, enable to create Recommendations/Watch List categories **(v1.0.5)**|
-ToggleButton|6|MovingPictures Filters toggle button, enable to create Recommendations/Watch List filter menu items **(v1.0.5)**|
-ToggleButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(v2.1.0)**|
-ToggleButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
-ToggleButton|9|My Films Categories toggle button, enable to create Custom List/Recommendations/Watch List categories **(v2.2.0)**|
+CheckButton|2|Download Fanart toggle button, will disable downloading and displaying of fanart if not selected|
+CheckButton|3|Download Full Size Fanart toggle button, will download original sized fanart when selected. When not selected fanart will be downloaded at 940px wide|
+CheckButton|4|Get Friend Requests on Startup toggle button, will fetch a list of friend requests on startup and notify user **(v1.0.2)**|
+CheckButton|5|MovingPictures Categories toggle button, enable to create Recommendations/Watch List categories **(v1.0.5)**|
+CheckButton|6|MovingPictures Filters toggle button, enable to create Recommendations/Watch List filter menu items **(v1.0.5)**|
+CheckButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(v2.1.0)**|
+CheckButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
+CheckButton|9|My Films Categories toggle button, enable to create Custom List/Recommendations/Watch List categories **(v2.2.0)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
@@ -1315,6 +1327,8 @@ The Rate dialog allows users to rate movies,shows and episodes as **love** or **
 :-----------|:------------|
 Trakt.RateDialog.xml|87300|
 
+All ToggleButtons have been replaced with CheckMarks in **(v2.9.0)**.
+
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Label|1|Dialog Heading
@@ -1327,16 +1341,16 @@ Label|11|Advanced vote description e.g. Good 7/10 **(1.6.0)**|
 Button|99|Unrate button **(1.6.0)**|
 Button|100|Love button|
 Button|101|Hate button|
-Button|1001|1-Heart button **(1.6.0)**|
-Button|1002|2-Heart button **(1.6.0)**|
-Button|1003|3-Heart button **(1.6.0)**|
-Button|1004|4-Heart button **(1.6.0)**|
-Button|1005|5-Heart button **(1.6.0)**|
-Button|1006|6-Heart button **(1.6.0)**|
-Button|1007|7-Heart button **(1.6.0)**|
-Button|1008|8-Heart button **(1.6.0)**|
-Button|1009|9-Heart button **(1.6.0)**|
-Button|1010|10-Heart button **(1.6.0)**|
+CheckMark|1001|1-Heart button **(1.6.0)**|
+CheckMark|1002|2-Heart button **(1.6.0)**|
+CheckMark|1003|3-Heart button **(1.6.0)**|
+CheckMark|1004|4-Heart button **(1.6.0)**|
+CheckMark|1005|5-Heart button **(1.6.0)**|
+CheckMark|1006|6-Heart button **(1.6.0)**|
+CheckMark|1007|7-Heart button **(1.6.0)**|
+CheckMark|1008|8-Heart button **(1.6.0)**|
+CheckMark|1009|9-Heart button **(1.6.0)**|
+CheckMark|1010|10-Heart button **(1.6.0)**|
 
 **Note**: Controls with ID 3 - 5 are currently unused. Skinners should be careful with control navigation e.g onup, the plugin will conditionally hide/show the needed controls. The Unrate button is common between both dialog types and would typically be hidden by skinner.
 
