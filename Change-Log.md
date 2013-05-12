@@ -1,3 +1,23 @@
+## v2.9.0 (2013-04-21)
+* Added filtering support to Trending GUI, user can filter watched, watchlisted, collected and rated. Default skins updated, however filters can also be accessed from the context menu.
+* Fixed shouts not working from My Films context menu.
+* Improved library sync for My Videos, new movies that are marked as watched in local database during sync will now also be set with their watch count (plays) from trakt. 
+* Updated My Videos minimum requirement to MediaPortal 1.3.
+* Updated support for Argus v2.1 plugin.
+* Updated Recommendations to allow user to select different filters if the current search returns no results.
+* Updated General Settings and Plugin Settings to use checkbuttons instead of togglebuttons. Togglebuttons are no longer available in MediaPortal 1.4.
+* Updated the 10-Heart Rate Dialog to use checkmarks (not checkbuttons) instead of togglebuttons.
+* Updated translations from Transifex.
+
+### Skin Changes
+* Added filtering togglebuttons to Trending Shows and Movies.
+* Replaced togglebuttons with checkbuttons in General and Plugin settings.
+* Replaced togglebuttons with checkmarks in the 10-Heart Rate dialog.
+
+See [[Skin Designers Guide]] for more information. Search for **(v2.9.0)** to find latest changes.
+
+**Note**: There are breaking changes for skins, ensure that your skin is compatible before upgrading.
+
 ## v2.8.0 (2013-04-21)
 * Added extra context menu items to Activity Dashboard.
 * Added new context menu to Trending items on Dashboard.
@@ -15,10 +35,6 @@
 ### Skin Changes
 * Added new skin properties to Calendar GUI for localized Air Time and Air Day (skins must check if empty and fall back to original properties e.g. Premiere's and All Shows view.
 * Added 'Hide Watchlisted' button to Calendar GUI.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.8.0)** to find latest changes.
-
-**Note**: There are no breaking changes for skins, checks are in place so will be backwards compatible.
 
 ## v2.7.0 (2013-03-03)
 * Added support for [Transifex](https://www.transifex.com/projects/p/MP1_CommunityPlugins/resource/trakt/) Translations, thanks chefkoch.
