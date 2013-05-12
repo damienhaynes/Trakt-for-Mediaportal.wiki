@@ -677,10 +677,10 @@ The following skin controls are available for the Trending Movies window:
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
-Hide Watched Button|9|Check button, filters watched movies from list **(v2.9.0)**|
-Hide Watchlisted Button|10|Check button, filters watchlist movies from list **(v2.9.0)**|
-Hide Collected Button|11|Check button, filters collected movies from list **(v2.9.0)**|
-Hide Rated Button|12|Check button, filters rated movies from list **(v2.9.0)**|
+CheckButton|9|Hide Watched button, filters watched movies from list **(v2.9.0)**|
+CheckButton|10|Hide Watchlisted button, filters watchlist movies from list **(v2.9.0)**|
+CheckButton|11|Hide Collected button, filters collected movies from list **(v2.9.0)**|
+CheckButton|12|Hide Rated button, filters rated movies from list **(v2.9.0)**|
 Facade|50|Displays the list of trending movies|
 
 ## Shows Trending
@@ -723,10 +723,10 @@ The following skin controls are available for the Trending Shows window:
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
-Hide Watched Button|9|Check button, filters watched shows from list **(v2.9.0)**|
-Hide Watchlisted Button|10|Check button, filters watchlist shows from list **(v2.9.0)**|
-Hide Collected Button|11|Check button, filters collected shows from list **(v2.9.0)**|
-Hide Rated Button|12|Check button, filters rated shows from list **(v2.9.0)**|
+CheckButton|9|Hide Watched button, filters watched shows from list **(v2.9.0)**|
+CheckButton|10|Hide Watchlisted button, filters watchlist shows from list **(v2.9.0)**|
+CheckButton|11|Hide Collected button, filters collected shows from list **(v2.9.0)**|
+CheckButton|12|Hide Rated button, filters rated shows from list **(v2.9.0)**|
 Facade|50|Displays the list of trending shows|
 
 ## Watch List
