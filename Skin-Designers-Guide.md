@@ -178,7 +178,7 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
-\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie **(v1.3.3)**|
 \#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
