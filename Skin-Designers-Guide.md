@@ -1420,6 +1420,47 @@ CheckButton|2|Toggle to Hide Spoilers in shouts **(v1.3.1)**|
 Button|3|Press to show shouts for the Next Episode, only available in Episode Shouts **(v2.6.0)**|
 Button|4|Press to show shouts for the Previous Episode, only available in Episode Shouts **(v2.6.0)**|
 
+## Most Recent Shouts **(v3.0.0)**
+The Most Recent Shouts window lists the most recently added shouts and reviews for a user. It is accessible from the Network and UserProfile GUI's.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.RecentShouts.CurrentUser|Damien|The User whom shouted or reviewed items in this window.|
+
+### User Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.User.About|I love watching TV!|Description about yourself entered in trakt.tv user control panel|
+\#Trakt.User.Age|21|Age of user|
+\#Trakt.User.Avatar|http://vicmackey.trakt.tv/images/avatars/837.jpg|Url of users avatar|
+\#Trakt.User.AvatarFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Avatars\ltfearme.jpg|Local filename of stored avatar|
+\#Trakt.User.Username|ltfearme|Username of user|
+\#Trakt.User.FullName|Damien Haynes|Full name of user if entered online|
+\#Trakt.User.Gender|Male|Gender of user|
+\#Trakt.User.JoinDate|May 21st, 2011|Date signed up to trakt.tv|
+\#Trakt.User.Location|Sydney|Geographical Location of user|
+\#Trakt.User.Protected|False|Indicates if the user is marked as private|
+\#Trakt.User.Vip|True|Indicates if the user is a VIP member.|
+\#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
+
+### Shout Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Shout.Text|Best series finale ever!|The users shout for selected movie, show or episode|
+\#Trakt.Shout.Date|21/6/2011|Date/Time of when user created shout|
+\#Trakt.Shout.Spoiler|true|Indicates if the shout contains a spoiler|
+\#Trakt.Shout.Review|false|Indicates if the shout is a review.|
+
+Depending on the type of Shout (Movie, Episode or Show), the corresponding properties are also available.
+
+The following skin controls are available for the this window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Facade|50|Displays list of the most recently added shouts for a user.|
+CheckButton|2|Toggle to Hide Spoilers in shouts|
+
 # Dashboard (v1.8.0)
 The dashboard can show user activity (friends and community), trending shows and movies and user statistics. The dashboard can display information in facade objects, skin properties or both. The Dashboard can be displayed anywhere in MediaPortal such as the BasicHome screen or Trakt screen. A Typical use case would be to show just the trending movies when you hover over a movie plugin on the BasicHome screen.
 
