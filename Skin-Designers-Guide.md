@@ -1452,6 +1452,7 @@ The Most Recent Shouts window lists the most recently added shouts and reviews f
 \#Trakt.Shout.Spoiler|true|Indicates if the shout contains a spoiler|
 \#Trakt.Shout.Review|false|Indicates if the shout is a review.|
 
+### Selected Item (Movie, Show or Episode) Properties
 Depending on the type of Shout (Movie, Episode or Show), the corresponding properties are also available.
 
 The following skin controls are available for the this window:
