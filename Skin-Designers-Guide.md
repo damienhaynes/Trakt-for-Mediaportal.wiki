@@ -887,6 +887,56 @@ Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmst
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of episodes in users watch list|
 
+## Recently Watched Episodes **(v3.0.0)**
+The Recently Watched Episodes window is used to display a users recently watched episodes, it can display up to 100 episodes. This is accessible from the Network and UserProfile GUI.
+
+### Skin Properties
+**Property** | **Example** | **Description**
+\#Trakt.RecentWatched.CurrentUser|Damien|Current User that list belongs to.|
+
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
+\#Trakt.Show.Tvdb|121361|TVDB id of show|
+\#Trakt.Show.TvRage|77121|TVRage id of show|
+\#Trakt.Show.Title|Game of Thrones|Title of Series|
+\#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
+\#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
+\#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
+\#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
+\#Trakt.Show.Country|USA|Country of Shows Network|
+\#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
+\#Trakt.Show.Network|HBO|Shows Broadcast Network|
+\#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
+\#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
+\#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show|
+\#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted|
+\#Trakt.Episode.Number|1|Episode Index|
+\#Trakt.Episode.Season|1|Season Index|
+\#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
+\#Trakt.Episode.Title|Winter Is Coming|Title of episode|
+\#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
+\#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
+\#Trakt.Episode.Runtime|60mins|Runtime of episode|
+#Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
+\#Trakt.Episode.WatchedDate|January 10, 2011|Date user watched episode|
+
+### Skin Controls
+The following skin controls are available for the this window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Recently Watched Episodes list|
+
 ## Lists **(v1.2.0)**
 The Lists window is used as a launching pad to a users Custom Lists collection. The plugin will populate a list facade with each item representing a users list. Skins can even use the unique id (**slug** property) to display a picture by allowing their users to drop an image in a specific folder (similar to movingpictures categories).
 
