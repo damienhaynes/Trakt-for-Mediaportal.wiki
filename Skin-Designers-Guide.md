@@ -273,14 +273,14 @@ This section describes the different media that the plugin will load in each tra
 ## Default Facade Icons
 **Filename** | **Description**
 :-----------|:------------|
-defaultTraktUser.png|Default user image loaded in friends window|
-defaultTraktUserBig.png|Default user image loaded in friends window|
-defaultTraktEpisode.png|Default episode image loaded in various windows|
-defaultTraktEpisodeBig.png|Default episode image loaded in various windows|
+defaultTraktUser.png|Default user image loaded in network and userprofile window|
+defaultTraktUserBig.png|Default user image loaded in network and userprofile window|
+defaultTraktEpisode.png|Default episode image loaded in episode windows|
+defaultTraktEpisodeBig.png|Default episode image loaded in episode windows|
+defaultTraktPoster.png|Default poster image loaded in movie and show windows **(v3.0.0)**|
+defaultTraktPosterBig.png|Default poster image loaded in movie and show windows **(v3.0.0)**|
 defaultTraktCalendar.png|Default day header image in tv show calendar window|
 defaultTraktCalendarBig.png|Default day header image in tv show calendar window|
-defaultVideo.png|Default video image loaded for movie windows|
-defaultVideoBig.png|Default video image loaded for movie windows|
 
 ## Hover Image
 The following is used as the home screen hover image:
