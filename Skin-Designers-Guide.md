@@ -453,10 +453,91 @@ The following skin controls are available for the Friends window:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
-Facade|50|Displays contents of friends, movie and episode watched history|
+Facade|50|Displays user list and Activity list (2nd view level)|
 Button|2|Switch between Friends, Followers, Following, Friend Request views|
 Button|3|Search for User on Trakt.|
 Button|4|Refresh your Network.|
+
+## User Profile **(v3.0.0)**
+The UserProfile window allows a user to view their own Statistics such as 'No. of episodes in their library', they can also view their recent activities such as Recently Watched, Added etc.
+
+### User Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.User.About|I love watching TV!|Description about yourself entered in trakt.tv user control panel|
+\#Trakt.User.Age|21|Age of user|
+\#Trakt.User.Avatar|http://vicmackey.trakt.tv/images/avatars/837.jpg|Url of users avatar|
+\#Trakt.User.AvatarFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Avatars\ltfearme.jpg|Local filename of stored avatar|
+\#Trakt.User.Username|ltfearme|Username of user|
+\#Trakt.User.FullName|Damien Haynes|Full name of user if entered online|
+\#Trakt.User.Gender|Male|Gender of user|
+\#Trakt.User.JoinDate|May 21st, 2011|Date signed up to trakt.tv|
+\#Trakt.User.ApprovedDate|June 13th, 2011|Date friend was approved|
+\#Trakt.User.Location|Sydney|Geographical Location of user|
+\#Trakt.User.Protected|False|Indicates if the user is marked as private|
+\#Trakt.User.Vip|True|Indicates if the user is VIP member. |
+\#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
+
+### Statistics Friends Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Friends|10|Number of friends you have|
+
+### Statistics Shows Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Shows.Library|50|Number of tv shows in your library|
+\#Trakt.Statistics.Shows.Watched|50|Number of tv shows that you have watched|
+\#Trakt.Statistics.Shows.Collection|33|Number of tv shows in your collection|
+\#Trakt.Statistics.Shows.Shouts|3|Number of tv shows you have shouted on|
+\#Trakt.Statistics.Shows.Loved|40|Number of tv shows you love|
+\#Trakt.Statistics.Shows.Hated|5|Number of tv shows you hate|
+
+### Statistics Episodes Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Episodes.Checkins|2|Number of tv episode check-ins|
+\#Trakt.Statistics.Episodes.CheckinsUnique|1|Number of unique tv episode check-ins|
+\#Trakt.Statistics.Episodes.Collection|1982|Number of tv episodes in your collection|
+\#Trakt.Statistics.Episodes.Hated|85|Number of tv episodes you hate|
+\#Trakt.Statistics.Episodes.Loved|1000|Number of tv episodes you love|
+\#Trakt.Statistics.Episodes.Scrobbles|851|Number of tv episodes you have scrobbled|
+\#Trakt.Statistics.Episodes.ScrobblesUnique|851|Number of unique tv episodes you have scrobbled|
+\#Trakt.Statistics.Episodes.Seen|500|Number of tv episodes you have seen|
+\#Trakt.Statistics.Episodes.Shouts|50|Number of tv episodes you have shouted on|
+\#Trakt.Statistics.Episodes.UnWatched|22|Number of tv episodes you have marked as unwatched|
+\#Trakt.Statistics.Episodes.Watched|400|Number of tv episodes you have watched|
+\#Trakt.Statistics.Episodes.WatchedElseWhere|566|Number of tv episodes you have watched outside of trakt|
+\#Trakt.Statistics.Episodes.WatchedTrakt|754|Number of tv episodes you have watched on trakt|
+\#Trakt.Statistics.Episodes.WatchedTraktUnique|566|Number of unique tv episodes you have watched on trakt|
+\#Trakt.Statistics.Episodes.WatchedUnique|545|Number of unique tv episodes you have watched|
+
+### Statistics Movies Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Movies.Checkins|2|Number of tv movie check-ins|
+\#Trakt.Statistics.Movies.CheckinsUnique|1|Number of unique movie check-ins|
+\#Trakt.Statistics.Movies.Collection|1982|Number of movie in your collection|
+\#Trakt.Statistics.Movies.Hated|85|Number of movie you hate|
+\#Trakt.Statistics.Movies.Loved|1000|Number of movie you love|
+\#Trakt.Statistics.Movies.Scrobbles|851|Number of movie you have scrobbled|
+\#Trakt.Statistics.Movies.ScrobblesUnique|851|Number of unique movie you have scrobbled|
+\#Trakt.Statistics.Movies.Seen|500|Number of movie you have seen|
+\#Trakt.Statistics.Movies.Shouts|50|Number of movie you have shouted on|
+\#Trakt.Statistics.Movies.UnWatched|22|Number of movie you have marked as unwatched|
+\#Trakt.Statistics.Movies.Watched|400|Number of movie you have watched|
+\#Trakt.Statistics.Movies.WatchedElseWhere|566|Number of movie you have watched outside of trakt|
+\#Trakt.Statistics.Movies.WatchedTrakt|754|Number of movie you have watched on trakt|
+\#Trakt.Statistics.Movies.WatchedTraktUnique|566|Number of unique movie you have watched on trakt|
+\#Trakt.Statistics.Movies.WatchedUnique|545|Number of unique movie you have watched|
+
+### Skin Controls
+The following skin controls are available for the Friends window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Facade|50|Displays Activity items|
+Button|4|Refresh your Statistics|
 
 ## Recommendations
 The Recommendations window is used as a launching pad to Movie and TV Show recommendations. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
