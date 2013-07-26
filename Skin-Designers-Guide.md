@@ -33,12 +33,6 @@ Each window uses different skin properties in the **texture** properties of the 
 \#Trakt.Calendar.Fanart.1|Fanart Background #1
 \#Trakt.Calendar.Fanart.2|Fanart Background #2
 
-### Friends
-**Property** | **Description**
-:-----------|:------------|
-\#Trakt.Friends.Fanart.1|Fanart Background #1
-\#Trakt.Friends.Fanart.2|Fanart Background #2
-
 ### Movie Recommendations
 **Property** | **Description**
 :-----------|:------------|
@@ -80,6 +74,36 @@ Each window uses different skin properties in the **texture** properties of the 
 :-----------|:------------|
 \#Trakt.WatchListEpisodes.Fanart.1|Fanart Background #1
 \#Trakt.WatchListEpisodes.Fanart.2|Fanart Background #2
+
+### Movie Recently Watched List **(v3.0.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RecentWatchedMovies.Fanart.1|Fanart Background #1
+\#Trakt.RecentWatchedMovies.Fanart.2|Fanart Background #2
+
+### Episode Recently Watched List **(v3.0.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RecentWatchedEpisodes.Fanart.1|Fanart Background #1
+\#Trakt.RecentWatchedEpisodes.Fanart.2|Fanart Background #2
+
+### Movie Recently Added List **(v3.0.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RecentAddedMovies.Fanart.1|Fanart Background #1
+\#Trakt.RecentAddedMovies.Fanart.2|Fanart Background #2
+
+### Episode Recently Added List **(v3.0.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RecentAddedEpisodes.Fanart.1|Fanart Background #1
+\#Trakt.RecentAddedEpisodes.Fanart.2|Fanart Background #2
+
+### Recently Added Shouts **(v3.0.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.RecentShouts.Fanart.1|Fanart Background #1
+\#Trakt.RecentShouts.Fanart.2|Fanart Background #2
 
 ### List Items **(v1.2.0)**
 **Property** | **Description**
@@ -298,7 +322,9 @@ The Trakt plugin is made up of several GUI windows, one for each area of interes
 :-----------|:------------|:-------------|:-------------|
 Main|87258|Trakt.xml|Used as a launch pad to other trakt windows|
 Calendar|87259|Trakt.Calendar.xml|Displays users TV Show Calendar (Premieres & My Shows)|
-Friends|87260|Trakt.Friends.xml|Displays users Friends List and their TV Show\Movie Watch History|
+Friends|87260|Trakt.Friends.xml|This window has been removed in **(v3.0.0)**, use new Network GUI.|
+Network|87283|Trakt.Network.xml|Displays the users Network ie. Friends, Followers, Following etc. You can view a users activity after selecting a user. **(v3.0.0)**|
+User Profile|87400|Trakt.UserProfile.xml|Displays the current users UserProfile, shows user Statistics and Activities **(v3.0.0)**|
 Recommendations|87261|Trakt.Recommendations.xml|Used as a launch pad to movie and tvshow recommendation windows|
 Show Recommendations|87262|Trakt.Recommendations.Shows.xml|Displays users TV Show Recommendations|
 Movie Recommendations|87263|Trakt.Recommendations.Movies.xml|Displays users Movie Recommendations|
@@ -309,6 +335,11 @@ Watch List|87267|Trakt.WatchList.xml|Used as a launch pad to movie, tvshow and e
 Show Watch List|87268|Trakt.WatchList.Shows.xml|Displays users TV Shows in Watch List|
 Episode Watch List|87269|Trakt.WatchList.Episodes.xml|Displays users Episodes in Watch List|
 Movie Watch List|87270|Trakt.WatchList.Movies.xml|Displays users Movies in Watch List|
+Episode Watched List|87285|Trakt.RecentWatched.Episodes.xml|Displays the recently watched episodes for a user. **(v3.0.0)**|
+Movie Watched List|87284|Trakt.RecentWatched.Movies.xml|Displays the recently watched movies for a user. **(v3.0.0)**|
+Episode Added List|87287|Trakt.RecentAdded.Episodes.xml|Displays the recently added episodes for a user. **(v3.0.0)**|
+Movie Added List|87286|Trakt.RecentAdded.Movies.xml|Displays the recently added movies for a user. **(v3.0.0)**|
+Recent Shouts|87288|Trakt.RecentShouts.xml|Displays the recently shouts and reviews for a user. **(v3.0.0)**|
 Lists|87275|Trakt.Lists.xml|Displays users custom lists **(v1.2.0)**|
 List Items|87276|Trakt.List.Items.xml|Displays the contents of a users custom list **(v1.2.0)**|
 Related Movies|87277|Trakt.Related.Movies.xml|Displays related/similar movies of selected movie **(v1.3.0)**|
@@ -397,34 +428,10 @@ Facade|50|Displays contents of calendar entries|
 
 **Note:** Label3 of facade is used to add Day Headers so you can distinguish between episodes and start of day. You may choose a different colour or make the font bold.
 
-## Friends
-The Friends window allows users to browse their list of friends in a facade list control, when they select a friend they can drill down to see the users last 100 Watched Movies / Episodes or friends Personal Watch List.
+## Network **(v3.0.0)**
+The Network window allows users to browse their list of friends, followers, following and friend requests (for protected users) in a facade list control, when they select a user in their network they can drill down to select the users last activities like Recently Added and Watched.
 
-There are 3 different view levels in the Friends window, you can use the following skin properties to control the visibility of controls:
-
-**Property** | **Possible Values** | **Description**
-:-----------|:------------|:------------|
-\#Trakt.View.Level|Friends, WatchedTypes or WatchedHistory|Indicates one of three levels the user is currently navigating|
-\#Trakt.Selected.Type|Episodes or Movies|Indicates if user is in Movies or Episode Watched History, used in conjuction with **#Trakt.View.Level** property|
-
-See this example which demonstrates showing the Selected Episode Thumbnail when in Episode Watched History:
-
-    <control>
-      <type>image</type>
-      <id>1</id>
-      <posX>28</posX>
-      <posY>254</posY>
-      <height>200</height>
-      <width>354</width>
-      <keepaspectratio>yes</keepaspectratio>
-      <zoom>yes</zoom>
-      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>
-      <animation effect="fade" time="250" delay="0">WindowClose</animation>
-      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
-      <visible>string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
-    </control>
-
-### Friend Properties
+### User Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.User.About|I love watching TV!|Description about yourself entered in trakt.tv user control panel|
@@ -435,85 +442,11 @@ See this example which demonstrates showing the Selected Episode Thumbnail when 
 \#Trakt.User.FullName|Damien Haynes|Full name of user if entered online|
 \#Trakt.User.Gender|Male|Gender of user|
 \#Trakt.User.JoinDate|May 21st, 2011|Date signed up to trakt.tv|
-\#Trakt.User.ApprovedDate|June 13th, 2011|Date friend was approved **(v1.0.2)**|
+\#Trakt.User.ApprovedDate|June 13th, 2011|Date friend was approved|
 \#Trakt.User.Location|Sydney|Geographical Location of user|
 \#Trakt.User.Protected|False|Indicates if the user is marked as private|
+\#Trakt.User.Vip|True|Indicates if the user is VIP member. |
 \#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
-
-### Episode Watched History Properties
-**Property** | **Example** | **Description**
-:-----------|:------------|:------------|
-\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
-\#Trakt.Show.Tvdb|121361|TVDB id of show|
-\#Trakt.Show.TvRage|77121|TVRage id of show|
-\#Trakt.Show.Title|Game of Thrones|Title of Series|
-\#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
-\#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
-\#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
-\#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
-\#Trakt.Show.Country|USA|Country of Shows Network|
-\#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
-\#Trakt.Show.Network|HBO|Shows Broadcast Network|
-\#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
-\#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
-\#Trakt.Show.Year|2011|Year that the first episode aired on tv|
-\#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
-\#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
-\#Trakt.Show.InWatchList|true|Indicates if the show is in the users Watch List **(v1.3.3)**|
-\#Trakt.Show.Rating|love|User rating of the movie, love or hate **(v1.3.3)**|
-\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
-\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
-\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
-\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
-\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie **(v1.3.3)**|
-\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
-\#Trakt.Episode.Number|1|Episode Index|
-\#Trakt.Episode.Season|1|Season Index|
-\#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
-\#Trakt.Episode.Title|Winter Is Coming|Title of episode|
-\#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
-\#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
-\#Trakt.Episode.Runtime|60mins|Runtime of episode|
-#Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
-\#Trakt.Episode.InWatchList|true|Indicates if episode is in your watch list **(v1.3.3)**|
-\#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(v1.3.3)**|
-\#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(v1.3.3)**|
-\#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(v1.3.3)**|
-\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(v1.3.3)**|
-\#Trakt.Episode.RatingAdvanced|8|User rating of the episode, 1-10 **(v1.6.0)**|
-\#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
-\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
-\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
-\#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(v1.3.3)**|
-\#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
-
-### Movies Watched History Properties
-**Property** | **Example** | **Description**
-:-----------|:------------|:------------|
-\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
-\#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
-\#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
-\#Trakt.Movie.Released|December 18, 2009|Release date of movie|
-\#Trakt.Movie.Runtime|162mins|Runtime of movie|
-\#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
-\#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
-\#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
-\#Trakt.Movie.Year|2009|Year movie was released|
-\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
-\#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
-\#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
-\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list **(v1.3.3)**|
-\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection **(v1.3.3)**|
-\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list **(v1.3.3)**|
-\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie **(v1.3.3)**|
-\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false **(v1.3.3)**|
-\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
-\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.3.3)**|
-\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.3.3)**|
-\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love **(v1.3.3)**|
-\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie **(v1.3.3)**|
-\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted **(v1.3.3)**|
 
 ### Skin Controls
 The following skin controls are available for the Friends window:
@@ -521,6 +454,9 @@ The following skin controls are available for the Friends window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Facade|50|Displays contents of friends, movie and episode watched history|
+Button|2|Switch between Friends, Followers, Following, Friend Request views|
+Button|3|Search for User on Trakt.|
+Button|4|Refresh your Network.|
 
 ## Recommendations
 The Recommendations window is used as a launching pad to Movie and TV Show recommendations. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
