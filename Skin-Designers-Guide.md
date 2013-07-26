@@ -310,22 +310,22 @@ traktWatchListLibrary.png|Is added to poster if item is in users watch list and 
 **Note**: All images above should be the same size.
 
 ## Rating Icons
-The plugin can also add rating icons to posters which indicates if the user loved or hated a movie (simple ratings) or score out of 10 (advanced ratings **(1.6.0)**) . The table below describes what icons can be added to posters:
+The plugin can also add rating icons to posters which indicates if the user loved or hated a movie (simple ratings) or score out of 10 (advanced ratings **(v1.6.0)**) . The table below describes what icons can be added to posters:
 
 **Filename** | **Description**
 :-----------|:------------|
 traktLove.png|Love icon is added to poster if user rated item as 'love'|
 traktHate.png|Hate icon is added to poster if user rated item as 'hate'|
-traktHeart1.png|Heart-1 icon is added to poster if user rated item as '1/10' **(1.6.0)**|
-traktHeart2.png|Heart-2 icon is added to poster if user rated item as '2/10' **(1.6.0)**|
-traktHeart3.png|Heart-3 icon is added to poster if user rated item as '3/10' **(1.6.0)**|
-traktHeart4.png|Heart-4 icon is added to poster if user rated item as '4/10' **(1.6.0)**|
-traktHeart5.png|Heart-5 icon is added to poster if user rated item as '5/10' **(1.6.0)**|
-traktHeart6.png|Heart-6 icon is added to poster if user rated item as '6/10' **(1.6.0)**|
-traktHeart7.png|Heart-7 icon is added to poster if user rated item as '7/10' **(1.6.0)**|
-traktHeart8.png|Heart-8 icon is added to poster if user rated item as '8/10' **(1.6.0)**|
-traktHeart9.png|Heart-9 icon is added to poster if user rated item as '9/10' **(1.6.0)**|
-traktHeart10.png|Heart-10 icon is added to poster if user rated item as '10/10' **(1.6.0)**|
+traktHeart1.png|Heart-1 icon is added to poster if user rated item as '1/10' **(v1.6.0)**|
+traktHeart2.png|Heart-2 icon is added to poster if user rated item as '2/10' **(v1.6.0)**|
+traktHeart3.png|Heart-3 icon is added to poster if user rated item as '3/10' **(v1.6.0)**|
+traktHeart4.png|Heart-4 icon is added to poster if user rated item as '4/10' **(v1.6.0)**|
+traktHeart5.png|Heart-5 icon is added to poster if user rated item as '5/10' **(v1.6.0)**|
+traktHeart6.png|Heart-6 icon is added to poster if user rated item as '6/10' **(v1.6.0)**|
+traktHeart7.png|Heart-7 icon is added to poster if user rated item as '7/10' **(v1.6.0)**|
+traktHeart8.png|Heart-8 icon is added to poster if user rated item as '8/10' **(v1.6.0)**|
+traktHeart9.png|Heart-9 icon is added to poster if user rated item as '9/10' **(v1.6.0)**|
+traktHeart10.png|Heart-10 icon is added to poster if user rated item as '10/10' **(v1.6.0)**|
 
 **Note**: All images above should be the same size.
 
@@ -1191,7 +1191,7 @@ All trending properties are available for selected facade items as well as index
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
 
 ## Rate Dialog
-The Rate dialog allows users to rate movies,shows and episodes as **love** or **hate** (simple) or **1-10** (Advanced **(1.6.0)**). The user can change preference from the settings control panel on http://trakt.tv website, the plugin will attempt to show the advanced ratings if setting is enabled and skin supports it. The Simple dialog will be fallen back to if skin is not yet supported.
+The Rate dialog allows users to rate movies,shows and episodes as **love** or **hate** (simple) or **1-10** (Advanced **(v1.6.0)**). The user can change preference from the settings control panel on http://trakt.tv website, the plugin will attempt to show the advanced ratings if setting is enabled and skin supports it. The Simple dialog will be fallen back to if skin is not yet supported.
 
 **Simple Rating Dialog**
 [[/Images/RateDialog.jpg]]
@@ -1213,20 +1213,20 @@ Label|3|Dialog Line 2 text|
 Label|4|Dialog Line 3 text|
 Label|5|Dialog Line 4 text|
 Label|10|Simple vote description e.g. Totally Ninja!|
-Label|11|Advanced vote description e.g. Good 7/10 **(1.6.0)**|
-Button|99|Unrate button **(1.6.0)**|
+Label|11|Advanced vote description e.g. Good 7/10 **(v1.6.0)**|
+Button|99|Unrate button **(v1.6.0)**|
 Button|100|Love button|
 Button|101|Hate button|
-CheckMark|1001|1-Heart button **(1.6.0)**|
-CheckMark|1002|2-Heart button **(1.6.0)**|
-CheckMark|1003|3-Heart button **(1.6.0)**|
-CheckMark|1004|4-Heart button **(1.6.0)**|
-CheckMark|1005|5-Heart button **(1.6.0)**|
-CheckMark|1006|6-Heart button **(1.6.0)**|
-CheckMark|1007|7-Heart button **(1.6.0)**|
-CheckMark|1008|8-Heart button **(1.6.0)**|
-CheckMark|1009|9-Heart button **(1.6.0)**|
-CheckMark|1010|10-Heart button **(1.6.0)**|
+CheckMark|1001|1-Heart button **(v1.6.0)**|
+CheckMark|1002|2-Heart button **(v1.6.0)**|
+CheckMark|1003|3-Heart button **(v1.6.0)**|
+CheckMark|1004|4-Heart button **(v1.6.0)**|
+CheckMark|1005|5-Heart button **(v1.6.0)**|
+CheckMark|1006|6-Heart button **(v1.6.0)**|
+CheckMark|1007|7-Heart button **(v1.6.0)**|
+CheckMark|1008|8-Heart button **(v1.6.0)**|
+CheckMark|1009|9-Heart button **(v1.6.0)**|
+CheckMark|1010|10-Heart button **(v1.6.0)**|
 
 **Note**: Controls with ID 3 - 5 are currently unused. Skinners should be careful with control navigation e.g onup, the plugin will conditionally hide/show the needed controls. The Unrate button is common between both dialog types and would typically be hidden by skinner.
 
