@@ -887,11 +887,57 @@ Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmst
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of episodes in users watch list|
 
+## Recently Watched Movies **(v3.0.0)**
+The Recently Watched Movies window is used to display a users recently watched movies, it can display up to 100 movies. This is accessible from the Network and UserProfile GUI.
+
+### Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.RecentWatched.CurrentUser|Damien|Current User that list belongs to.|
+
+### Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
+\#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
+\#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
+\#Trakt.Movie.Released|December 18, 2009|Release date of movie|
+\#Trakt.Movie.Runtime|162mins|Runtime of movie|
+\#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
+\#Trakt.Movie.Title|Avatar|Title of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
+\#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
+\#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
+\#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
+\#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10|
+\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted|
+\#Trakt.Movie.WatchedDate|January 10, 2011|Date user watched movie|
+
+### Skin Controls
+The following skin controls are available for the this window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Recently Watched Movies list|
+
 ## Recently Watched Episodes **(v3.0.0)**
 The Recently Watched Episodes window is used to display a users recently watched episodes, it can display up to 100 episodes. This is accessible from the Network and UserProfile GUI.
 
 ### Skin Properties
 **Property** | **Example** | **Description**
+:-----------|:------------|:------------|
 \#Trakt.RecentWatched.CurrentUser|Damien|Current User that list belongs to.|
 
 **Property** | **Example** | **Description**
