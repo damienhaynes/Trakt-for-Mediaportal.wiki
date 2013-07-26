@@ -890,12 +890,12 @@ Facade|50|Displays the list of episodes in users watch list|
 ## Recently Watched Movies **(v3.0.0)**
 The Recently Watched Movies window is used to display a users recently watched movies, it can display up to 100 movies. This is accessible from the Network and UserProfile GUI.
 
-### Skin Properties
+### Static Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.RecentWatched.CurrentUser|Damien|Current User that list belongs to.|
 
-### Skin Properties
+### Movie Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
@@ -932,14 +932,60 @@ The following skin controls are available for the this window:
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Facade|50|Recently Watched Movies list|
 
+## Recently Added Movies **(v3.0.0)**
+The Recently Added Movies window is used to display a users recently added movies, it can display up to 100 movies. This is accessible from the Network and UserProfile GUI.
+
+### Static Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.RecentAdded.CurrentUser|Damien|Current User that list belongs to.|
+
+### Movie Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
+\#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
+\#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
+\#Trakt.Movie.Released|December 18, 2009|Release date of movie|
+\#Trakt.Movie.Runtime|162mins|Runtime of movie|
+\#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
+\#Trakt.Movie.Title|Avatar|Title of movie|
+\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
+\#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
+\#Trakt.Movie.Year|2009|Year movie was released|
+\#Trakt.Movie.Genres|Adventure, Action|List of genres for movie**(v1.3.3)**|
+\#Trakt.Movie.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Posters\1-300.jpg|Filename of local movie poster|
+\#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
+\#Trakt.Movie.InWatchList|true|Indicates if movie is in your watch list, typically this is always true unless viewing a friends watch list|
+\#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
+\#Trakt.Movie.Plays|0|Indicates the number of times the movie has been watched, typically this is Zero unless viewing friends watch list|
+\#Trakt.Movie.Watched|false|Indicates if you have already seen this movie|
+\#Trakt.Movie.Rating|love|User rating of the movie, love, hate or false|
+\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10|
+\#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted|
+\#Trakt.Movie.AddedDate|January 10, 2011|Date user added movie to their collection.|
+
+### Skin Controls
+The following skin controls are available for the this window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Recently Added Movies list|
+
 ## Recently Watched Episodes **(v3.0.0)**
 The Recently Watched Episodes window is used to display a users recently watched episodes, it can display up to 100 episodes. This is accessible from the Network and UserProfile GUI.
 
-### Skin Properties
+### Static Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.RecentWatched.CurrentUser|Damien|Current User that list belongs to.|
 
+### Episode Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Show.Imdb|tt0944947|IMDB id of show|
@@ -982,6 +1028,58 @@ The following skin controls are available for the this window:
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
 Facade|50|Recently Watched Episodes list|
+
+## Recently Added Episodes **(v3.0.0)**
+The Recently Added Episodes window is used to display a users recently added episodes, it can display up to 100 episodes. This is accessible from the Network and UserProfile GUI.
+
+### Static Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.RecentAdded.CurrentUser|Damien|Current User that list belongs to.|
+
+### Episode Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Show.Imdb|tt0944947|IMDB id of show|
+\#Trakt.Show.Tvdb|121361|TVDB id of show|
+\#Trakt.Show.TvRage|77121|TVRage id of show|
+\#Trakt.Show.Title|Game of Thrones|Title of Series|
+\#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
+\#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
+\#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
+\#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
+\#Trakt.Show.Country|USA|Country of Shows Network|
+\#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
+\#Trakt.Show.Network|HBO|Shows Broadcast Network|
+\#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
+\#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
+\#Trakt.Show.Year|2011|Year that the first episode aired on tv|
+\#Trakt.Show.Genres|Adventure, Action|List of genres for show|
+\#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+\#Trakt.Show.Rating|love|User rating of the movie, love or hate|
+\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10|
+\#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate|
+\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love|
+\#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved movie|
+\#Trakt.Show.Ratings.Votes|545|Number of people whom have voted|
+\#Trakt.Episode.Number|1|Episode Index|
+\#Trakt.Episode.Season|1|Season Index|
+\#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
+\#Trakt.Episode.Title|Winter Is Coming|Title of episode|
+\#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
+\#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
+\#Trakt.Episode.Runtime|60mins|Runtime of episode|
+#Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
+\#Trakt.Episode.AddedDate|January 10, 2011|Date user added episode to their collection.|
+
+### Skin Controls
+The following skin controls are available for the this window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Recently Added Episodes list|
 
 ## Lists **(v1.2.0)**
 The Lists window is used as a launching pad to a users Custom Lists collection. The plugin will populate a list facade with each item representing a users list. Skins can even use the unique id (**slug** property) to display a picture by allowing their users to drop an image in a specific folder (similar to movingpictures categories).
