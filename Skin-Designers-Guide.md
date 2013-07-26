@@ -449,7 +449,7 @@ The Network window allows users to browse their list of friends, followers, foll
 \#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
 
 ### Skin Controls
-The following skin controls are available for the Friends window:
+The following skin controls are available for the Network window:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
@@ -532,7 +532,7 @@ The UserProfile window allows a user to view their own Statistics such as 'No. o
 \#Trakt.Statistics.Movies.WatchedUnique|545|Number of unique movie you have watched|
 
 ### Skin Controls
-The following skin controls are available for the Friends window:
+The following skin controls are available for the User Profile window:
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
