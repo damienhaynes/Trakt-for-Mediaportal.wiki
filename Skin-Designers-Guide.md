@@ -472,7 +472,7 @@ The Calendar window allows you to Page through week-by-week (currently only forw
 \#Trakt.Calendar.Selected.Date|Sunday, 12 June 2011|The Long AirDate of the selected episode on calendar **(v1.1.1)**|
 \#selecteditem|2|The selected episode index in calendar, overrides the default MediaPortal skin property. This can be used together with #itemcount e.g. (#selectedindex / #itemcount) **(v1.1.1)**|
 
-### Episode/Show Properties
+### Episode and Show Properties
 See the **Common Properties** section on available Show and Episode properties.
 
 ### Skin Controls
@@ -575,7 +575,7 @@ The Recommendations window is used as a launching pad to Movie and TV Show recom
 
 Skinners could also integrate these into other plugin skins e.g. MovingPictures, TVSeries, My Films, My Videos Hidden Menu.
 
-### Skin Properties (**v1.9.0**)
+### Skin Properties **(v1.9.0)**
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Recommendations.Genre|Animation|Genre filter used in Recommendation lookup|
@@ -596,11 +596,11 @@ The following skin controls are available for the Movie Recommendations window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
-Button|3|Genre button, filters movies by genre (**1.9.0**)|
-CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
-CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
-Button|6|Start Year button, filters movies by year (**1.9.0**)|
-Button|7|End Year button, filters movies by year (**1.9.0**)|
+Button|3|Genre button, filters movies by genre **(v1.9.0)**|
+CheckButton|4|Toggle Button, filters collected movies **(v1.9.0)**|
+CheckButton|5|Toggle Button, filters watchlist movies **(v1.9.0)**|
+Button|6|Start Year button, filters movies by year **(v1.9.0)**|
+Button|7|End Year button, filters movies by year **(v1.9.0)**|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of movie recommendations|
 
@@ -616,11 +616,11 @@ The following skin controls are available for the Show Recommendations window:
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
 Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
-Button|3|Genre button, filters movies by genre (**1.9.0**)|
-CheckButton|4|Toggle Button, filters collected movies (**1.9.0**)|
-CheckButton|5|Toggle Button, filters watchlist movies (**1.9.0**)|
-Button|6|Start Year button, filters movies by year (**1.9.0**)|
-Button|7|End Year button, filters movies by year (**1.9.0**)|
+Button|3|Genre button, filters movies by genre **(v1.9.0)**|
+CheckButton|4|Toggle Button, filters collected movies **(v1.9.0)**|
+CheckButton|5|Toggle Button, filters watchlist movies **(v1.9.0)**|
+Button|6|Start Year button, filters movies by year **(v1.9.0)**|
+Button|7|End Year button, filters movies by year **(v1.9.0)**|
 Sort Button|8|Sort button, controls sorting of contents in list **(v2.0.0)**|
 Facade|50|Displays the list of show recommendations|
 
