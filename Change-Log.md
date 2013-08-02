@@ -4,7 +4,7 @@
    + Ability to not only view your Friends but also your Followers, people you Follow and Friend Requests.
    + New Activity items to choose from when a person is selected in the Network GUI such as Most Recently Added Movies and Episodes and Most Recent Shouts.
    + Improved skin-ability of Network vs Friend window, removed handling of watched items such they are loaded in a separate window giving more control over the skin design.
-* Display numbers in 'Ranked' lists, useful for Top 10 lists etc. It also ensure that setting is persisted when editing a ranked list with-in MediaPortal.
+* Display numbers in 'Ranked' lists, useful for Top 10 lists etc. It also ensures that setting is persisted when editing a ranked list with-in MediaPortal.
 * Added 'Show Season Information' to Dashboard Activity Context Menu when a TV Show or Episode is selected.
 * Added a new 'Profile' window to view your User Profile
   + View Statistics such as the total number of watched episodes or movies, Total number of collected episodes or movies etc.
