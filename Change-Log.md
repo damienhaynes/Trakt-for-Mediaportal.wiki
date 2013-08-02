@@ -13,6 +13,7 @@
 * Clear Dashboard properties on plugin initialize so they are not displayed unless published, this would be rare occasion such as 1st time use of plugin or switch of skin with different number of items on display.
 * Added an Advanced Setting that allows you to disable Library Sync, when disabled only Scrobble events will occur. This may be useful for people that like to manually manage their collection online.
 * Fixed Shouts for Season Episodes window, it was displaying 'TV Show' instead 'Episode' shouts.
+* Updated DefaultWide and Default skins with full support of new changes. Removed support for Default skins in MediaPortal 1.2 and below.
 * Updated Translations from Transifex.
 
 ### Skin Changes
