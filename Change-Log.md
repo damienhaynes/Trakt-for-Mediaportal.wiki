@@ -1,3 +1,32 @@
+## v3.0.0 (TBA)
+*  Respect 'My Videos' watched percentage for scrobbles instead of the previous hard-coded 90%.
+*  Replaced the 'Friends' window with a new window called 'Network'
+   + Ability to not only view your Friends but also your Followers, people you Follow and Friend Requests.
+   + New Activity items to choose from when a person is selected in the Network GUI such as Most Recently Added Movies and Episodes and Most Recent Shouts.
+   + Improved skin-ability of Network vs Friend window, removed handling of watched items such they are loaded in a separate window giving more control over the skin design.
+* Display numbers in 'Ranked' lists, useful for Top 10 lists etc. It also ensure that setting is persisted when editing a ranked list with-in MediaPortal.
+* Added 'Show Season Information' to Dashboard Activity Context Menu when a TV Show or Episode is selected.
+* Added a new 'Profile' window to view your User Profile
+  + View Statistics such as the total number of watched episodes or movies, Total number of collected episodes or movies etc.
+  + View your own activities such as Most Recently Watched Movies, Most Recently Added Episodes etc.
+* Moved the Dashboard cache out of MediaPortal.xml as they are not settings, this also keeps the size of that file down.
+* Clear Dashboard properties on plugin initialize so they are not displayed unless published, this would be rare occasion such as 1st time use of plugin or switch of skin with different number of items on display.
+* Added an Advanced Setting that allows you to disable Library Sync, when disabled only Scrobble events will occur. This may be useful for people that like to manually manage their collection online.
+* Fixed Shouts for Season Episodes window, it was displaying 'TV Show' instead 'Episode' shouts.
+* Updated Translations from Transifex.
+
+### Skin Changes
+* Added new Network GUI.
+* Added new UserProfile GUI.
+* Added new Recently Added Episodes GUI.
+* Added new Recently Added Movies GUI.
+* Added new Recently Watched Episodes GUI.
+* Added new Recently Watched Movies GUI.
+* Added new Most Recent Shouts GUI.
+* Added new default image for Posters.
+
+See [[Skin Designers Guide]] for more information. Search for **(v3.0.0)** to find latest changes.
+
 ## v2.9.0 (2013-04-21)
 * Added filtering support to Trending GUI, user can filter watched, watchlisted, collected and rated. Default skins updated, however filters can also be accessed from the context menu.
 * Fixed shouts not working from My Films context menu.
@@ -13,8 +42,6 @@
 * Added filtering togglebuttons to Trending Shows and Movies.
 * Replaced togglebuttons with checkbuttons in General and Plugin settings.
 * Replaced togglebuttons with checkmarks in the 10-Heart Rate dialog.
-
-See [[Skin Designers Guide]] for more information. Search for **(v2.9.0)** to find latest changes.
 
 **Note**: There are breaking changes for skins, ensure that your skin is compatible before upgrading.
 
