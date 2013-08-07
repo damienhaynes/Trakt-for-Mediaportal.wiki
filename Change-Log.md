@@ -1,4 +1,4 @@
-## v3.0.0 (TBA)
+## v3.0.0 (2013-08-07)
 *  Respect 'My Videos' watched percentage for scrobbles instead of the previous hard-coded 90%.
 *  Replaced the 'Friends' window with a new window called 'Network'
    + Ability to not only view your Friends but also your Followers, people you Follow and Friend Requests.
@@ -14,6 +14,8 @@
 * Added an Advanced Setting that allows you to disable Library Sync, when disabled only Scrobble events will occur. This may be useful for people that like to manually manage their collection online.
 * Fixed Shouts for Season Episodes window, it was displaying 'TV Show' instead 'Episode' shouts.
 * Updated DefaultWide and Default skins with full support of new changes. Removed support for Default skins in MediaPortal 1.2 and below.
+* Some improvements added to prevent duplicates in the activity dashboard.
+* Re-ordered menu items in the External plugin context menu. Shouts are now first followed by Rate.
 * Updated Translations from Transifex.
 
 ### Skin Changes
