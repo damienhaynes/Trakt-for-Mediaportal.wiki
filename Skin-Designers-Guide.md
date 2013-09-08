@@ -1109,6 +1109,127 @@ The following skin controls are available for the this window:
 Facade|50|Displays list of the most recently added shouts for a user.|
 CheckButton|2|Toggle to Hide Spoilers in shouts|
 
+## Search **(v3.1.0)**
+The Search window allows the user to enter a Search Term and perform a search on Movies, Shows, Episodes, People and Users. When the search results come back the user gets a breakdown by search type with how many results found, the user can then click on each one to load their corresponding results.
+
+### Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|star trek|The search term entered in by the user.|.
+
+### Skin Controls
+The following skin controls are available for the Lists window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Facade|50|Displays the break down of search results by search type.|
+Button|2|Click on this button to display the Virtual Keyboard, used to enter a Search Term.|
+CheckButton|3|Select to search movies.|
+CheckButton|4|Select to search tv shows.|
+CheckButton|5|Select to search episodes.|
+CheckButton|6|Select to search people.|
+CheckButton|7|Select to search users.|
+
+## Search Movie Results **(v3.1.0)**
+The movie search results window displays up to 30 search results from Search Term entered from the main Search GUI. This window also has support for loading parameters, skins can use the hyperlinkParameter to pass a string to this window and it will perform a search.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|star trek|Search Term used to perform search|
+
+### Movie Properties
+See the **Common Properties** section on available Movie properties.
+
+### Skin Controls
+The following skin controls are available for the Search Movie Results window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the list of search results|
+
+## Search TV Show Results **(v3.1.0)**
+The tv show search results window displays up to 30 search results from Search Term entered from the main Search GUI. This window also has support for loading parameters, skins can use the hyperlinkParameter to pass a string to this window and it will perform a search.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|star trek|Search Term used to perform search|
+
+### Show Properties
+See the **Common Properties** section on available Show properties.
+
+### Skin Controls
+The following skin controls are available for the Search Show Results window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the list of search results|
+
+## Search Episode Results **(v3.1.0)**
+The episode search results window displays up to 30 search results from Search Term entered from the main Search GUI. This window also has support for loading parameters, skins can use the hyperlinkParameter to pass a string to this window and it will perform a search.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|star trek|Search Term used to perform search|
+
+### Show Properties
+See the **Common Properties** section on available Show properties.
+
+### Episode Properties
+See the **Common Properties** section on available Episode properties.
+
+### Skin Controls
+The following skin controls are available for the Search Episode Results window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the list of search results|
+
+## Search People Results **(v3.1.0)**
+The people search results window displays up to 30 search results from Search Term entered from the main Search GUI. This window also has support for loading parameters, skins can use the hyperlinkParameter to pass a string to this window and it will perform a search.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|patrick stewart|Search Term used to perform search|
+
+### People Properties
+See the **Common Properties** section on available People properties.
+
+### Skin Controls
+The following skin controls are available for the Search People Results window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the list of search results|
+
+## Search User Results **(v3.1.0)**
+The user search results window displays up to 30 search results from Search Term entered from the main Search GUI. This window also has support for loading parameters, skins can use the hyperlinkParameter to pass a string to this window and it will perform a search.
+
+The Network GUI also uses this window to find new users to follow.
+
+### Static Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Search.SearchTerm|damien|Search Term used to perform search|
+
+### User Properties
+See the **Common Properties** section on available User properties.
+
+### Skin Controls
+The following skin controls are available for the Search User Results window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Facade|50|Displays the list of search results|
+
 # Dashboard (v1.8.0)
 The dashboard can show user activity (friends and community), trending shows and movies and user statistics. The dashboard can display information in facade objects, skin properties or both. The Dashboard can be displayed anywhere in MediaPortal such as the BasicHome screen or Trakt screen. A Typical use case would be to show just the trending movies when you hover over a movie plugin on the BasicHome screen.
 
