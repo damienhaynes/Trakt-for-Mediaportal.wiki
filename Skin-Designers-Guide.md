@@ -2,7 +2,7 @@ The purpose of this document is to help you understand how Trakt interacts with 
 
 It's recommended that you use the **DefaultWide (16:9)** or **Default (4:3)** skin as a base which is installed with the release. It is written by the same people that write the plug-in, so if you are having trouble getting something to work right, refer to this skin.  
 
-If you want to see whats **NEW** in a particular version, search for the version throughout this page e.g. To see what has changed in v1.0.5, perform a search on term **1.0.5**.
+If you want to see whats **NEW** in a particular version, search for the version throughout this page e.g. To see what has changed in v3.1.0, perform a search on term **3.1.0**.
 
 # Translations
 You can make use any of the plugins string translations to create button menus, headings, labels etc. Syntax for translations are just simple skin properties in the form #Trakt.Translation._$(string)_.Label e.g.
@@ -122,6 +122,24 @@ Each window uses different skin properties in the **texture** properties of the 
 :-----------|:------------|
 \#Trakt.RelatedShows.Fanart.1|Fanart Background #1
 \#Trakt.RelatedShows.Fanart.2|Fanart Background #2
+
+### Movie Search Results **(v3.1.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.SearchMovies.Fanart.1|Fanart Background #1
+\#Trakt.SearchMovies.Fanart.2|Fanart Background #2
+
+### Show Search Results **(v3.1.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.SearchShows.Fanart.1|Fanart Background #1
+\#Trakt.SearchShows.Fanart.2|Fanart Background #2
+
+### Episode Search Results **(v3.1.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.SearchEpisodes.Fanart.1|Fanart Background #1
+\#Trakt.SearchEpisodes.Fanart.2|Fanart Background #2
 
 Here is an example of Fanart support for Trending Movies:
 
@@ -400,7 +418,7 @@ See the DefaultWide skin settings file for comments explaining each part of the 
 		<!-- If you dont expect the user to scroll then set to the viewable amount -->
 		<facademaxitems>50</facademaxitems>
 		<!-- Number of properties to push to skin for Activity Stream -->
-		<!-- Use this to set skin properties independant of the facade or selected item -->
+		<!-- Use this to set skin properties independent of the facade or selected item -->
 		<!-- if not using properties, then set to 0 -->
 		<propertiesmaxitems>0</propertiesmaxitems>
 	</activities>
@@ -455,6 +473,12 @@ General Settings|87274|Trakt.Settings.General.xml|Configure general plugin setti
 Shouts|87280|Trakt.Shouts.xml|Displays Movie, Show and Episode shouts for a selected item **(v1.0.4)**|
 Show Seasons|87281|Trakt.Show.Seasons.xml|Displays a list of seasons for a TV Show **(v2.2.0)**|
 Season Episodes|87282|Trakt.Season.Episodes.xml|Displays a list of episodes for a TV Show Season **(v2.2.0)**|
+Search|874001|Trakt.Search.xml|Displays the main Search GUI **(v3.1.0)**|
+Search Movie Results|874004|Trakt.Search.Movies.xml|Display search results for movies **(v3.1.0)**|
+Search Show Results|874003|Trakt.Search.Shows.xml|Display search results for shows **(v3.1.0)**|
+Search Episode Results|874002|Trakt.Search.Episodes.xml|Display search results for episodes **(v3.1.0)**|
+Search People Results|874005|Trakt.Search.People.xml|Display search results for people **(v3.1.0)**|
+Search User Results|874006|Trakt.Search.Users.xml|Display search results for users **(v3.1.0)**|
      
 ## Main
 The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
