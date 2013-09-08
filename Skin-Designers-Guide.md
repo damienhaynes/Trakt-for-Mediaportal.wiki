@@ -285,6 +285,20 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.User.Vip|True|Indicates if the user is VIP member. |
 \#Trakt.User.Url|http://trakt.tv/user/ltfearme|Url to users page on trakt.tv|
 
+## People Properties
+The following skin properties can be used throughout the trakt plugin windows which contain People:
+
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Person.Name|Patrick Stewart|Name of the person selected|
+\#Trakt.Person.HeadshotUrl|http://vicmackey.trakt.tv/images/people/837.jpg|Url of the person's Headshot.|
+\#Trakt.Person.HeadshotFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\People\234.jpg|Local filename of stored headshot|
+\#Trakt.Person.Url|http://trakt.tv/person/patrick-stewart|Url to trakt.tv person|
+\#Trakt.Person.Biography|Patrick Stewart is best known for his role as Captain Picard ...|Biography of the person|
+\#Trakt.Person.Birthday|1955-01-01|Birth date of person.|
+\#Trakt.Person.Birthplace|London, England|Birth place of person|
+\#Trakt.Person.TmdbId|234|The ID of the person on themoviedb.org|
+
 # Artwork
 This section describes the different media that the plugin will load in each trakt window.
 
@@ -1506,6 +1520,29 @@ Button|97262|Related Movies/Shows|
       <visible>plugin.isenabled(Trakt)</visible>
     </control>
 
+# Search By **(v3.1.0)**
+You can create a button in MovingPictures details view or TVSeries so users can view biography / headshots of people related to the selected movie, show or episode.
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|97263|Search By Actors, Directors, Writers and GuestStars|
+
+**Example**
+
+    <control>
+      <description>SearchBy</description>
+      <type>button</type>
+      <id>97263</id>
+      <label>#Trakt.Translation.SearchBy.Label...</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>20</posX>
+      <posY>672</posY>
+      <visible>plugin.isenabled(Trakt)</visible>
+    </control>
+
 ## MPEI Settings **(v1.3.1)**
 You can create a button in the Trakt Settings window which launches the trakt MPEI (extensions) settings, this is used for advanced plugin settings and requires the **Extensions** plugin to be installed.
 
@@ -1523,7 +1560,7 @@ You can create a button in the Trakt Settings window which launches the trakt MP
     </control>
 
 ## Trakt Context Menu **(v1.8.0)**
-You can create a button in any external plugin window e.g. MyVideos VideoInfo, MovingPictures details view or TVSeries Series/Episode view which will display a context menu for the selected item. The menu shows all relevant actions you can do e.g. Rate Item, View Shouts, View Related Items, Add To Watchlist, Add To Custom List. This is very useful to skinners with limited space and can't afford to add a button for each action.
+You can create a button in any external plugin window e.g. MyVideos VideoInfo, MovingPictures details view or TVSeries Series/Episode view which will display a context menu for the selected item. The menu shows all relevant actions you can do e.g. Rate Item, View Shouts, View Related Items, Add To Watchlist, Add To Custom List and Search By for related people. This is very useful to skinners with limited space and can't afford to add a button for each action.
 
 **Control Type** | **Control ID** | **Description**
 :-----------|:------------|:------------|
