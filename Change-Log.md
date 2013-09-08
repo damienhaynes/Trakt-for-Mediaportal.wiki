@@ -16,6 +16,7 @@
 * Added new Search Results window for Episodes.
 * Added new Search Results window for People.
 * Added new Search Results window for Users.
+* Added new SearchBy button for External Plugins.
 
 See [[Skin Designers Guide]] for more information. Search for **(v3.1.0)** to find latest changes.
 
