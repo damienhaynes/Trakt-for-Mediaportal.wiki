@@ -1,3 +1,24 @@
+## v3.1.0 (TBA)
+* Fixed 'LibrarySync' setting not being respected in MovingPictures if a new movie was inserted whilst MediaPortal was running.
+* Fixed movies with no 'Titles' being added to lists. This is a bug in the API.
+* Fixed re-send of user ratings to trakt server when we don't get back a valid response of existing ratings. We presumed that no ratings were on server hence they were re-sent.
+* Added a new Search GUI, allows the user to search for Movies, TV Shows, Episodes, People (Actors, Directors, Writers etc) and Users.
+* Added a new 'Search By' item to the Trakt External Plugin menu, you can search for related people on selected item e.g. In MP-TVSeries Episode view, you can search for a guest star.
+* Added a new 'Search By' button which can be used by MP-TVSeries or MovingPictures. Would typically only be used by skins that don't use the Menu button.
+* Exposed a few more 'LibrarySync' settings to the configuration dialog.
+* Updated Default and DefaultWide skins for Search GUI support.
+* Updated Translations from Transifex.
+
+### Skin Changes
+* Added new Search GUI.
+* Added new Search Results window for Movies.
+* Added new Search Results window for TV Shows.
+* Added new Search Results window for Episodes.
+* Added new Search Results window for People.
+* Added new Search Results window for Users.
+
+See [[Skin Designers Guide]] for more information. Search for **(v3.1.0)** to find latest changes.
+
 ## v3.0.0 (2013-08-07)
 *  Respect 'My Videos' watched percentage for scrobbles instead of the previous hard-coded 90%.
 *  Replaced the 'Friends' window with a new window called 'Network'
@@ -27,8 +48,6 @@
 * Added new Recently Watched Movies GUI.
 * Added new Most Recent Shouts GUI.
 * Added new default image for Posters.
-
-See [[Skin Designers Guide]] for more information. Search for **(v3.0.0)** to find latest changes.
 
 ## v2.9.0 (2013-04-21)
 * Added filtering support to Trending GUI, user can filter watched, watchlisted, collected and rated. Default skins updated, however filters can also be accessed from the context menu.
