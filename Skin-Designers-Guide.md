@@ -436,15 +436,27 @@ See the DefaultWide skin settings file for comments explaining each part of the 
 		<!-- if not using properties, then set to 0 -->
 		<propertiesmaxitems>0</propertiesmaxitems>
 	</activities>
+        <!-- if you want unique properties for each window then create multiple trending sections (v3.1.0) -->
 	<trending>
 		<facadetype>Filmstrip</facadetype>
 		<facademaxitems>7</facademaxitems>
 		<propertiesmaxitems>0</propertiesmaxitems>
 		<shows>
-			<windows>87258</windows>
+ 			<windows>87258</windows>
 		</shows>
 		<movies>
 			<windows>87258</windows>
+		</movies>
+	</trending>
+        <trending>
+		<facadetype>List</facadetype>
+		<facademaxitems>5</facademaxitems>
+		<propertiesmaxitems>5</propertiesmaxitems>
+		<shows>
+ 			<windows>35</windows>
+		</shows>
+		<movies>
+			<windows>35</windows>
 		</movies>
 	</trending>
 	<!-- User Statistics e.g. No of Episodes collected/watched -->
