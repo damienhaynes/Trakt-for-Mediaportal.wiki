@@ -1,10 +1,10 @@
-## v3.1.0 (TBA)
-* Fixed 'LibrarySync' setting not being respected in MovingPictures if a new movie was inserted whilst MediaPortal was running.
-* Fixed movies with no 'Titles' being added to lists. This is a bug in the API.
-* Fixed re-send of user ratings to trakt server when we don't get back a valid response of existing ratings. We presumed that no ratings were on server hence they were re-sent.
+## v3.1.0 (2013-09-28)
 * Added a new Search GUI, allows the user to search for Movies, TV Shows, Episodes, People (Actors, Directors, Writers etc) and Users.
 * Added a new 'Search By' item to the Trakt External Plugin menu, you can search for related people on selected item e.g. In MP-TVSeries Episode view, you can search for a guest star.
 * Added a new 'Search By' button which can be used by MP-TVSeries or MovingPictures. Would typically only be used by skins that don't use the Menu button.
+* Fixed 'LibrarySync' setting not being respected in MovingPictures if a new movie was inserted whilst MediaPortal was running.
+* Fixed movies with no 'Titles' being added to lists. This is a bug in the API.
+* Fixed re-send of user ratings to trakt server when we don't get back a valid response of existing ratings. We presumed that no ratings were on server hence they were re-sent.
 * Exposed a few more 'LibrarySync' settings to the configuration dialog.
 * Updated Default and DefaultWide skins for Search GUI support.
 * Updated Translations from Transifex.
