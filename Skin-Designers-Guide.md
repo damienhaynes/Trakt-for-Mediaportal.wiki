@@ -250,6 +250,8 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
 \#Trakt.Episode.FirstAiredLocalizedDayOfWeek|Monday|Air Day of episode in local time-zone (only available in MyShows calendar) **(2.8.0)**|
 \#Trakt.Episode.Title|Winter Is Coming|Title of episode|
+\#Trakt.Episode.IMDbID|tt1534534|IMDb ID of the episode **(v3.1.1)**|
+\#Trakt.Episode.TVDbID|99968|TVDb ID of the episode **(v3.1.1)**|
 \#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
 \#Trakt.Episode.Runtime|60mins|Runtime of episode|
@@ -1225,7 +1227,11 @@ The people search results window displays up to 30 search results from Search Te
 \#Trakt.Search.SearchTerm|patrick stewart|Search Term used to perform search|
 
 ### People Properties
-See the **Common Properties** section on available People properties.
+See the **Common Properties** section on available People properties plus any additional ones below.
+
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.People.Fanart|C:\ProgramData\Team MediaPortal\MediaPortal\Thumbs\Trakt\Movies\21324.jpg|Fanart to display, this only applicable when performing a search for multiple people from an external plugin e.g. Searching for all actors on a selected movie. **(v3.1.1)**|
 
 ### Skin Controls
 The following skin controls are available for the Search People Results window:
