@@ -243,8 +243,8 @@ The following skin properties can be used throughout the trakt plugin windows wh
 ## Episode Properties
 The following skin properties can be used throughout the trakt plugin windows which contain Episodes:
 
-**Filename** | **Description**
-:-----------|:------------|
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
 \#Trakt.Episode.Number|1|Episode Index|
 \#Trakt.Episode.Season|1|Season Index|
 \#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
