@@ -1,3 +1,17 @@
+## v3.1.2 (TBA)
+* Added ability to load anyone's UserProfile as long as they're not protected or they're your friends.
+* Added ability to 'Follow' a user from the Activity dashboard if you're viewing 'Community' activities.
+* Fixed a few skin issues in the Default skins for SearchPeople and SearchUsers.
+* Fixed 'Network' not loading the Network GUI from the External Context Menu for Movies (only when invoked from the API).
+* Remap unsupported characters in Facade list items, previously only the skin properties were remapped.
+* Updated translations from Transifex.
+
+### Skin Changes
+* Added new skin property for current user in UserProfile GUI.
+* Added new PinIcon for UserProfile in the Network GUI.
+
+See [[Skin Designers Guide]] for more information. Search for **(v3.1.2)** to find latest changes.
+
 ## v3.1.1 (2013-10-06)
 * Added ability to apply filters on the Trending Dashboard. There is a new advanced setting to enable/disable this behaviour.
 * Added ability to 'Search All' people for a selected movie, show or episode in external plugins, instead of selecting one person at a time it will do a look-up for all users in one click.
@@ -12,8 +26,6 @@
 ### Skin Changes
 * Added new skin property for fanart in the Search People window
 * Added new IMDb ID and TVDb ID skin properties for selected episodes.
-
-See [[Skin Designers Guide]] for more information. Search for **(v3.1.1)** to find latest changes.
 
 ## v3.1.0 (2013-09-28)
 * Added a new Search GUI, allows the user to search for Movies, TV Shows, Episodes, People (Actors, Directors, Writers etc) and Users.
