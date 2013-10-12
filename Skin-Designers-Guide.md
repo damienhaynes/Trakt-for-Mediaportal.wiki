@@ -545,6 +545,17 @@ The Network window allows users to browse their list of friends, followers, foll
 ### User Properties
 See the **Common Properties** section on available User properties.
 
+### Facade PinIcons
+The network facade displays images that represent each activity when a user is selected, these are added to the **PinIcon** property.
+
+**Filename** | **Description**
+:-----------|:------------|
+traktUserProfile.png|UserProfile **(v3.1.2)**|
+traktActivityCollected.png|Collection Activities|
+traktActivityShout.png|Shout Activities|
+traktActivityWatched.png|Watched Activities|
+traktActivityWatchlist.png|Watchlist Activities|
+
 ### Skin Controls
 The following skin controls are available for the Network window:
 
@@ -617,6 +628,16 @@ See the **Common Properties** section on available User properties.
 \#Trakt.Statistics.Movies.WatchedTrakt|754|Number of movie you have watched on trakt|
 \#Trakt.Statistics.Movies.WatchedTraktUnique|566|Number of unique movie you have watched on trakt|
 \#Trakt.Statistics.Movies.WatchedUnique|545|Number of unique movie you have watched|
+
+### Facade PinIcons
+The UserProfile facade displays images that represent each activity, these are added to the **PinIcon** property.
+
+**Filename** | **Description**
+:-----------|:------------|
+traktActivityCollected.png|Collection Activities|
+traktActivityShout.png|Shout Activities|
+traktActivityWatched.png|Watched Activities|
+traktActivityWatchlist.png|Watchlist Activities|
 
 ### Skin Controls
 The following skin controls are available for the User Profile window:
