@@ -365,7 +365,7 @@ traktHeart10.png|Heart-10 icon is added to poster if user rated item as '10/10' 
 
 Library and Rating icon positions are controlled by their corresponding Skin Settings. Skinners should take into consideration the size of the icon and the poster which is 300px wide when deciding on x,y co-ordinates. A position of (0,0) indicates the top left and position of (0,-300) indicates top right. It should be noted that poster heights can vary.
 
-## Dashboard Activity Icons
+## Dashboard Activity PinIcons
 The dashboard activity facade displays images that represent each activity, these are added to the **PinIcon** property.
 
 **Filename** | **Description**
@@ -559,6 +559,10 @@ Button|4|Refresh your Network.|
 The UserProfile window allows a user to view their own Statistics such as 'No. of episodes in their library', they can also view their recent activities such as Recently Watched, Added etc.
 
 ### User Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.UserProfile.CurrentUser|ltfearme|The username of the user's UserProfile, this is set immediately upon page load and is not delayed like the standard username property. **(v3.1.2)**|
+
 See the **Common Properties** section on available User properties.
 
 ### Statistics Friends Properties
