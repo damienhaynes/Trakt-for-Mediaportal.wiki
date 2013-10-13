@@ -1,4 +1,4 @@
-## v3.1.2 (TBA)
+## v3.1.2 (2013-10-13)
 * Added ability to load anyone's UserProfile as long as they're not protected or they're your friends.
 * Added ability to 'Follow' a user from the Activity dashboard if you're viewing 'Community' activities.
 * Fixed a few skin issues in the Default skins for SearchPeople and SearchUsers.
