@@ -1,3 +1,23 @@
+## v3.1.3 (2013-11-29)
+* Fixed Fanart not downloading for Shouts window. This is required when loading into the window without local fanart already available e.g. from the dashboard.
+* Added support for DVD scrobbling from MovingPictures.
+* Added an advanced setting to automatically scrobble regardless of watched percentage (for DVDs only because user may have finished movie and re-enter the menu).
+* Added support to search and play trailers via the new 'Trailers' plugin (by yours truly). This can be enabled from advanced settings.
+* Added a new skin property to the Trending Shows GUI which displays the current TV Show status (Ended / Continuing). Skinners will need to conditionally hide it from other screens if sharing properties, unfortunately not available on API for other methods.
+* Improved Trailer search for tv specials (Season 0), will now use the episode title rather than the season / episode numbers.
+* Improved syncing of watched states for movies (MovingPictures and My Videos) to also send the last or first watched date if available. This is useful for back filling your history on initial sync. This is only applicable for movies that have not already been synced e.g. new users.
+* Improved shouts window to only hide spoilers when setting is enabled and item is not watched. This of course is only possible when the watched data is available.
+* Updated the Search API to use standard query strings which basically means better search capability esp. with special characters.
+* Fixed a possible crash when switching windows with/without a dashboard (reported by user Rochess).
+* Updated translations from Transifex.
+
+**Note**: Last Watched Dates for movie watched sync appears to be broken on the trakt side from my tests, hopefully this gets fixed soon (issue has been reported).
+
+### Skin Changes
+* Added new skin property for current TV Show Status, there is a localised skin property available for display and a raw one which could be used in conditions if need be.
+
+See [[Skin Designers Guide]] for more information. Search for **(v3.1.3)** to find latest changes.
+
 ## v3.1.2 (2013-10-13)
 * Added ability to load anyone's UserProfile as long as they're not protected or they're your friends.
 * Added ability to 'Follow' a user from the Activity dashboard if you're viewing 'Community' activities.
@@ -9,8 +29,6 @@
 ### Skin Changes
 * Added new skin property for current user in UserProfile GUI.
 * Added new PinIcon for UserProfile in the Network GUI.
-
-See [[Skin Designers Guide]] for more information. Search for **(v3.1.2)** to find latest changes.
 
 ## v3.1.1 (2013-10-06)
 * Added ability to apply filters on the Trending Dashboard. There is a new advanced setting to enable/disable this behaviour.
