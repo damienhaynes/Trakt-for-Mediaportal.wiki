@@ -747,6 +747,8 @@ The trending shows window displays the shows currently watched by trakt users.
 :-----------|:------------|:------------|
 \#Trakt.Show.Watchers|6|Number of users currently watching show|
 \#Trakt.Show.Watchers.Extra|6 People|A formatted number of users currently watching show|
+\#Trakt.Show.Status|Ended|Show Status, either 'Continuing' or 'Ended'. **(v3.1.3)**|
+\#Trakt.Show.TranslatedStatus|Ended|A localised version of the tv show status, this should be used for display. **(v3.1.3)**|
 
 ### Show Properties
 See the **Common Properties** section on available Show properties.
