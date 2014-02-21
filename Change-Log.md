@@ -1,3 +1,8 @@
+## v4.0.0 (2014-02-22)
+* Updated support for MediaPortal 1.7.
+* Added the Extensions plugin to installation package.
+* Updated translations from Transifex.
+
 ## v3.1.3 (2013-11-29)
 * Fixed Fanart not downloading for Shouts window. This is required when loading into the window without local fanart already available e.g. from the dashboard.
 * Added support for DVD scrobbling from MovingPictures.
