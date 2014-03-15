@@ -1,3 +1,8 @@
+## v4.0.1 (2014-03-15)
+* Added sync back of play counts to local MovingPictures database from trakt. This does not include watched history (dates), only playcount as that's all we get back. We now check if the local play count is less than the online count.
+* Fixed last played date not syncing to trakt when doing back fill syncing (this was due to an API documentation issue), also added support for this from MP-TVSeries episodes. This is used to indicate when you watched an item for first time syncs or when scrobbles were missed e.g. service is down due to maintenance.
+* Updated translations from Transifex.
+
 ## v4.0.0 (2014-02-22)
 * Updated support for MediaPortal 1.7.
 * Added the Extensions plugin to installation package.
