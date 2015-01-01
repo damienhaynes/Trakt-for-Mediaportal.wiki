@@ -1,3 +1,25 @@
+## v5.0.2 (2015-01-01)
+* Added support for trakt API v2. Everything that the plugin supports that the API allows has been done, everything else is marked as not ready in the GUI such as:
+ + Network Activity on the Dashboard.
+ + Filtering on Recommended Movies and Shows.
+ + Filtering in Related Movies and Shows.
+ + Most Recents in your Networks UserProfile.
+ + User creation (login is still available).
+ + Search for Users.
+ + Search by Movie, Show, Episode and Person only returns limited fields. Unlikely to return, may need to re-think skin design to remove fields and only have thumbnails. Will provide details view for these objects when 'clicked' soon to fill the gap.
+* Added support for Skin Themes, can now include seperate skin files, images, settings etc per theme.
+* Added Titan skin file to installation package.  Added seperate skin settings for Extended Two theme as it has a trending dashboard on BasicHome.
+* Many improvements and bug fixes on Titan skin files.
+* Renamed 'Shouts' to 'Comments'.
+* Renamed 'Watch List' to 'Watchlist', you may need to clean up trakt categories in external plugins using old name.
+* Removed MyAnime and 4TR plugin handlers, skinners should remove corresponding buttons in Settings/Plugins.
+* Rate dialog is only a 10-Heart scale now as per website.
+* All cached images will be removed from disk after upgrade. File-names are no longer the same so can't be re-used.
+* Temporarily disabled config button to delete your library online (will come back after I re-design).
+* Updated translations from Transifex.
+
+As the v2 API evolves so will the plugin, priority will be to re-instate features which are in plugin but not yet in the API.
+
 ## v4.0.1 (2014-03-15)
 * Added sync back of play counts to local MovingPictures database from trakt. This does not include watched history (dates), only playcount as that's all we get back. We now check if the local play count is less than the online count.
 * Fixed last played date not syncing to trakt when doing back fill syncing (this was due to an API documentation issue), also added support for this from MP-TVSeries episodes. This is used to indicate when you watched an item for first time syncs or when scrobbles were missed e.g. service is down due to maintenance.
