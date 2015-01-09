@@ -1,4 +1,11 @@
-## v5.0.2 (2015-01-01)
+## v5.0.4 (2015-01-09)
+* Fixed a crash that could occur after watching an episode or movie from your favourte plugins.
+* Fixed syncing of movie ratings from online into MovingPictures.
+* Updated translations from Transifex.
+
+As the v2 API evolves so will the plugin, priority will be to re-instate features which are in plugin but not yet in the API.
+
+## v5.0.3 (2015-01-01)
 * Added support for trakt API v2. Everything that the plugin supports that the API allows has been done, everything else is marked as not ready in the GUI such as:
  + Network Activity on the Dashboard.
  + Filtering on Recommended Movies and Shows.
@@ -17,8 +24,6 @@
 * All cached images will be removed from disk after upgrade. File-names are no longer the same so can't be re-used.
 * Temporarily disabled config button to delete your library online (will come back after I re-design).
 * Updated translations from Transifex.
-
-As the v2 API evolves so will the plugin, priority will be to re-instate features which are in plugin but not yet in the API.
 
 ## v4.0.1 (2014-03-15)
 * Added sync back of play counts to local MovingPictures database from trakt. This does not include watched history (dates), only playcount as that's all we get back. We now check if the local play count is less than the online count.
