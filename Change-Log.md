@@ -1,9 +1,25 @@
+## v5.0.5 (2015-01-11)
+* Request for 1000 items in Comments GUI for shows, movies and episodes. New API only returns 10 items per page by default. Later I will add support to sort by most popular comments which will require a larger set of items to be useful.
+* Fixes and improvements to Titan skin:
+ + Fixed ratings in the Episodes GUI. It was showing TV-Show ratings for every episode.
+ + Fixed SpinButton position in Comments GUI.
+ + Fixed 'comment' height in Comments GUI.
+ + Fixed list description height in Lists GUI.
+ + Pretty formatting for 'vote' count where ratings are displayed.
+ + Added 'Watchers' label to Trending Shows and Movies GUI (List and Icon layouts).
+ + Added some missing images needed in various GUI windows.
+* Fixed missing 'Titan Skin' entry in MPEI installer where features are selected for install. User can now choose not to install it.
+* Fixed a bug where an error would be shown after returning back to the Calendar GUI.
+* Improved syncing from Movie plugins where IMDb was an empty string in a users local database, will be sent as null now.
+* Added error checking and logging when password fails to decrypt from persisted settings.
+* Updated minimum requirements for MovingPictures to v1.7.0.
+* Updated minimum requirements for My Films to v6.1.1.3136 (Test DLL).
+* Updated translations from Transifex.
+
 ## v5.0.4 (2015-01-09)
 * Fixed a crash that could occur after watching an episode or movie from your favourte plugins.
 * Fixed syncing of movie ratings from online into MovingPictures.
 * Updated translations from Transifex.
-
-As the v2 API evolves so will the plugin, priority will be to re-instate features which are in plugin but not yet in the API.
 
 ## v5.0.3 (2015-01-01)
 * Added support for trakt API v2. Everything that the plugin supports that the API allows has been done, everything else is marked as not ready in the GUI such as:
