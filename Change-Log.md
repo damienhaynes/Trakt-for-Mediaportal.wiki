@@ -1,3 +1,10 @@
+## v5.0.5 (2015-01-17)
+* Fixed compatibility with WIFI Remote plugin, resolves a crash at end of episode/movie playback when auto-rate was enabled or when invoked manually.
+* Fixed issue seen by some users when decrypting trakt password resulting in login failure. Requires password to be re-entered by user on next sign-in attempt.
+* Added error notification when failing to load the UserProfile GUI due to bad response for UserProfile and/or Statistics.
+* Improve Episode Watchlist loading in GUI after removing an item.
+* Updated translations from Transifex.
+
 ## v5.0.5 (2015-01-11)
 * Request for 1000 items in Comments GUI for shows, movies and episodes. New API only returns 10 items per page by default. Later I will add support to sort by most popular comments which will require a larger set of items to be useful.
 * Fixes and improvements to Titan skin:
