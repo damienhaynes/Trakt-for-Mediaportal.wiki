@@ -1,4 +1,4 @@
-## v5.0.5 (2015-01-17)
+## v5.0.6 (2015-01-17)
 * Fixed compatibility with WIFI Remote plugin, resolves a crash at end of episode/movie playback when auto-rate was enabled or when invoked manually.
 * Fixed issue seen by some users when decrypting trakt password resulting in login failure. Requires password to be re-entered by user on next sign-in attempt.
 * Added error notification when failing to load the UserProfile GUI due to bad response for UserProfile and/or Statistics.
