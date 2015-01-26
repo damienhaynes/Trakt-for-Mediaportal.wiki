@@ -1079,11 +1079,11 @@ CheckButton|3|Moving Pictures toggle button|
 CheckButton|4|My Videos toggle button|
 CheckButton|5|My Films toggle button|
 CheckButton|6|OnlineVideos toggle button **(v1.1.0)**|
-CheckButton|7|My Anime toggle button **(v1.1.0)**|
+CheckButton|7|My Anime toggle button **(v1.1.0)**, Removed in **(v5.0.0)**|
 CheckButton|8|My TV Recordings toggle button **(v1.4.0)**|
-CheckButton|9|4TR TV Recordings toggle button **(v1.4.0)**|
+CheckButton|9|4TR TV Recordings toggle button **(v1.4.0)**, Removed in **(v5.0.0)**|
 CheckButton|10|My TV Live toggle button **(v1.5.0)**|
-CheckButton|11|4TR TV Live toggle button **(v1.5.0)**|
+CheckButton|11|4TR TV Live toggle button **(v1.5.0)**, Removed in **(v5.0.0)**|
 CheckButton|12|Argus TV Recordings toggle button **(v2.5.0)**|
 CheckButton|13|Argus TV Live toggle button **(v2.5.0)**|
 
@@ -1102,6 +1102,7 @@ CheckButton|6|MovingPictures Filters toggle button, enable to create Recommendat
 CheckButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(v2.1.0)**|
 CheckButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
 CheckButton|9|My Films Categories toggle button, enable to create Custom List/Recommendations/Watch List categories **(v2.2.0)**|
+CheckButton|10|Playback / Resume Data Sync toggle button, enable to sync up your partially watched videos such that you can resume where you left off from multiple devices **(v5.1.0)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
