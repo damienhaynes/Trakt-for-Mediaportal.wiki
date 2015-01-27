@@ -1103,6 +1103,7 @@ CheckButton|7|Show Rate Dialog on Watched toggle button, enable to show the trak
 CheckButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
 CheckButton|9|My Films Categories toggle button, enable to create Custom List/Recommendations/Watch List categories **(v2.2.0)**|
 CheckButton|10|Playback / Resume Data Sync toggle button, enable to sync up your partially watched videos such that you can resume where you left off from multiple devices **(v5.1.0)**|
+Button|20|Start a manual Library Sync **(v5.1.0)**|
 
 ## Shouts
 The Shouts window allows users to view shouts for selected movies, shows or episodes. 
