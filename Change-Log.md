@@ -1,3 +1,22 @@
+# v5.1.0 (2015-01-31)
+
+* Added Playback / Resume Sync, this is enabled by default and will automatically occur when starting MediaPortal or when Resuming from Standby.
+ * Added option to enable/disable in Configuration and GUI.
+ * Added option to configure how far back you want to resume from when you previously left off e.g. 5 secs.
+ * Added option to configure if playback sync should occur when entering an enabled plugin from the GUI e.g. BasicHome -> MP-TVSeries
+ * Supported on MP-TVSeries, MovingPictures and My Videos. My Films is not supported yet and requires a change on My Films first.
+* Added option to do a manual Sync from Configuration and from GUI.
+* Fixed an issue where some items were marked as 'Unwatched' in local databases.
+* Fixed and improved error reporting in GUI and log.
+* Fixed minor issue with Page Count label in Titan's Network GUI.
+* Updated Titan skin with new features:
+ * Added 'Enable Playback/Resume Sync' checkbutton to General Settings.
+ * Added 'Start Library and Playback Sync' button to General Settings.
+* Updated 'Library Sync' on Resume from Standby to respect sync delay setting if sync is due.
+* Updated translations from Transifex.
+
+Note: some skin changes are needed for the above settings to be configured from the GUI. See Skin Designers Guide for more information or Titan skin for reference.
+
 ## v5.0.6 (2015-01-17)
 * Fixed compatibility with WIFI Remote plugin, resolves a crash at end of episode/movie playback when auto-rate was enabled or when invoked manually.
 * Fixed issue seen by some users when decrypting trakt password resulting in login failure. Requires password to be re-entered by user on next sign-in attempt.
