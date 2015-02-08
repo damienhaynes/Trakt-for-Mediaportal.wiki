@@ -9,7 +9,7 @@
 * Added Shortcut to desktop to quickly launch the Trakt plugin configuration.
 * Added PDB file to installer such that more useful debugging information can be seen in logs if an unexpected crash occurs.
 * Changed default number of items to request in the Trending Dashboard screens to a maximum of 10 items unless the skin needs more. If filtering is enabled then it defaults to 100.
-* Changed default number of items to request in the Trending GUI windows to 100 items per page ({from 1000). This can be changed in Advanced Settings to suit needs. Note: Paging support is not yet implemented.
+* Changed default number of items to request in the Trending GUI windows to 100 items per page (from 1000). This can be changed in Advanced Settings to suit needs. Note: Paging support is not yet implemented.
 * Updated URL used for API to point to a dedicated v2 endpoint 'api-v2launch.trakt.tv'. This will allow for future improvements to speed and stability of servers for v2 users.
 * Updated translations from Transifex.
 
