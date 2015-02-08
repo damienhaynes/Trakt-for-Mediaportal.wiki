@@ -1,5 +1,19 @@
-# v5.1.0 (2015-01-31)
+# v5.1.1 (2015-02-08)
+* Improved speed when syncing with the TVSeries plugin. There is still some improvements to make but for large collections / slower CPUs  it's going to be a dramatic improvement.
+* Improved speed when syncing Playback/Resume data. Will only process newly paused items since last sync.
+* Fixed a crash after watching a movie from a supported SiteUtil in OnlineVideos.
+* Fixed Sync of TV Show ratings not respecting Ignored Shows set by user.
+* Fixed Play Sync not respecting Ignored Shows / Movies by user.
+* Fixed issue where movie / episode was marked as watched online after stopping near the end of the video but not considered watched in the local database. It now respects the local percent watched setting and sends a 'Pause' signal to trakt. Possible symptom to this is having two or more scrobbles of the same item if you stopped and played again near the end.
+* Fixed issue with Play Sync reverting the stop time of a video to a previous set value if played / stopped several times and 'Sync on Enter Plugin' was enabled.
+* Added Shortcut to desktop to quickly launch the Trakt plugin configuration.
+* Added PDB file to installer such that more useful debugging information can be seen in logs if an unexpected crash occurs.
+* Changed default number of items to request in the Trending Dashboard screens to a maximum of 10 items unless the skin needs more. If filtering is enabled then it defaults to 100.
+* Changed default number of items to request in the Trending GUI windows to 100 items per page ({from 1000). This can be changed in Advanced Settings to suit needs. Note: Paging support is not yet implemented.
+* Updated URL used for API to point to a dedicated v2 endpoint 'api-v2launch.trakt.tv'. This will allow for future improvements to speed and stability of servers for v2 users.
+* Updated translations from Transifex.
 
+# v5.1.0 (2015-01-31)
 * Added Playback / Resume Sync, this is enabled by default and will automatically occur when starting MediaPortal or when Resuming from Standby.
  * Added option to enable/disable in Configuration and GUI.
  * Added option to configure how far back you want to resume from when you previously left off e.g. 5 secs.
