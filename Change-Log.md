@@ -1,3 +1,17 @@
+#v5.2.0 (2015-02-22)
+* Added support for Rating TV Seasons.
+* Added support to list Comments for TV Seasons.
+* Added support to list a Comments Replies, if a comment has replies then you can click on it to load and read them.
+* Added support to Like or UnLike a Comment from the Shouts GUI. You can click on a comment to see a list of actions.
+* Added support to add a TV Season to your Watchlist.
+* Added support to view a TV Show's Season Information from the Plugins External Menu e.g. from MP-TVSeries.
+* Added setting to allow secure communication (HTTPS) with trakt.tv server. This is disabled by default until confident that it works as expected. This can be enabled in Advanced Settings.
+* Added online latency logging into seperate file. You can open the CSV file output in the logs directory in a CSV viewer e.g. MS Excel.
+* Filter out any duplicate comments. This is detected if the same person writes the same comment.
+* Cache custom lists during Sync if syncing of lists is enabled in MovingPictures or My Films. This will result in faster syncs when there has been no changes detected to your online lists.
+* Updated logger to keep a history of the last 5 log files, this will be really useful for diagnosing issues.
+* Updated translations from Transifex.
+
 # v5.1.1 (2015-02-08)
 * Improved speed when syncing with the TVSeries plugin. There is still some improvements to make but for large collections / slower CPUs  it's going to be a dramatic improvement.
 * Improved speed when syncing Playback/Resume data. Will only process newly paused items since last sync.
