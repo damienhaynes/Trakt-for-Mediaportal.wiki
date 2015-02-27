@@ -970,12 +970,18 @@ Skinners could also integrate this into other plugin skins e.g. MovingPictures, 
 ### Skin Properties
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
+\#Trakt.Lists.Id|3333|Trakt Id of list|
 \#Trakt.Lists.CurrentUser|ltfearme|Username of whom the lists belong to.|
 \#Trakt.List.Name|Top 10|Name of the selected list|
 \#Trakt.List.Description|My Top 10 movies of all time.|Description of the selected list.|
 \#Trakt.List.Privacy|friends|Privacy level of the selected list, e.g. friends, private, public|
+\#Trakt.List.Likes|5|Number of people whom have liked a list  **(v5.0.0)**|
+\#Trakt.List.Comments|5|Number of comments associated with the list **(v5.1.1)**|
+\#Trakt.List.ItemCount|15|Number of items in the list **(v5.0.0)**|
+\#Trakt.List.AllowShouts|true|Determines if shouts (comments) are allowed to be posted on list|
+\#Trakt.List.ShowNumbers|true|Determines if list items are numbered|
 \#Trakt.List.Slug|top-10|A unique id for the selected list|
-\#Trakt.List.Url|http://trakt.tv/user/ltfearme/lists/top-10|trakt.tv url of selected list contents.|
+\#Trakt.List.Url|http://trakt.tv/users/ltfearme/lists/top-10|trakt.tv url of selected list contents.|
 
 ### Skin Controls
 The following skin controls are available for the Lists window:
