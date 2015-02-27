@@ -279,8 +279,9 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Episode.FirstAired|2011-04-17|Air date of episode|
 \#Trakt.Episode.FirstAiredLocalizedDayOfWeek|Monday|Air Day of episode in local time-zone (only available in MyShows calendar) **(2.8.0)**|
 \#Trakt.Episode.Title|Winter Is Coming|Title of episode|
-\#Trakt.Episode.IMDbID|tt1534534|IMDb ID of the episode **(v3.1.1)**|
-\#Trakt.Episode.TVDbID|99968|TVDb ID of the episode **(v3.1.1)**|
+\#Trakt.Episode.ImdbId|tt1534534|IMDb ID of the episode **(v3.1.1)**|
+\#Trakt.Episode.TvdbId|99968|TVDb ID of the episode **(v3.1.1)**|
+\#Trakt.Episode.TmdbId|2233|TMDb ID of the episode **(v5.0.0)**|
 \#Trakt.Episode.Url|http://trakt.tv/show/game-of-thrones/season/1/episode/1|Url of episode on trakt.tv|
 \#Trakt.Episode.Overview|A Night’s Watch deserter is tracked down outside of Winterfell...|Overview of episode|
 \#Trakt.Episode.Runtime|60mins|Runtime of episode|
@@ -288,11 +289,8 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Episode.InCollection|true|Indicates if episode is in your collection **(v1.0.4)**|
 \#Trakt.Episode.Plays|2|Number of times the episode has been played/scrobbled **(v1.0.4)**|
 \#Trakt.Episode.Watched|true|Indicates if the user has watched episode **(v1.0.4)**|
-\#Trakt.Episode.Rating|love|User rating of the episode, love or hate **(v1.0.4)**|
-\#Trakt.Episode.RatingAdvanced|8|User rating of the episode, 1-10 **(v1.6.0)**|
+\#Trakt.Episode.Rating|8|User rating of the episode, 1-10|
 \#Trakt.Episode.Ratings.Icon|love|Site rating of the episode, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.0.4)**|
-\#Trakt.Episode.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.0.4)**|
-\#Trakt.Episode.Ratings.LovedCount|500|Number of people whom rated as love **(v1.0.4)**|
 \#Trakt.Episode.Ratings.Percentage|78|Percentage of people whom loved episode **(v1.0.4)**|
 \#Trakt.Episode.Ratings.Votes|545|Number of people whom have voted **(v1.0.4)**|
 #Trakt.Episode.EpisodeImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Episodes\1395-940.jpg|Filename to local episode image|
