@@ -186,14 +186,15 @@ The following skin properties can be used throughout the trakt plugin windows wh
 
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\#Trakt.Movie.Imdb|tt0499549|IMDB id of movie|
+\#Trakt.Movie.Id|23423423|Trakt id of movie|
+\#Trakt.Movie.ImdbId|tt0499549|IMDB id of movie|
+\#Trakt.Movie.TmdbId|19995|TMDb id of movie|
 \#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
 \#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
 \#Trakt.Movie.Released|December 18, 2009|Release date of movie|
 \#Trakt.Movie.Runtime|162mins|Runtime of movie|
 \#Trakt.Movie.Tagline|Return to Pandora|Tagline of movie|
 \#Trakt.Movie.Title|Avatar|Title of movie|
-\#Trakt.Movie.Tmdb|19995|TMDb id of movie|
 \#Trakt.Movie.Trailer|http://www.youtube.com/watch?v=cRdxXPV9GNQ|Url to movie trailer|
 \#Trakt.Movie.Year|2009|Year movie was released|
 \#Trakt.Movie.Genres|Adventure, Action|List of genres for movie **(v1.3.3)**|
@@ -214,31 +215,59 @@ The following skin properties can be used throughout the trakt plugin windows wh
 
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
-\#Trakt.Show.Imdb|tt0944947|IMDb id of show|
-\#Trakt.Show.Tvdb|121361|TVDb id of show|
-\#Trakt.Show.TvRage|77121|TVRage id of show|
+\#Trakt.Show.Id|23423|Trakt id of show|
+\#Trakt.Show.ImdbId|tt0944947|IMDb id of show|
+\#Trakt.Show.TvdbId|121361|TVDb id of show|
+\#Trakt.Show.TvRageId|77121|TVRage id of show|
+\#Trakt.Show.TmdbId|4444|TMDb id of show|
 \#Trakt.Show.Title|Game of Thrones|Title of Series|
+\#Trakt.Show.Language|English|Language spoken in Series|
 \#Trakt.Show.Url|http://trakt.tv/show/game-of-thrones|Url to show on trakt.tv|
 \#Trakt.Show.AirDay|Sunday|Day show airs on live tv|
 \#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
 \#Trakt.Show.AirTimeLocalized|2:30AM|Time show airs on live tv in your local time-zone (this is only available in MyShows calendar view) **(v2.8.0)**|
+\#Trakt.Show.AiredEpisodes|55|Total number of episodes aired in show|
 \#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
 \#Trakt.Show.Country|USA|Country of Shows Network|
 \#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
+\#Trakt.Show.Status|Returning|Indicates the status of a show e.g. Ended, Returning etc|
 \#Trakt.Show.Network|HBO|Shows Broadcast Network|
 \#Trakt.Show.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of show|
 \#Trakt.Show.Runtime|60mins|Runtime of show on live tv|
 \#Trakt.Show.Year|2011|Year that the first episode aired on tv|
 \#Trakt.Show.Genres|Adventure, Action|List of genres for show **(v1.3.3)**|
 \#Trakt.Show.InWatchList|true|Indicates if show is in your watch list **(v1.0.4)**|
-\#Trakt.Show.Rating|love|User rating of the show, love or hate **(v1.0.4)**|
-\#Trakt.Show.RatingAdvanced|8|User rating of the show, 1-10 **(v1.6.0)**|
+\#Trakt.Show.InCollection|true|Indicates if all aired episodes in show are in your collection|
+\#Trakt.Show.Watched|true|Indicates if all aired episodes in show have been watched|
+\#Trakt.Show.Plays|14|Total number of times episodes in the show that have been played|
+\#Trakt.Show.Rating|8|User rating of the show, 1-10 **(v1.6.0)**|
 \#Trakt.Show.Ratings.Icon|love|Site rating of the show, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating **(v1.0.4)**|
-\#Trakt.Show.Ratings.HatedCount|50|Number of people whom rated as hate **(v1.0.4)**|
-\#Trakt.Show.Ratings.LovedCount|500|Number of people whom rated as love **(v1.0.4)**|
 \#Trakt.Show.Ratings.Percentage|78|Percentage of people whom loved show **(v1.0.4)**|
 \#Trakt.Show.Ratings.Votes|545|Number of people whom have voted **(v1.0.4)**|
 \#Trakt.Show.FanartFileName|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Shows\Fanart\1395.jpg|Local Fanart Filename|
+
+## Season Properties **(v5.0.0)**
+The following skin properties can be used throughout the trakt plugin windows which contain Seasons or Episodes:
+
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Season.TvdbId|121361|TVDb id of season|
+\#Trakt.Season.TvRageId|77121|TVRage id of season|
+\#Trakt.Season.TmdbId|77121|TMDb id of season|
+\#Trakt.Season.Url|http://trakt.tv/shows/12345/seasons/1|Url to season on trakt.tv|
+\#Trakt.Season.Number|1|Season number of show|
+\#Trakt.Season.EpisodeCount|10|Total number of episodes in season|
+\#Trakt.Season.EpisodeAiredCount|10|Total number of episodes in season that have currently aired **(v5.1.1)**|
+\#Trakt.Season.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of the season, if empty it will populate with the show summary|
+\#Trakt.Season.InWatchList|true|Indicates if season is in your watch list|
+\#Trakt.Season.InCollection|true|Indicates if all aired episodes in season are in your collection|
+\#Trakt.Season.Watched|true|Indicates if all aired episodes in season have been watched|
+\#Trakt.Season.Plays|14|Total number of times episodes in the season that have been played|
+\#Trakt.Season.Rating|8|User rating of the season, 1-10|
+\#Trakt.Season.Ratings.Icon|love|Site rating of the season, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
+\#Trakt.Season.Ratings.Percentage|78|Percentage of people whom loved season|
+\#Trakt.Season.Ratings.Votes|545|Number of people whom have voted|
+\#Trakt.Season.PosterImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Seasons\Posters\1395.jpg|Filename for season poster|
 
 ## Episode Properties
 The following skin properties can be used throughout the trakt plugin windows which contain Episodes:
@@ -973,12 +1002,7 @@ The List Items window is used to display the contents of a selected list. A cust
 \#Trakt.List.ItemType|movie|Indicates if a movie, show, season or episode item is selected, skinners can use this property to display the relevant information on skin.|
 
 ### Selected Item Properties
-See the **Common Properties** section on available Movie, Show and Episode properties.
-
-### Season Properties
-**Property** | **Example** | **Description**
-:-----------|:------------|:------------|
-\#Trakt.Season.Number|1|Season number of season|
+See the **Common Properties** section on available Movie, Show, Season and Episode properties.
 
 **Note**: You can also use Show properties for season items and Show/Season properties for episode items.
 
