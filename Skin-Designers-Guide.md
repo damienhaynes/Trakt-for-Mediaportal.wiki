@@ -1,6 +1,6 @@
 The purpose of this document is to help you understand how Trakt interacts with the MediaPortal's skin engine. In this document you're going to find a general overview of how the plug-in is structured, the components that you, as a skinner should be interested in, and a list of available properties that you can use.
 
-It's recommended that you use the **DefaultWide (16:9)** or **Default (4:3)** skin as a base which is installed with the release. It is written by the same people that write the plug-in, so if you are having trouble getting something to work right, refer to this skin.  
+It's recommended that you use the **Titan** or **DefaultWide (16:9)** or **Default (4:3)** skin as a base which is installed with the release. It is written by the same people that write the plug-in, so if you are having trouble getting something to work right, refer to this skin.  
 
 If you want to see whats **NEW** in a particular version, search for the version throughout this page e.g. To see what has changed in v3.1.0, perform a search on term **3.1.0**.
 
