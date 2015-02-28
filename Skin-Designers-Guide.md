@@ -1349,6 +1349,8 @@ There are two types of skin properties on the dashboard (dependent on skin setti
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Statistics.Friends|10|Number of friends you have|
+\#Trakt.Statistics.Followers|10|Number of followers you have **(v5.0.0)**|
+\#Trakt.Statistics.Following|10|Number of people following you **(v5.0.0)**|
 
 ### Statistics Shows Properties
 **Property** | **Example** | **Description**
@@ -1397,6 +1399,21 @@ There are two types of skin properties on the dashboard (dependent on skin setti
 \#Trakt.Statistics.Movies.WatchedTrakt|754|Number of movie you have watched on trakt|
 \#Trakt.Statistics.Movies.WatchedTraktUnique|566|Number of unique movie you have watched on trakt|
 \#Trakt.Statistics.Movies.WatchedUnique|545|Number of unique movie you have watched|
+
+### Statistics Ratings Properties (5.2.1)
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Statistics.Ratings.Total|2005|Total number of ratings|
+\#Trakt.Statistics.Ratings.Distribution.1|3|Total number of ratings of 1/10|
+\#Trakt.Statistics.Ratings.Distribution.2|1|Total number of ratings of 2/10|
+\#Trakt.Statistics.Ratings.Distribution.3|5|Total number of ratings of 3/10|
+\#Trakt.Statistics.Ratings.Distribution.4|55|Total number of ratings of 4/10|
+\#Trakt.Statistics.Ratings.Distribution.5|49|Total number of ratings of 5/10|
+\#Trakt.Statistics.Ratings.Distribution.6|190|Total number of ratings of 6/10|
+\#Trakt.Statistics.Ratings.Distribution.7|890|Total number of ratings of 7/10|
+\#Trakt.Statistics.Ratings.Distribution.8|290|Total number of ratings of 8/10|
+\#Trakt.Statistics.Ratings.Distribution.9|90|Total number of ratings of 9/10|
+\#Trakt.Statistics.Ratings.Distribution.10|41|Total number of ratings of 10/10|
 
 ### Activity Index Properties
 **Property** | **Example** | **Description**
