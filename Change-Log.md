@@ -1,3 +1,34 @@
+#v5.3.0 (2015-03-21)
+* Added paging support to Trending Shows and Movies, new skin properties and images available for next/previous page items. Titan and DefaultWide skin have been updated.
+* Added Popular Movies and Shows GUI, windows support paging. Titan and DefaultWide skin have been updated.
+* Added Comment counts to Lists.
+* Added support to 'Like' or 'Unlike' a users List.
+* Added advanced settings to control how many items to request for Related Movies and Shows.
+* Added advanced settings to control how many items to request for Popular Movies and Shows.
+* Added a simple command line parser to the Configuration executable. You can now launch the config tool using the following command options: --silentmode, --sync, --closeaftersync. If you're using --silentmode then you do not need to also specify --closeaftersync.
+* Added extra validation checks when loading settings.
+* Added Ratings Distribution skin properties to the User Profile GUI. Skins can design a ratings distribution graph similar to what is on the website.
+* Re-Added Watched Filtering for Related Movies and Shows. Filtering is done client-side and will request more items by default.
+* Fixed a possible crash when failing to login to trakt.tv and error is not a Protocol Error.
+* Fixed a possible crash when a search query fails due to an error on trakt e.g. a Protocol Error.
+* Improved OnlineVideos scrobbler, added pause signal if movie/episode is not considered watched.
+* Improved watched/collected calculation in the TV Season GUI that displays the overlay icons on posters. This will now be done based on what has currently aired.
+* Updated skin properties that publish the total trending watchers and items being watched instead of whats just on the current page.
+* Updated Titan skin:
+ * Added Comment count to the Lists GUI.
+ * Updated design of the Search GUI windows, it has been updated such that it presents better with minimal information. Note: The search API does not give extended info for Search so skin should not try to present them. In the future you will be able to design a window which displays detailed info when clicking on a search item.
+* Updated DefaultWide skin:
+ * Added Popular Shows and Movies GUI.
+ * Updated Trending Shows and Movies GUI to better support Paging.
+ * Updated Branding.
+ * Added Likes and Comment counts to Lists GUI.
+ * Updated design of the Search GUI windows, it has been updated such that it presents better with minimal information.
+ * Updated General Settings GUI with new Sync options.
+ * Updated Trakt icon on Configuration Launcher to support 256x256 icon size.
+* Updated minimum requirements for MediaPortal (1.8.0)
+* Updated minimum requirements for OnlineVideos (1.9.0).
+* Updated translations from Transifex.
+
 #v5.2.0 (2015-02-22)
 * Added support for Rating TV Seasons.
 * Added support to list Comments for TV Seasons.
