@@ -505,6 +505,9 @@ User Profile|87400|Trakt.UserProfile.xml|Displays the current users UserProfile,
 Recommendations|87261|Trakt.Recommendations.xml|Used as a launch pad to movie and tvshow recommendation windows|
 Show Recommendations|87262|Trakt.Recommendations.Shows.xml|Displays users TV Show Recommendations|
 Movie Recommendations|87263|Trakt.Recommendations.Movies.xml|Displays users Movie Recommendations|
+Popular|87100|Trakt.Popular.xml|Used as a launch pad to movie and tvshow popular windows **(v5.3.0)**|
+Shows Popular|87102|Trakt.Popular.Shows.xml|Displays the most popular TV Shows **(v5.3.0)**|
+Movies Popular|87101|Trakt.Popular.Movies.xml|Displays the most popular Movies **(v5.3.0)**|
 Trending|87264|Trakt.Trending.xml|Used as a launch pad to movie and tvshow trending windows|
 Shows Trending|87265|Trakt.Trending.Shows.xml|Displays TV Shows currently Trending|
 Movies Trending|87266|Trakt.Trending.Movies.xml|Displays Movies currently Trending|
@@ -738,6 +741,11 @@ The Trending window is used as a launching pad to Movie and TV Shows currently T
 :-----------|:------------|:------------|
 \#Trakt.Trending.PeopleCount|107|Number of Total People watching tvshows/movies|
 \#Trakt.Trending.Description|107 people watching 80 tv shows right now! **or** 107 people watching 80 movies right now!|Formatted message for Total People/Item count|
+\#Trakt.Trending.CurrentPage|1|The current page of results **(5.3.0)**|
+\#Trakt.Trending.TotalPages|15|The total number of pages that can be requested **(5.3.0)**|
+\#Trakt.Facade.IsPageItem|true or false|Whether the current selected item is a 'next page' or 'previous page' button **(5.3.0)**|
+\#Trakt.Facade.PageToLoad|2|Reports the next page to load when selecting a next or previous page button **(5.3.0)**|
+\#Trakt.Facade.TotalItemsPerPage|100|Reports the total number of items requested per page **(5.3.0)**|
 
 ## Movies Trending
 The trending movies window displays movies actively been watched by trakt users now.
@@ -792,6 +800,57 @@ CheckButton|10|Hide Watchlisted button, filters watchlist shows from list **(v2.
 CheckButton|11|Hide Collected button, filters collected shows from list **(v2.9.0)**|
 CheckButton|12|Hide Rated button, filters rated shows from list **(v2.9.0)**|
 Facade|50|Displays the list of trending shows|
+
+## Popular (5.3.0)
+The Popular window is used as a launching pad to the most popular Movie and TV Shows currently on trakt.tv. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
+
+[[/Images/Trending.jpg]]
+
+### Common Skin Properties
+**Property** | **Example** | **Description**
+:-----------|:------------|:------------|
+\#Trakt.Popular.CurrentPage|1|The current page of results|
+\#Trakt.Facade.IsPageItem|true or false|Whether the current selected item is a 'next page' or 'previous page' button|
+\#Trakt.Facade.PageToLoad|2|Reports the next page to load when selecting a next or previous page button|
+\#Trakt.Facade.TotalItemsPerPage|100|Reports the total number of items requested per page **(5.3.0)**|
+
+## Movies Popular
+The popular movies window displays the most popular movies currently on trakt.tv.
+
+### Movie Properties
+See the **Common Properties** section on available Movie properties.
+
+### Skin Controls
+The following skin controls are available for the Popular Movies window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list|
+CheckButton|9|Hide Watched button, filters watched movies from list|
+CheckButton|10|Hide Watchlisted button, filters watchlist movies from list|
+CheckButton|11|Hide Collected button, filters collected movies from list|
+CheckButton|12|Hide Rated button, filters rated movies from list|
+Facade|50|Displays the list of popular movies|
+
+## Shows Popular
+The popular shows window displays the most popular shows currently on trakt.tv.
+
+### Show Properties
+See the **Common Properties** section on available Show properties.
+
+### Skin Controls
+The following skin controls are available for the Trending Shows window:
+
+**Control Type** | **Control ID** | **Description**
+:-----------|:------------|:------------|
+Button|2|Layout button, controls layout of facade e.g. List, Small Icons, Filmstrip|
+Sort Button|8|Sort button, controls sorting of contents in list|
+CheckButton|9|Hide Watched button, filters watched shows from list|
+CheckButton|10|Hide Watchlisted button, filters watchlist shows from list|
+CheckButton|11|Hide Collected button, filters collected shows from list|
+CheckButton|12|Hide Rated button, filters rated shows from list|
+Facade|50|Displays the list of popular shows|
 
 ## Watch List
 The Watch List window is used as a launching pad to the users Movie, TV Show and Episode Watch Lists. Skins should host button controls making use of **hyperlink** properties to launch each window. Plugin translations can be used for button labels. 
