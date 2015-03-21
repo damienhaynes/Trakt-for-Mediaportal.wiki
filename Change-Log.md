@@ -15,6 +15,8 @@
 * Improved watched/collected calculation in the TV Season GUI that displays the overlay icons on posters. This will now be done based on what has currently aired.
 * Updated skin properties that publish the total trending watchers and items being watched instead of whats just on the current page.
 * Updated Titan skin:
+ * Added Popular Shows and Movies GUI.
+ * Updated Trending Shows and Movies GUI to better support Paging.
  * Added Comment count to the Lists GUI.
  * Updated design of the Search GUI windows, it has been updated such that it presents better with minimal information. Note: The search API does not give extended info for Search so skin should not try to present them. In the future you will be able to design a window which displays detailed info when clicking on a search item.
 * Updated DefaultWide skin:
