@@ -57,6 +57,18 @@ Each window uses different skin properties in the **texture** properties of the 
 \#Trakt.TrendingShows.Fanart.1|Fanart Background #1
 \#Trakt.TrendingShows.Fanart.2|Fanart Background #2
 
+### Movies Popular
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.PopularMovies.Fanart.1|Fanart Background #1
+\#Trakt.PopularMovies.Fanart.2|Fanart Background #2
+
+### Shows Popular
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.PopularShows.Fanart.1|Fanart Background #1
+\#Trakt.PopularShows.Fanart.2|Fanart Background #2
+
 ### Movie Watch List
 **Property** | **Description**
 :-----------|:------------|
