@@ -354,6 +354,9 @@ defaultTraktPoster.png|Default poster image loaded in movie and show windows **(
 defaultTraktPosterBig.png|Default poster image loaded in movie and show windows **(v3.0.0)**|
 defaultTraktCalendar.png|Default day header image in tv show calendar window|
 defaultTraktCalendarBig.png|Default day header image in tv show calendar window|
+traktNextWeek.png|Default next week image used in the Calendar|
+traktPreviousPage.png|Default previous page image used in windows that support paging **(v5.3.0)**|
+traktNextPage.png|Default previous next image used in windows that support paging **(v5.3.0)**|
 
 ## Hover Image
 The following is used as the home screen hover image:
