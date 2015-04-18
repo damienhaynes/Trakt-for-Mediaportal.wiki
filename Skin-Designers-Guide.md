@@ -552,6 +552,9 @@ Search Show Results|874003|Trakt.Search.Shows.xml|Display search results for sho
 Search Episode Results|874002|Trakt.Search.Episodes.xml|Display search results for episodes **(v3.1.0)**|
 Search People Results|874005|Trakt.Search.People.xml|Display search results for people **(v3.1.0)**|
 Search User Results|874006|Trakt.Search.Users.xml|Display search results for users **(v3.1.0)**|
+TV Menu|87500|Trakt.TV.Menu.xml|Used as a launch pad to tv show windows **(v5.3.1)**
+Movies Menu|87501|Trakt.Movies.Menu.xml|Used as a launch pad to movie windows **(v5.3.1)**
+Lists Menu|87502|Trakt.Lists.Menu.xml|Used as a launch pad to list windows **(v5.3.1)**
      
 ## Main
 The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
