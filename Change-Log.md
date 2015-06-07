@@ -1,3 +1,48 @@
+#v5.4.0 (2015-06-08)
+* Added user activity to the dashboard, all data is based on local cached data when syncing occurs (and real-time events with-in MediaPortal). There is no skin changes required if the community dashboard was already supported. The following activities are displayed on your dashboard:
+ * Recent Watched Movies
+ * Recent Watched Episodes
+ * Recent Paused Movies
+ * Recent Paused Episodes
+ * Recent Rated Movies
+ * Recent Rated Episodes
+ * Recent Rated Seasons
+ * Recent Rated Shows
+ * Recent Collected Movies
+ * Recent Collected Episodes
+ * Recent Watchlisted Movies
+ * Recent Watchlisted Episodes
+ * Recent Watchlisted Seasons
+ * Recent Watchlisted Shows
+ * Recent Commented Movies
+ * Recent Commented Episodes
+ * Recent Commented Seasons
+ * Recent Commented Shows
+ * Recent Commented Lists
+ * Recent Updated Custom Lists
+* User data from trakt is downloaded regardless of enabled plugins and will be available through out the GUI, 2-way sync of data will only occur for enabled plugins.
+* Sync will now pull down Watchlisted Seasons and Rated Seasons, this will allow user data overlays on posters at the Season level for Watchlist and Ratings, these events will also be available on your activity dashboard.
+* Sync will now pull down Comments for Episode, Seasons, Shows, Movies and Lists, these events are seen on your activity dashboard.
+* Enabled Most Recent Watched and Comments to the User Profile GUI, it will no longer notify feature is not available. This allows you to view your friends and your own most recently watched movies, episodes and comments. Advanced Settings added to control how many items to load, defaults to the most recent 100.
+* Added support for view People such as your favourite Actors in the Custom List GUI. You can now combine People, Movies, Shows, Seasons and Episodes in your Lists. 
+* DefaultWide and Titan skins updated to support People in Lists.
+* Added actual watched date to MP-TVSeries database when syncing back watched episodes.
+* Removed maintenance section from configuration tool, users wishing to remove / clean-up data on their profile in bulk can use the TraktRater application.
+* Updated translations from Transifex.
+
+#v5.3.1 (2015-04-18)
+* Added new GUI windows to allow skinner to better group buttons in the trakt home screen. TV (ID: 87500), Movies (ID: 87501) and Lists (ID: 87502). Skinners have the choice (not required) to add these buttons and replace the existing Trending, Popular, Watchlist and Recommendations button. You can group Trending Shows, Popular Shows and Recommended Shows in the TV window, similarly you can do the same under the Movies window. All the Watchlists and Custom Lists can be grouped in the Lists window. Changes have been made to the Titan skin to reflect these changes and can be used as a reference for ideas.
+* Added new API methods to get TV Show ratings and distribution. Will be used by the TVSeries plugin to import show community ratings.
+* Added new Search API method to lookup by an ID e.g. IMDb ID, TVDb ID etc.
+* Added new API methods to get TV Show and Movie updates. Used by TVSeries plugin to recognise what shows need an update of show/season/episode ratings.
+* Updated Season summary API method to get underlying episodes. Will be used by the TVSeries plugin to import season and episode community ratings.
+* Fixed collection/watched overlays appearing on tv season posters when the API returns 0 aired episodes.
+* Fixed issue when rating an episode after watching in TV Recordings plugin.
+* Improvements to plugin syncing when requesting watchlist, ensure we only get minimum data.
+* Improvements to caching of lists when syncing.
+* Improvements to MovingPictures sync if lists to categories is enabled.
+* Updated translations from Transifex.
+
 #v5.3.0 (2015-03-21)
 * Added paging support to Trending Shows and Movies, new skin properties and images available for next/previous page items. Titan and DefaultWide skin have been updated.
 * Added Popular Movies and Shows GUI, windows support paging. Titan and DefaultWide skin have been updated.
