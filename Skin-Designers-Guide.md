@@ -153,6 +153,36 @@ Each window uses different skin properties in the **texture** properties of the 
 \#Trakt.SearchEpisodes.Fanart.1|Fanart Background #1
 \#Trakt.SearchEpisodes.Fanart.2|Fanart Background #2
 
+### Box Office **(v5.6.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.BoxOffice.Fanart.1|Fanart Background #1
+\#Trakt.BoxOffice.Fanart.2|Fanart Background #2
+
+### Person Movie Credits **(v5.6.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.PersonCreditMovies.Fanart.1|Fanart Background #1
+\#Trakt.PersonCreditMovies.Fanart.2|Fanart Background #2
+
+### Person Show Credits **(v5.6.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.PersonCreditShows.Fanart.1|Fanart Background #1
+\#Trakt.PersonCreditShows.Fanart.2|Fanart Background #2
+
+### Anticipated Movies **(v5.6.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.AnticipatedMovies.Fanart.1|Fanart Background #1
+\#Trakt.AnticipatedMovies.Fanart.2|Fanart Background #2
+
+### Anticipated Shows **(v5.6.0)**
+**Property** | **Description**
+:-----------|:------------|
+\#Trakt.AnticipatedShows.Fanart.1|Fanart Background #1
+\#Trakt.AnticipatedShows.Fanart.2|Fanart Background #2
+
 Here is an example of Fanart support for Trending Movies:
 
     <control>
@@ -199,7 +229,7 @@ The following skin properties can be used throughout the trakt plugin windows wh
 **Property** | **Example** | **Description**
 :-----------|:------------|:------------|
 \#Trakt.Movie.Id|23423423|Trakt id of movie|
-\#Trakt.Movie.ImdbId|tt0499549|IMDB id of movie|
+\#Trakt.Movie.ImdbId|tt0499549|IMDb id of movie|
 \#Trakt.Movie.TmdbId|19995|TMDb id of movie|
 \#Trakt.Movie.Certification|PG-13|MPAA certification of movie|
 \#Trakt.Movie.Overview|A paraplegic marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.|Overview of movie|
@@ -382,7 +412,7 @@ Some of the trakt windows such as trending shows/movies can display an icon on t
 traktLibrary.png|Is added to poster if its in users collection|
 traktSeenIt.png|Is added to poster if user has watched item|
 traktWatchList.png|Is added to poster if item is in users watch list|
-traktSeenItLibrary.png|Is added to poster if item is watched and in users colletion|
+traktSeenItLibrary.png|Is added to poster if item is watched and in users collection|
 traktWatchListLibrary.png|Is added to poster if item is in users watch list and is in users collection|
 
 **Note**: All images above should be the same size.
@@ -421,6 +451,7 @@ traktActivityShout.png|User shouted on an item|
 traktActivityWatched.png|User watched/scrobbled an item|
 traktActivityWatching.png|User is watching an item|
 traktActivityWatchlist.png|User added an item to their watchlist|
+traktActivityLike.png|User added an item to their watchlist **(v5.5.0)** |
 
 # Skin Settings
 Skin Settings is a special skin xml used by skinners to customize certain settings controlled by plugin e.g. adding icons on posters. 
@@ -557,7 +588,14 @@ Search User Results|874006|Trakt.Search.Users.xml|Display search results for use
 TV Menu|87500|Trakt.TV.Menu.xml|Used as a launch pad to tv show windows **(v5.3.1)**
 Movies Menu|87501|Trakt.Movies.Menu.xml|Used as a launch pad to movie windows **(v5.3.1)**
 Lists Menu|87502|Trakt.Lists.Menu.xml|Used as a launch pad to list windows **(v5.3.1)**
-     
+Box Office|87607|Trakt.BoxOffice.xml|Displays the Top 10 US BoxOffice movies, updated every Monday morning **(v5.6.0)**
+Anticipated Shows|87606|Trakt.Anticipated.Shows.xml|Displays the trakt communities most anticipated shows based on user watchlists **(v5.6.0)**
+Anticipated Movies|87605|Trakt.Anticipated.Movies.xml|Displays the trakt communities most anticipated shows based on user watchlists **(v5.6.0)**
+Person Summary|87600|Trakt.Person.Summary.xml|Displays the detailed summary for a Person **(v5.6.0)**
+Person Movie Credits|87601|Trakt.Person.Credits.Movies.xml|Displays the Movie credits for a Person **(v5.6.0)**
+Credits Movie|87603|Trakt.Credits.Movie.xml|Displays the Credits (cast and crew) for a Movie **(v5.6.0)**
+Credits Show|87604|Trakt.Credits.Show.xml|Displays the Credits (cast and crew) for a Show **(v5.6.0)**
+
 ## Main
 The main window **Trakt.xml** should be used by skinners to create a menu structure (typically buttons) that allow users to get to each area of the plugin. There is no mandatory controls for this window. Each Button should use the MediaPortal button property **hyperlink** to launch each window. Plugin translations can be used for button labels.
 
