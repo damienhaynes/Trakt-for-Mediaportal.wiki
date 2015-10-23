@@ -239,6 +239,7 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Show.AirTime|9:00PM|Time show airs on live tv|
 \#Trakt.Show.AirTimeLocalized|2:30AM|Time show airs on live tv in your local time-zone (this is only available in MyShows calendar view) **(v2.8.0)**|
 \#Trakt.Show.AiredEpisodes|55|Total number of episodes aired in show|
+\#Trakt.Show.Collected|50|Total number of episodes collected in show **(v5.6.1)**|
 \#Trakt.Show.Certification|TV-MA|MPAA Certification of show|
 \#Trakt.Show.Country|USA|Country of Shows Network|
 \#Trakt.Show.FirstAired|2011-04-17|Date the first episode of show aired on tv|
@@ -270,6 +271,7 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Season.Number|1|Season number of show|
 \#Trakt.Season.EpisodeCount|10|Total number of episodes in season|
 \#Trakt.Season.EpisodeAiredCount|10|Total number of episodes in season that have currently aired **(v5.1.1)**|
+\#Trakt.Season.Collected|50|Total number of episodes collected in season **(v5.6.1)**|
 \#Trakt.Season.Overview|Summers span decades. Winters can last a lifetime. And the struggle for the Iron Throne has begun.|Overview of the season, if empty it will populate with the show summary|
 \#Trakt.Season.InWatchList|true|Indicates if season is in your watch list|
 \#Trakt.Season.InCollection|true|Indicates if all aired episodes in season are in your collection|
