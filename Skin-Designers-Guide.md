@@ -244,11 +244,8 @@ The following skin properties can be used throughout the trakt plugin windows wh
 \#Trakt.Movie.FanartImageFilename|C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Trakt\Movies\Fanart\1.jpg|Filename of local movie fanart|
 \#Trakt.Movie.InCollection|true|Indicates if the user has this movie in his/her collection|
 \#Trakt.Movie.InWatchList|true|Indicates if the movie is in the users Watch List|
-\#Trakt.Movie.Rating|love|User rating of the movie, love or hate|
-\#Trakt.Movie.RatingAdvanced|8|User rating of the movie, 1-10 **(v1.6.0)**|
+\#Trakt.Movie.Rating|8|User rating of the movie, 1-10|
 \#Trakt.Movie.Ratings.Icon|love|Site rating of the movie, if the rating is positive this is assigned as love otherwise hate. Skinners can use this to display a icon indicating the rating|
-\#Trakt.Movie.Ratings.HatedCount|50|Number of people whom rated as hate|
-\#Trakt.Movie.Ratings.LovedCount|500|Number of people whom rated as love|
 \#Trakt.Movie.Ratings.Percentage|78|Percentage of people whom loved movie|
 \#Trakt.Movie.Ratings.Votes|545|Number of people whom have voted| 
 
@@ -418,7 +415,7 @@ traktWatchListLibrary.png|Is added to poster if item is in users watch list and 
 **Note**: All images above should be the same size.
 
 ## Rating Icons
-The plugin can also add rating icons to posters which indicates if the user loved or hated a movie (simple ratings) or score out of 10 (advanced ratings **(v1.6.0)**) . The table below describes what icons can be added to posters:
+The plugin can also add rating icons to posters which indicates the user score out of 10. The table below describes what icons can be added to posters:
 
 **Filename** | **Description**
 :-----------|:------------|
@@ -1245,7 +1242,7 @@ CheckButton|4|Get Friend Requests on Startup toggle button, will fetch a list of
 CheckButton|5|MovingPictures Categories toggle button, enable to create Recommendations/Watch List categories **(v1.0.5)**|
 CheckButton|6|MovingPictures Filters toggle button, enable to create Recommendations/Watch List filter menu items **(v1.0.5)**|
 CheckButton|7|Show Rate Dialog on Watched toggle button, enable to show the trakt rate dialog after an episode or movie is watched. It will only be shown if item is not already rated **(v2.1.0)**|
-CheckButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. It's recommended that items online are rated using advanced ratings before enabling this setting **(v2.1.0)**|
+CheckButton|8|Synchronize Ratings toggle button, enable this setting for 2-way synchronization of ratings during library sync. If an item has been rated locally or remotely then it wont be overwritten to avoid any rounding issues. |
 CheckButton|9|My Films Categories toggle button, enable to create Custom List/Recommendations/Watch List categories **(v2.2.0)**|
 CheckButton|10|Playback / Resume Data Sync toggle button, enable to sync up your partially watched videos such that you can resume where you left off from multiple devices **(v5.1.0)**|
 Button|20|Start a manual Library Sync **(v5.1.0)**|
@@ -1270,7 +1267,6 @@ See the **Common Properties** section on available User properties.
 \#Trakt.Shout.Likes|true|The number of users that have liked a shout **(v2.7.0)**|
 \#Trakt.Shout.Replies|true|The number of replied shouts **(v2.7.0)**|
 \#Trakt.Shout.UserRating|true|The rating a user has given the item being shouted **(v2.7.0)**|
-\#Trakt.Shout.UserAdvancedRating|true|The advanced rating a user has given the item being shouted **(v2.7.0)**|
 
 ### Skin Controls
 The following skin controls are available for the Shouts window:
@@ -1559,12 +1555,8 @@ All trending properties are available for selected facade items as well as index
 Some windows can invoke custom plugin dialogs, the following is a list of dialogs that the trakt plugin invokes.
 
 ## Rate Dialog
-The Rate dialog allows users to rate movies,shows and episodes as **love** or **hate** (simple) or **1-10** (Advanced **(v1.6.0)**). The user can change preference from the settings control panel on http://trakt.tv website, the plugin will attempt to show the advanced ratings if setting is enabled and skin supports it. The Simple dialog will be fallen back to if skin is not yet supported.
+The Rate dialog allows users to rate movies, shows and episodes **1-10**.
 
-**Simple Rating Dialog**
-[[/Images/RateDialog.jpg]]
-
-**Advanced Rating Dialog**
 [[/Images/RateDialogAdvanced.jpg]]
 
 **Skin File** | **Window ID** |
@@ -1580,11 +1572,8 @@ Fade Label|2|Dialog Line 1 text|
 Label|3|Dialog Line 2 text|
 Label|4|Dialog Line 3 text|
 Label|5|Dialog Line 4 text|
-Label|10|Simple vote description e.g. Totally Ninja!|
-Label|11|Advanced vote description e.g. Good 7/10 **(v1.6.0)**|
+Label|11|Vote description e.g. Good 7/10 **(v1.6.0)**|
 Button|99|Unrate button **(v1.6.0)**|
-Button|100|Love button|
-Button|101|Hate button|
 CheckMark|1001|1-Heart button **(v1.6.0)**|
 CheckMark|1002|2-Heart button **(v1.6.0)**|
 CheckMark|1003|3-Heart button **(v1.6.0)**|
